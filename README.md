@@ -24,7 +24,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 
 Lessons are plain HTML files: open them straight from disk in a browser, with no server or build step.
 
-Every merge to `main` deploys the repo to Cloud Run (`.github/workflows/deploy.yml`), where nginx serves it as it is (`Dockerfile`, `deploy/nginx.conf.template`). Dotfiles are left out; everything else is public, like the repo.
+Every merge to `main` deploys the repo to Cloud Run (`.github/workflows/deploy.yml`), where nginx serves it as it is (`Dockerfile`, `deploy/nginx.conf.template`). Dotfiles are left out; everything else is public, like the repo. How the hosting fits together, and how to debug it, is in `CLAUDE.md` under Hosting.
 
 ## Adding a topic
 

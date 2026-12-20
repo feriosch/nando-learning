@@ -29,7 +29,31 @@ Use Playwright (headless Chromium) on every touched page:
 
 ## Hosting
 
-Every merge to `main` deploys the repo as it is to the Cloud Run service `nando-learning` (nando-server's ADR 0023), served at https://learning.nanders.app. Pages must work from any folder depth over HTTP as well as from disk: keep links relative. `deploy/check.sh <url>` checks a running copy; CI runs it on every PR (`.github/workflows/info.md`). The one-off GCP setup is nando-server#333.
+The repo is a public website at https://learning.nanders.app, part of Nando's Google Cloud (nando-server's ADR 0023; the one-off setup was nando-server#333).
+
+How a change goes live:
+
+1. A PR runs `pr.yml`: it builds the image and runs `deploy/check.sh` against it.
+2. A merge to `main` runs `deploy.yml`: it signs in through Workload Identity Federation as nando-web's deploy service account (`nando-deployer@`, repo variables copied from nando-web), pushes `<GCP_AR_REPO>/learning:<sha>` and swaps the image of the Cloud Run service `nando-learning`, then smoke-checks the service's run.app URL. Details: `.github/workflows/info.md`.
+3. The service (project `benkyo-ferios`, region `asia-northeast1`) runs nginx as the runtime account `nando-learning@`, which has no roles. A Cloud Run domain mapping serves it at `learning.nanders.app`, through a CNAME `learning` → `ghs.googlehosted.com` in Cloudflare (DNS only, not proxied, or Google can't issue the certificate).
+
+What it serves (`Dockerfile`, `deploy/nginx.conf.template`): the repo as it is, minus dotfiles; everything `no-cache`; `X-Robots-Tag: noindex` and `robots.txt` keep search engines out; Markdown as text. So:
+
+- Keep links relative: pages must work from disk and over HTTP at any folder depth.
+- A new course goes in the root `index.html`. `deploy/check.sh` expects `go-samber-mo`: change it if that course moves.
+- Nothing private goes in the repo: it is published as it is.
+
+The deploy only swaps the image. The service, accounts, domain mapping and DNS are the Owner's: changes go to them as commands, not to the workflows.
+
+### Checking it from a cloud session
+
+Activate nando-server's read-only service account the way its `CLAUDE.md` says (`GCP_SA_KEY_B64`, dropping `CLOUDSDK_AUTH_ACCESS_TOKEN` on every call). Without it, public checks still work.
+
+When the site doesn't load, go outside in:
+
+1. The service: https://nando-learning-918178871882.asia-northeast1.run.app should serve the course list. If not, look at the last Deploy run. `Deploying new service...` in its log means the service is gone, and the deploy can't create it (it would run as the default compute account, which it may not use).
+2. DNS: `https://dns.google/resolve?name=learning.nanders.app&type=CNAME` should answer `ghs.googlehosted.com.` `NXDOMAIN` means the Cloudflare record is missing.
+3. The mapping: `gcloud beta run domain-mappings describe --domain learning.nanders.app --project benkyo-ferios --region asia-northeast1`. `RouteMissing` means it was created before the service; Google retries every 30 minutes, or the Owner deletes and recreates it. A reset TLS handshake while http redirects to https means the certificate is still being issued (up to a day).
 
 ## Git
 
