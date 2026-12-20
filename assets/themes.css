@@ -1,0 +1,88 @@
+/* Themes for every course, after nando-web's src/index.css (the nando-design skill).
+ * A page picks one with a class on <html>: theme-paper for the landing page, theme-<type> for a
+ * course (theme-code for programming courses). Dark follows the system setting.
+ * Every text colour here is at least 4.5:1 on bg, surface, fill and code.
+ */
+
+:root {
+  --body-font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
+    system-ui, sans-serif;
+  --mono-font: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  color-scheme: light dark;
+}
+
+/* Paper: Nando's Core theme, for the landing page. */
+.theme-paper {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --ink: #1d1c1a;
+  --sub: #6a665e;
+  --line: #e4e0d8;
+  --fill: #eeebe4;
+  --accent: #8e4a49;
+  --accent-ink: #ffffff;
+  --code: #eeebe4;
+}
+
+/* Terminal: programming courses. Graphite paper with an old monitor's amber. */
+.theme-code {
+  --bg: #eef0ee;
+  --surface: #fbfcfb;
+  --ink: #1b1f1d;
+  --sub: #5b6360;
+  --line: #d9dedb;
+  --fill: #e3e7e4;
+  --accent: #935400;
+  --accent-ink: #ffffff;
+  --code: #e9ece9;
+}
+
+/* What every theme shares in light: answers, warnings and code colouring. */
+.theme-paper, .theme-code {
+  --good: #256d2c;
+  --bad: #b3261e;
+  --warn: #8a5a12;
+  --tk-cm: #5f6763;
+  --tk-st: #a3501f;
+  --tk-kw: #6f3fa0;
+  --tk-ty: #0b6a80;
+  --tk-nu: #256d2c;
+}
+
+/* Screens only: printed pages stay light, on white paper. */
+@media screen and (prefers-color-scheme: dark) {
+  .theme-paper {
+    --bg: #111110;
+    --surface: #1d1c1a;
+    --ink: #f2f0ea;
+    --sub: #a6a198;
+    --line: #33312c;
+    --fill: #2b2925;
+    --accent: #e3a09c;
+    --accent-ink: #2a1212;
+    --code: #2b2925;
+  }
+
+  .theme-code {
+    --bg: #111312;
+    --surface: #1b1e1c;
+    --ink: #e8ebe8;
+    --sub: #9ba39f;
+    --line: #2f3432;
+    --fill: #272b29;
+    --accent: #f5b041;
+    --accent-ink: #1d1300;
+    --code: #232725;
+  }
+
+  .theme-paper, .theme-code {
+    --good: #7cc98a;
+    --bad: #f28b80;
+    --warn: #e3b35a;
+    --tk-cm: #8f9793;
+    --tk-st: #f0a274;
+    --tk-kw: #c7a4f2;
+    --tk-ty: #72c7da;
+    --tk-nu: #8fd19a;
+  }
+}

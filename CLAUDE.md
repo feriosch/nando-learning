@@ -12,6 +12,7 @@ Every lesson and every change to one meets all of these:
 - **Varied.** Each question gets its own setting (bakery, sensor, cinema…). Worked examples may stay on one running example (users, ports).
 - **Interactive.** Score bar (`<p class="score">`) at top and bottom, a warm-up round on earlier lessons (from the second lesson on), at least one lab or stepper, a pipe builder where a pipeline fits, two spot-the-bug puzzles. Usage is in each `assets/*.js` header comment.
 - **Fair quizzes.** Three options of similar length, numbered legends (`<span class="qn">`), a `data-why` on every question. `quiz.js` doesn't shuffle, so spread right answers evenly: shuffle positions within each block of three questions.
+- **Themed.** Every page has its course's theme on `<html>` (`<html lang="en" class="theme-code">` for programming courses) and colours only with the theme tokens (`var(--accent)`, `var(--surface)`…) from `/assets/themes.css`, which a course's `style.css` imports. A course of a new type gets its own light theme, with a dark variant for the system's dark mode, after nando-web's `nando-design` skill: every text colour at least 4.5:1 on `bg`, `surface`, `fill` and `code`, and an icon for its row on the root `index.html`.
 - **Readable code.** Lines under ~70 characters; comments on their own line, because a wrapped trailing comment reads as code. Load `code.js` before `spotbug.js`.
 - **Linked.** Ends with "Read next" (a primary source) and a callout inviting follow-up questions. The previous lesson gets a "Next:" link, `index.html` lists the lesson, and the matching `reference/` cheat sheet gains its material.
 
@@ -26,6 +27,7 @@ Use Playwright (headless Chromium) on every touched page:
 - No `pageerror` or console errors.
 - Save screenshots to the scratchpad, never the repo.
 - Measure layout numerically (`getBoundingClientRect`) and wait for animations before trusting a screenshot.
+- Look at it at MacBook (1440×900) and iPad (834×1194) sizes, in light and dark (`colorScheme: 'dark'`).
 
 ## Hosting
 
