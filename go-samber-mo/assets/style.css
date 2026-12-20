@@ -231,7 +231,7 @@ ol.course-list li::before { content:counter(row); grid-column:1; grid-row:1 / sp
 /* Text stays a readable column; diagrams, labs and code use the full width. */
 main > * { max-width: 44rem; margin-left: auto !important; margin-right: auto !important; }   /* beats per-class margin shorthands */
 main > :is(figure, pre) { max-width: none; }
-@media (max-width: 40rem) { main > table { display:block; overflow-x:auto; } }   /* wide tables scroll inside their box on phones */
+/* Tables stay tables at every width: code in cells wraps anywhere (below), so a table fits its column. */
 figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams and code lines scroll inside their box */
 :not(pre) > code { overflow-wrap:anywhere; }
 
