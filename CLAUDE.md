@@ -2,7 +2,31 @@
 
 One folder per topic, each a course built with the `/mattpocock-skills:teach` skill (the learner starts it; it can't be auto-invoked). Current course: `go-samber-mo/` (samber/mo, pinned in its `go.mod`); its entry page is `go-samber-mo/index.html`. A new course is also listed in the root `index.html`, the landing page of https://learning.nanders.app.
 
-Before changing a course, read its `NOTES.md`: the learner's preferences and past decisions live there, and new ones get appended there.
+What the learner prefers in every course is under "The learner" below. A course's own decisions live in its `NOTES.md`: read it before changing that course and append new ones there. A new preference about how the learner learns or reads, whatever the topic, goes under "The learner" instead.
+
+## The learner
+
+- **Reads on a MacBook or an iPad**, rarely an iPhone. Light themes in daylight, since dark ones tire the eyes; dark only when the system is in dark mode.
+- **Practice lives in the HTML**, not in exercise files: many questions, and for code topics, choosing between snippets.
+- **Visuals, animation and "switch it and see"** help a lot: interactive diagrams, labs and builders in every lesson. Respect `prefers-reduced-motion`.
+- **Wants the why** behind a design, not just the rule: keep explaining choices.
+- **Explain before use:** every new function, term or syntax is explained (with a quick check) before a lesson, lab or builder uses it. Something used before it was explained confused the learner.
+- **Scaffolding:** when stuck, numbered steps and a worked example of the same shape before the exercise; fade them in later lessons.
+- **Varied settings** for questions, not one running example (see the Lesson standard).
+- **Revisit misses:** use the course's review list to pick what to revisit before each new lesson.
+
+## Starting a course
+
+The learner starts every course and lesson with Matt Pocock's teach skill (`/mattpocock-skills:teach`); it can't be started for them. Its lessons then get this repo's look, widgets and Lesson standard (above all **Visual** and **Interactive**). Before the first lesson of a new course:
+
+1. **Folder:** a short kebab-case name at the repo root, such as `investing-basics`, with its own `NOTES.md`, `MISSION.md` and `RESOURCES.md`.
+2. **Assets:** copy `go-samber-mo/assets/` into the new course's `assets/` rather than writing new ones: `style.css` imports `../../assets/themes.css`, so it works as is from the same depth. Then:
+   - in the copied `quiz.js`, change `REVIEW_KEY` (and the same key in the course's `index.html`) to the course's own name, such as `investing-basics:missed`, or the courses share one review list on the site;
+   - `code.js` colours Go only: for another language, give it that language's rules or leave code uncoloured.
+3. **Theme:** reuse a theme in `/assets/themes.css` when the type matches (`theme-code` for programming). For a new type, add `theme-<type>` there by the Themed rule: its light palette, its dark one inside the `screen and (prefers-color-scheme: dark)` block, and its class in both shared lists that hold `--good`, `--bad`, `--warn` and the `--tk-*` code colours, or it loses them.
+4. **Pages:** `<html lang="en" class="theme-<type>">` on every page.
+5. **Landing page:** a row in the root `index.html` with a 24px icon in the lucide style (stroke 1.8, round caps) inside `<span class="icon theme-<type>">`, and a row in the README's Topics table.
+
 
 ## Lesson standard
 
@@ -11,6 +35,7 @@ Every lesson and every change to one meets all of these:
 - **Verified.** Compile or run every snippet, answer option, lab output, puzzle and railway trace against the pinned version, in a scratch Go module outside the repo (copy the course `go.mod`/`go.sum`; `mo/result` needs testify listed). A wrong option must fail for the exact reason its feedback gives; quote real compiler errors.
 - **Varied.** Each question gets its own setting (bakery, sensor, cinema…). Worked examples may stay on one running example (users, ports).
 - **Interactive.** Score bar (`<p class="score">`) at top and bottom, a warm-up round on earlier lessons (from the second lesson on), at least one lab or stepper, a pipe builder where a pipeline fits, two spot-the-bug puzzles. Usage is in each `assets/*.js` header comment.
+- **Visual.** The teach skill builds the lesson; this repo's look and widgets go on top of it. Animate what changes: a value moving through a pipeline, a box filling, an answer landing (`fx.js`, `stepper.js`, `railway.js`, the quiz's pop and shake). Take input visually: tap a choice, flip a pill, drag to order, click the line, rather than typing an answer. When a lesson needs a widget that doesn't exist yet, add it to the course's `assets/` with its usage in a header comment, as the others have. Keep motion short (about 300ms, as in Nando) and CSS-only, so `prefers-reduced-motion` turns it off.
 - **Fair quizzes.** Three options of similar length, numbered legends (`<span class="qn">`), a `data-why` on every question. `quiz.js` doesn't shuffle, so spread right answers evenly: shuffle positions within each block of three questions.
 - **Themed.** Every page has its course's theme on `<html>` (`<html lang="en" class="theme-code">` for programming courses) and colours only with the theme tokens (`var(--accent)`, `var(--surface)`…) from `/assets/themes.css`, which a course's `style.css` imports. A course of a new type gets its own light theme, with a dark variant for the system's dark mode, after nando-web's `nando-design` skill: every text colour at least 4.5:1 on `bg`, `surface`, `fill` and `code`, and an icon for its row on the root `index.html`.
 - **Readable code.** Lines under ~70 characters; comments on their own line, because a wrapped trailing comment reads as code. Load `code.js` before `spotbug.js`.

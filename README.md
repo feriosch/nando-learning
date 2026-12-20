@@ -30,6 +30,6 @@ Every merge to `main` deploys the repo to Cloud Run (`.github/workflows/deploy.y
 
 1. Create a folder with a short kebab-case name, such as `software-architecture` or `investing-basics`.
 2. In Claude Code, run `/mattpocock-skills:teach` and say what you want to learn and why.
-3. Add the topic to the table above and to the site's landing page, `index.html` at the repo root.
+3. Claude sets the course up by "Starting a course" in [`CLAUDE.md`](CLAUDE.md): shared look and theme, its own review list, and a row on the site's landing page and in the table above.
 
 [`CLAUDE.md`](CLAUDE.md) holds the standard every lesson must meet. Claude reads it automatically.
