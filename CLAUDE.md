@@ -2,7 +2,31 @@
 
 One folder per topic, each a course built with the `/mattpocock-skills:teach` skill (the learner starts it; it can't be auto-invoked). Current course: `go-samber-mo/` (samber/mo, pinned in its `go.mod`); its entry page is `go-samber-mo/index.html`. A new course is also listed in the root `index.html`, the landing page of https://learning.nanders.app.
 
-Before changing a course, read its `NOTES.md`: the learner's preferences and past decisions live there, and new ones get appended there.
+What the learner prefers in every course is under "The learner" below. A course's own decisions live in its `NOTES.md`: read it before changing that course and append new ones there. A new preference about how the learner learns or reads, whatever the topic, goes under "The learner" instead.
+
+## The learner
+
+- **Reads on a MacBook or an iPad**, rarely an iPhone. Light themes in daylight, since dark ones tire the eyes; dark only when the system is in dark mode.
+- **Practice lives in the HTML**, not in exercise files: many questions, and for code topics, choosing between snippets.
+- **Visuals, animation and "switch it and see"** help a lot: interactive diagrams, labs and builders in every lesson. Respect `prefers-reduced-motion`.
+- **Wants the why** behind a design, not just the rule: keep explaining choices.
+- **Explain before use:** every new function, term or syntax is explained (with a quick check) before a lesson, lab or builder uses it. Something used before it was explained confused the learner.
+- **Scaffolding:** when stuck, numbered steps and a worked example of the same shape before the exercise; fade them in later lessons.
+- **Varied settings** for questions, not one running example (see the Lesson standard).
+- **Revisit misses:** use the course's review list to pick what to revisit before each new lesson.
+
+## Starting a course
+
+The learner starts it with `/mattpocock-skills:teach`. Then, before the first lesson:
+
+1. **Folder:** a short kebab-case name at the repo root, such as `investing-basics`, with its own `NOTES.md`, `MISSION.md` and `RESOURCES.md`.
+2. **Assets:** copy `go-samber-mo/assets/` into the new course's `assets/` rather than writing new ones: `style.css` imports `../../assets/themes.css`, so it works as is from the same depth. Then:
+   - in the copied `quiz.js`, change `REVIEW_KEY` (and the same key in the course's `index.html`) to the course's own name, such as `investing-basics:missed`, or the courses share one review list on the site;
+   - `code.js` colours Go only: for another language, give it that language's rules or leave code uncoloured.
+3. **Theme:** reuse a theme in `/assets/themes.css` when the type matches (`theme-code` for programming). For a new type, add `theme-<type>` there by the Themed rule: its light palette, its dark one inside the `screen and (prefers-color-scheme: dark)` block, and its class in both shared lists that hold `--good`, `--bad`, `--warn` and the `--tk-*` code colours, or it loses them.
+4. **Pages:** `<html lang="en" class="theme-<type>">` on every page.
+5. **Landing page:** a row in the root `index.html` with a 24px icon in the lucide style (stroke 1.8, round caps) inside `<span class="icon theme-<type>">`, and a row in the README's Topics table.
+
 
 ## Lesson standard
 
