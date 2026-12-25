@@ -28,6 +28,10 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Every product allowed in つみたて. Use for: checking a fund qualifies, and the fee averages and caps.
 - Fund prospectuses (目論見書): [MUFG's オール・カントリー](https://www.am.mufg.jp/pdf/koumokuromi/253425/253425_20260725.pdf), [Rakuten's オールカントリー](https://www.rakuten-toushin.co.jp/fund/nav/riracwi/pdf/riracwi_P.pdf)
   The official guide to one fund. Use for: 投資リスク (best and worst 12 months), 信託報酬 and 総経費率. Prefer them to comparison sites, which disagree on fees.
+- [FSA: 基礎から学べる金融ガイド (PDF)](https://www.fsa.go.jp/teach/kou4.pdf)
+  The regulator's illustrated guide to money basics. Use for: emergency money (3 months to 1 year), household budgets.
+- [MSCI: ACWI index page](https://www.msci.com/indexes/index/892400)
+  Month-end index levels in any currency. Use for: how deep and how long past falls were, in yen.
 
 ## Wisdom (Communities)
 
