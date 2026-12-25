@@ -70,7 +70,7 @@ button { font-family:inherit; }
 .fx.fx-in { opacity:1; transform:none; }
 
 /* ---------- interactive figures: one rounded surface each ---------- */
-figure.railway, figure.stepper, figure.lab, figure.pipelab, figure.spotbug {
+figure.railway, figure.stepper, figure.lab, figure.pipelab, figure.spotbug, figure.practice {
   margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border:1.5px solid transparent; border-radius:14px;
   transition: border-color .3s, box-shadow .3s; }
 
@@ -264,3 +264,16 @@ figure.nisabox, figure.bars { margin:1.8rem 0; padding:1.1rem 1.2rem; background
 .rm .nb-bar { grid-column:1 / -1; height:26px; border-radius:9px; }
 .rm .t { --c:var(--good); } .rm span { text-align:left; } .rm b { text-align:right; }
 .nb-msg { min-height:3.2em; margin:0; }
+
+/* ---------- practice (practice.js): tap through a mock app ---------- */
+.pr-goal { margin:0 0 .4rem; }
+.pr-msg { margin:0 0 .8rem; font-size:15px; min-height:3.2em; }
+.pr-msg.good { color:var(--good); } .pr-msg.bad { color:var(--bad); }
+.pr-phone { max-width:23rem; margin:0 auto; padding:1rem; background:var(--bg); border:1.5px solid var(--line); border-radius:22px; }
+.pr-title { margin:0 0 .7rem; text-align:center; font-weight:600; }
+.pr-row { display:flex; justify-content:space-between; gap:1rem; padding:.4rem .2rem; border-bottom:.5px solid var(--line); font-size:15px; }
+.pr-row span { color:var(--sub); } .pr-row b { text-align:right; }
+.pr-btn { display:block; width:100%; min-height:44px; margin-top:.6rem; font:inherit; color:var(--accent); background:var(--surface);
+  border:1.5px solid var(--line); border-radius:12px; cursor:pointer; }
+.pr-btn:hover { border-color:var(--accent); }
+.pr-btn.wrong { border-color:var(--bad); color:var(--bad); }
