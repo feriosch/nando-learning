@@ -8,4 +8,5 @@
 - Lesson 0002 added `assets/nisabox.js`, the fill-the-box simulator. Its rules follow the JSDA Q&A (Q7, Q8, Q27, Q28).
 - Same-year reuse of sold room: requested by the FSA in August 2026, not in the ruling parties' 18 December 2026 tax plan. Checked in write-ups only, not the plan's own text. The plan widens the ETFs in つみたて, date not set: recheck once the bill passes in 2027.
 - Lesson 0002 asks for two guesses (monthly amount, which part to start with). Ask what they were before lesson 0005, and keep them out of this repo.
+- “Room” in lesson 0002 was used before it was explained, and confused the learner. Everyday English words used in a special sense (room, box, part) need explaining too, not only Japanese or finance terms.
 - Next, in order: 0003 what a fund is and how to read its cost; 0004 choosing a fund; 0005 a monthly amount and what to do when prices fall; 0006 the first 積立 at Rakuten, including which year a purchase counts for.

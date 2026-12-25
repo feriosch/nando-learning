@@ -260,4 +260,7 @@ figure.nisabox { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surfac
 .nb-key { display:flex; flex-wrap:wrap; gap:.3rem 1.2rem; font-size:14px; color:var(--sub); }
 .nb-key .lock { background:none; }
 .nb-key span::before { content:""; display:inline-block; width:12px; height:12px; margin-right:.4rem; border-radius:3px; vertical-align:-1px; }
+.rm { max-width:34rem; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:.5rem; }
+.rm .nb-bar { grid-column:1 / -1; height:26px; border-radius:9px; }
+.rm .t { --c:var(--good); } .rm span { text-align:left; } .rm b { text-align:right; }
 .nb-msg { min-height:3.2em; margin:0; }
