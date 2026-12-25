@@ -26,6 +26,8 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Countries, top ten and past returns of the "all country" index. Use for: what オルカン funds hold, and how far they have fallen.
 - [FSA: つみたて投資枠 product list](https://www.fsa.go.jp/policy/nisa2/products/index.html)
   Every product allowed in つみたて. Use for: checking a fund qualifies, and the fee averages and caps.
+- Fund prospectuses (目論見書): [MUFG's オール・カントリー](https://www.am.mufg.jp/pdf/koumokuromi/253425/253425_20260725.pdf), [Rakuten's オールカントリー](https://www.rakuten-toushin.co.jp/fund/nav/riracwi/pdf/riracwi_P.pdf)
+  The official guide to one fund. Use for: 投資リスク (best and worst 12 months), 信託報酬 and 総経費率. Prefer them to comparison sites, which disagree on fees.
 
 ## Wisdom (Communities)
 

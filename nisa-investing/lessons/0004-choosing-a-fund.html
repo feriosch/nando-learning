@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-ledger">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0004 · Choosing a fund</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">NISA investing course</a> · Lesson 0004 · <a href="0003-inside-a-fund.html">← 0003 Inside a fund</a> · <a href="../reference/nisa.html">NISA cheat sheet</a></nav>
+
+<h1>Choosing a fund</h1>
+<p class="subtitle">One win: narrow 390 funds down to one, for reasons you can say out loud.</p>
+<p>About 20 minutes. You'll choose on paper. Buying comes in lesson 6.</p>
+<p class="score"></p>
+
+<h2>Round 1 · Warm-up from lessons 0002 and 0003</h2>
+<p>From memory first.</p>
+<form class="quiz">
+<fieldset data-answer="c" data-why="信託報酬 is taken from the pot every day, so you see it only as a lower price.">
+<legend><span class="qn">1.</span> A plumber holds a fund for a year and never gets a bill. How did he pay its yearly fee?</legend>
+<label><input type="radio" name="q1" value="a"> He didn't pay anything</label>
+<label><input type="radio" name="q1" value="b"> From his bank account</label>
+<label><input type="radio" name="q1" value="c"> From the pot, bit by bit</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="連動する means it copies the index. Nobody picks the companies.">
+<legend><span class="qn">2.</span> A fund's page says 連動する. What does its manager do?</legend>
+<label><input type="radio" name="q2" value="a"> Copies a list</label>
+<label><input type="radio" name="q2" value="b"> Picks winners</label>
+<label><input type="radio" name="q2" value="c"> Lends you money</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="Room is how much more you may put in this year: ¥1,200,000 − ¥240,000.">
+<legend><span class="qn">3.</span> An editor put ¥240,000 into つみたて this year. How much room is left in it?</legend>
+<label><input type="radio" name="q3" value="a"> ¥240,000</label>
+<label><input type="radio" name="q3" value="b"> ¥960,000</label>
+<label><input type="radio" name="q3" value="c"> ¥1,440,000</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>1 · Choose in this order</h2>
+<p>There are 390 products on the つみたて list. You don't compare them all. Step through it:</p>
+<figure class="stepper">
+<div class="frame" data-caption="<strong>Start.</strong> Every one of these has passed the regulator's basic rules."><span class="mbox" data-t="つみたて list">390 products</span></div>
+<div class="frame" data-caption="<strong>First, which list?</strong> What do you want to own a slice of? This matters most, because it decides how much you could gain or lose."><span class="mbox none" data-t="products">390</span><span class="marrow">which list?</span><span class="mbox hl" data-t="for example">funds that copy the world list</span></div>
+<div class="frame" data-caption="<strong>Second, what does it cost?</strong> Funds that copy the same list do nearly the same thing, so the cheap ones win."><span class="mbox none" data-t="same list">several</span><span class="marrow">cost?</span><span class="mbox hl" data-t="low cost">two or three</span></div>
+<div class="frame" data-caption="<strong>Third, a quick check.</strong> Fits in つみたて, no buying fee, not tiny. Any that pass are fine: pick one and stop."><span class="mbox none" data-t="low cost">two or three</span><span class="marrow">check</span><span class="mbox hl" data-t="your choice">one fund</span></div>
+</figure>
+
+<h2>2 · Which list?</h2>
+<p>Four common kinds. One new word first: a <strong>bond</strong> (債券, さいけん) is a loan to a government or a company, which pays interest. Bond prices usually move less than share prices, but they can fall too.</p>
+<table>
+<tr><th>Kind</th><th>What you own</th><th>What you're accepting</th></tr>
+<tr><td><strong>World</strong><br>全世界株式</td><td>companies in 47 countries, about 65% American</td><td>it falls when shares fall everywhere</td></tr>
+<tr><td><strong>US</strong><br>米国株式, S&amp;P 500</td><td>about 500 large American companies</td><td>everything depends on one country</td></tr>
+<tr><td><strong>Japan</strong><br>国内株式, TOPIX</td><td>a broad list of Japanese companies</td><td>one country again, and the one that may already pay your salary</td></tr>
+<tr><td><strong>Balanced</strong><br>バランス</td><td>a mix. The one in section 4 is <a href="https://www.am.mufg.jp/pdf/koumokuromi/252760/252760_20260725.pdf">eight equal parts</a>: three of shares, three of bonds, two of property funds</td><td>smaller falls, and usually smaller growth</td></tr>
+</table>
+<p>Now make something fall, and see who gets hurt:</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Your fund&quot;, &quot;options&quot;: [&quot;World&quot;, &quot;US&quot;, &quot;Japan&quot;, &quot;Balanced&quot;]}, {&quot;label&quot;: &quot;What falls&quot;, &quot;options&quot;: [&quot;American companies&quot;, &quot;Japanese companies&quot;, &quot;companies everywhere&quot;]}], &quot;code&quot;: &quot;You hold ¥1,000,000 in one kind of fund: {0}.\nShares of {1} fall 40%.\nEverything else stays still (made up).&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;¥1,000,000 becomes about ¥741,000 (−26%)&quot;, &quot;0|1&quot;: &quot;¥1,000,000 becomes about ¥980,000 (−2%)&quot;, &quot;0|2&quot;: &quot;¥1,000,000 becomes about ¥600,000 (−40%)&quot;, &quot;1|0&quot;: &quot;¥1,000,000 becomes about ¥600,000 (−40%)&quot;, &quot;1|1&quot;: &quot;¥1,000,000 stays ¥1,000,000 (no change)&quot;, &quot;1|2&quot;: &quot;¥1,000,000 becomes about ¥600,000 (−40%)&quot;, &quot;2|0&quot;: &quot;¥1,000,000 stays ¥1,000,000 (no change)&quot;, &quot;2|1&quot;: &quot;¥1,000,000 becomes about ¥600,000 (−40%)&quot;, &quot;2|2&quot;: &quot;¥1,000,000 becomes about ¥600,000 (−40%)&quot;, &quot;3|0&quot;: &quot;¥1,000,000 becomes about ¥961,000 (−4%)&quot;, &quot;3|1&quot;: &quot;¥1,000,000 becomes about ¥950,000 (−5%)&quot;, &quot;3|2&quot;: &quot;¥1,000,000 becomes about ¥850,000 (−15%)&quot;}}"></figure>
+<p class="note">Worked out from the <a href="https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf">MSCI ACWI</a> and <a href="https://www.msci.com/documents/10199/255599/msci-world-index.pdf">MSCI World</a> country weights of 30 November 2026. In a real crash everything moves at once, including bonds and property.</p>
+<p><strong>The yen moves your fund too.</strong> Foreign companies are priced in foreign money. If the yen gets stronger (円高, えんだか), that money is worth fewer yen, and <a href="https://www.rakuten-toushin.co.jp/fund/nav/riracwi/pdf/riracwi_P.pdf">the fund's price falls</a> even if the companies did nothing. If the yen gets weaker (円安, えんやす), the price rises.</p>
+
+<h2>Round 2 · Which list?</h2>
+<form class="quiz">
+<fieldset data-answer="b" data-why="The S&amp;P 500 is only American companies, so all of the money takes the hit.">
+<legend><span class="qn">4.</span> American companies fall sharply, and others stay still. Whose fund falls most?</legend>
+<label><input type="radio" name="q4" value="a"> A world fund's owner</label>
+<label><input type="radio" name="q4" value="b"> A US fund's owner</label>
+<label><input type="radio" name="q4" value="c"> A Japan fund's owner</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="Foreign companies are priced in foreign money, which now buys fewer yen.">
+<legend><span class="qn">5.</span> The yen gets much stronger, and share prices abroad don't move. What happens to a world fund in yen?</legend>
+<label><input type="radio" name="q5" value="a"> Its price rises</label>
+<label><input type="radio" name="q5" value="b"> Its price stays put</label>
+<label><input type="radio" name="q5" value="c"> Its price falls</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="Three of its eight parts are shares. The rest is bonds and property funds.">
+<legend><span class="qn">6.</span> Why does an eight-part balanced fund usually fall less than a world share fund?</legend>
+<label><input type="radio" name="q6" value="a"> Under half is in shares</label>
+<label><input type="radio" name="q6" value="b"> It pays back losses</label>
+<label><input type="radio" name="q6" value="c"> It charges no yearly fee</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>3 · How far can it fall?</h2>
+<p>Every fund has an official guide, the <strong>目論見書</strong> (もくろみしょ, prospectus). Its page called 投資リスク shows the fund's best and worst 12 months in the last five years. These are from the guides of four funds run by Mitsubishi UFJ (MUFG), for May 2021 to April 2026:</p>
+<table>
+<tr><th>Fund copies</th><th>Worst 12 months</th><th>Average</th><th>Best 12 months</th></tr>
+<tr><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/253425/253425_20260725.pdf">World</a></td><td>−5.6%</td><td>21.4%</td><td>47.9%</td></tr>
+<tr><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/253266/253266_20260725.pdf">US</a></td><td>−6.1%</td><td>24.3%</td><td>52.7%</td></tr>
+<tr><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/252634/252634_20260725.pdf">Japan</a></td><td>−7.3%</td><td>17.4%</td><td>50.3%</td></tr>
+<tr><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/252760/252760_20260725.pdf">Balanced</a></td><td>−4.7%</td><td>11.0%</td><td>28.1%</td></tr>
+</table>
+<p><strong>Don't trust how calm this looks.</strong> Those were five unusually good years. Between October 2007 and March 2009, the world list <a href="https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf">fell 58%</a>, measured in dollars. ¥1,000,000 falling by 58% leaves ¥420,000.</p>
+<p><strong>So ask yourself this before anything else:</strong> if ¥1,000,000 became ¥420,000, and stayed low for years, would I leave it alone? If not, a balanced fund, or a smaller amount, may suit you better than the fund with the best past.</p>
+<p><strong>Why not just pick last year's winner?</strong> Winners change. <a href="https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf">In 2021</a> the big developed countries' list rose 22% while the list of emerging countries, such as China and India, fell 3%. In 2025 the emerging list won, 34% to 21%. A ranking (ランキング) shows what already happened.</p>
+
+<h2>Round 3 · Falls</h2>
+<form class="quiz">
+<fieldset data-answer="a" data-why="Five good years don&#x27;t show what a bad decade can do. The world list once fell 58%.">
+<legend><span class="qn">7.</span> A guide says the worst 12 months in five years was −5.6%. What can its reader conclude?</legend>
+<label><input type="radio" name="q7" value="a"> Bigger falls can still come</label>
+<label><input type="radio" name="q7" value="b"> It can't fall more than 5.6%</label>
+<label><input type="radio" name="q7" value="c"> It falls 5.6% every year</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="A 50% fall halves it. Being able to leave it alone is what counts.">
+<legend><span class="qn">8.</span> A tutor puts ¥600,000 in a world fund, and it falls by half. What's it worth?</legend>
+<label><input type="radio" name="q8" value="a"> ¥550,000</label>
+<label><input type="radio" name="q8" value="b"> ¥300,000</label>
+<label><input type="radio" name="q8" value="c"> ¥120,000</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="The ranking is about the past, and the winning list changes from year to year.">
+<legend><span class="qn">9.</span> A fund is first in last year's ranking. What does that tell a buyer about next year?</legend>
+<label><input type="radio" name="q9" value="a"> It will win again</label>
+<label><input type="radio" name="q9" value="b"> It will come last</label>
+<label><input type="radio" name="q9" value="c"> Almost nothing</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>4 · What does it cost?</h2>
+<p>Here are six real funds from two companies. They're here to practise on, <strong>not as recommendations</strong>, and other companies offer similar ones.</p>
+<table>
+<tr><th>Fund</th><th>Kind</th><th>Yearly fee</th><th>All costs, last year</th><th>Size</th></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000H1T1">eMAXIS Slim 全世界株式（オール・カントリー）</a><br>MUFG</td><td>World</td><td>0.05775%</td><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/253425/253425_20260725.pdf">0.07%</a></td><td>¥14.5 trillion</td></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000Q2W2">楽天・プラス・オールカントリー</a><br>Rakuten</td><td>World</td><td>0.055%</td><td><a href="https://www.rakuten-toushin.co.jp/fund/nav/riracwi/pdf/riracwi_P.pdf">0.08%</a></td><td>¥1.1 trillion</td></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000GKC6">eMAXIS Slim 米国株式（S&amp;P500）</a><br>MUFG</td><td>US</td><td>0.0814%</td><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/253266/253266_20260725.pdf">0.08%</a></td><td>¥13.3 trillion</td></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000Q2U6">楽天・プラス・S&amp;P500</a><br>Rakuten</td><td>US</td><td>0.077%</td><td><a href="https://www.rakuten-toushin.co.jp/fund/nav/rirsp500/pdf/rirsp500_P.pdf">0.09%</a></td><td>¥1.3 trillion</td></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000ENA9">eMAXIS Slim 国内株式（TOPIX）</a><br>MUFG</td><td>Japan</td><td>0.143%</td><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/252634/252634_20260725.pdf">0.14%</a></td><td>¥0.9 trillion</td></tr>
+<tr><td><a href="https://www.rakuten-sec.co.jp/web/fund/detail/?ID=JP90C000EWV6">eMAXIS Slim バランス（8資産均等型）</a><br>MUFG</td><td>Balanced</td><td>0.143%</td><td><a href="https://www.am.mufg.jp/pdf/koumokuromi/252760/252760_20260725.pdf">0.17%</a></td><td>¥0.6 trillion</td></tr>
+</table>
+<p>All six fit in つみたて, and none has a buying fee.</p>
+<p><strong>All costs</strong> is <strong>総経費率</strong> (そうけいひりつ), printed near the end of the 目論見書. It's the yearly fee plus the small extras from lesson 3, such as auditing.</p>
+<p><strong>Look at the two world funds.</strong> Rakuten's has the lower fee, 0.055% against 0.05775%. But last year its total was higher, 0.08% against 0.07%. Its fee has been cut slightly since. So which is cheaper? They're too close to call. A 0.01% gap on ¥1,000,000 is about ¥100 a year, and about ¥3,600 over 20 years at a made-up 3% growth.</p>
+<p><strong>That's good news:</strong> once the list is right and the cost is low, you can stop searching. Between 0.07% and 1.5% the choice matters a lot. Between 0.07% and 0.08% it doesn't.</p>
+<p><strong>Size</strong> (純資産) matters only if it's tiny. A fund that shrinks below <a href="https://www.am.mufg.jp/pdf/koumokuromi/253425/253425_20260725.pdf">a billion units</a> can be closed early (繰上償還, くりあげしょうかん), and you'd get your slice back at that day's price. All six are far bigger.</p>
+
+<h2>Round 4 · Compare</h2>
+<form class="quiz">
+<fieldset data-answer="c" data-why="総経費率 adds the extras to the yearly fee, so it&#x27;s the full cost.">
+<legend><span class="qn">10.</span> A waiter wants everything a fund cost to hold last year in one number. Which one?</legend>
+<label><input type="radio" name="q10" value="a"> 基準価額</label>
+<label><input type="radio" name="q10" value="b"> 純資産</label>
+<label><input type="radio" name="q10" value="c"> 総経費率</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="The same list gives nearly the same result, and the gap is about ¥100 a year on ¥1,000,000.">
+<legend><span class="qn">11.</span> Two funds copy one list. Their total costs are 0.07% and 0.08%. What should a buyer do?</legend>
+<label><input type="radio" name="q11" value="a"> Pick either and move on</label>
+<label><input type="radio" name="q11" value="b"> Wait until they're equal</label>
+<label><input type="radio" name="q11" value="c"> Buy half of each to be safe</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="Different lists do different things. Cost only compares funds that copy the same list.">
+<legend><span class="qn">12.</span> A US fund costs 0.08% and a balanced fund 0.17%. Is the US fund the better choice?</legend>
+<label><input type="radio" name="q12" value="a"> Yes, it's cheaper to hold</label>
+<label><input type="radio" name="q12" value="b"> Not from cost alone</label>
+<label><input type="radio" name="q12" value="c"> No, higher cost is safer</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>Spot the mistake</h2>
+<p>A plan, then some notes. Click the line that's wrong.</p>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;1. Decide which list I want: the whole world.&quot;, &quot;2. Find the funds that copy that list.&quot;, &quot;3. Buy the one that rose most last year.&quot;, &quot;4. Check that it fits in つみたて.&quot;], &quot;bug&quot;: [2], &quot;happens&quot;: &quot;Funds copying one list rise by almost the same amount. A bigger rise usually means a different list, not a better fund.&quot;, &quot;why&quot;: &quot;Last year&#x27;s winner tells you about last year. What you can compare in advance is the cost.&quot;, &quot;fix&quot;: {&quot;from&quot;: [2], &quot;to&quot;: [&quot;3. Compare what they cost to hold.&quot;]}}"></figure>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;I hold a world fund, for companies in 47 countries.&quot;, &quot;I&#x27;ll add an S&amp;P 500 fund to spread my money more.&quot;, &quot;Both have low yearly fees.&quot;, &quot;Both fit in つみたて.&quot;], &quot;bug&quot;: [1], &quot;happens&quot;: &quot;Half and half, about 82% of the money is in American companies. In the world fund alone it was about 65%.&quot;, &quot;why&quot;: &quot;The world fund already holds those companies. Adding them again concentrates your money. It&#x27;s a bet on America, which you may want, but it isn&#x27;t more spread.&quot;, &quot;fix&quot;: {&quot;from&quot;: [1], &quot;to&quot;: [&quot;The world fund already has them. One fund can be enough.&quot;]}}"></figure>
+
+<h2>5 · Your turn: choose on paper</h2>
+<ol>
+<li><strong>Pick a kind.</strong> World, US, Japan or balanced. Use the 58% question, not the ranking.</li>
+<li><strong>Find two funds of that kind</strong> on Rakuten's site, from different companies if you can.</li>
+<li><strong>Write down four things for each:</strong> what it copies (連動する), its yearly fee (信託報酬), つみたて 可能 or not, and its size (純資産).</li>
+<li><strong>Finish these sentences:</strong></li>
+</ol>
+<p class="callout">“I'd choose ___, which owns ___. I chose this kind because ___. It costs ___% a year. If it fell by half, I would ___.”</p>
+<p>If you can fill every gap, you understand your choice better than a ranking could tell you. If the last gap is hard, that's normal. Lesson 5 is about exactly that.</p>
+
+<h2>Round 5 · From memory</h2>
+<p>Don't scroll up.</p>
+<form class="quiz">
+<fieldset data-answer="a" data-why="The list decides what you own and how far it can fall. Cost comes second.">
+<legend><span class="qn">13.</span> What should you decide first when choosing a fund?</legend>
+<label><input type="radio" name="q13" value="a"> What it holds</label>
+<label><input type="radio" name="q13" value="b"> What it costs</label>
+<label><input type="radio" name="q13" value="c"> What it returned</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="目論見書 is the prospectus. It has the risks and the total cost.">
+<legend><span class="qn">14.</span> A pianist wants a fund's official guide, with its risks and costs. Which document is it?</legend>
+<label><input type="radio" name="q14" value="a"> ランキング</label>
+<label><input type="radio" name="q14" value="b"> 口座区分</label>
+<label><input type="radio" name="q14" value="c"> 目論見書</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="About two-thirds of the world list is American already.">
+<legend><span class="qn">15.</span> A gardener adds an S&P 500 fund to her world fund. What has she done?</legend>
+<label><input type="radio" name="q15" value="a"> Spread her money wider</label>
+<label><input type="radio" name="q15" value="b"> Bet more on America</label>
+<label><input type="radio" name="q15" value="c"> Cut her yearly fees</label>
+<div class="fb"></div></fieldset>
+</form>
+<p class="score"></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> the 目論見書 of the fund you chose. On its Rakuten page, open 目論見書, then find three things: 投資リスク, 信託報酬 and 総経費率. It's in Japanese, but you now know the words that matter.</p>
+<p class="callout">Anything unclear? Ask your teacher (Claude): “world or US?”, “should I add bonds?”, or “what does this line in the 目論見書 mean?” Tell me the kind you chose, how you finished the sentences, and which questions you missed. Lesson 5 sets a monthly amount and a plan for when prices fall.</p>
+<p class="note">Facts checked on 25 December 2026: fees and sizes from Rakuten's pages of 24 December, total costs from each fund's 目論見書 (years ending April or July 2026). This course explains how to judge a fund. It isn't personal financial advice.</p>
+</main>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/stepper.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/spotbug.js"></script>
+<script src="../assets/fx.js"></script>
+</body>
+</html>
