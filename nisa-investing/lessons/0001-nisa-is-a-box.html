@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-ledger">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0001 · NISA: the box where profits aren't taxed</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">NISA investing course</a> · Lesson 0001 · <a href="../reference/nisa.html">NISA cheat sheet</a></nav>
+
+<h1>NISA: the box where profits aren't taxed</h1>
+<p class="subtitle">One win: know what a NISA does and doesn't do, and confirm that yours is open and ready.</p>
+<p>You don't buy anything in this lesson. About 15 minutes, plus a 5-minute check in your own account at the end.</p>
+<p class="score"></p>
+
+<h2>1 · Account, box, product</h2>
+<p>Most confusion about NISA comes from mixing up three different things. Step through where ¥10,000 goes:</p>
+<figure class="stepper">
+<div class="frame" data-caption="<strong>Cash at your bank.</strong> Nothing is invested."><span class="chip">bank</span> <span class="mbox none" data-t="cash">¥10,000</span></div>
+<div class="frame" data-caption="<strong>The account.</strong> You move the money to your securities account (証券口座), here at Rakuten. It's still cash, so still not invested."><span class="chip">bank</span><span class="marrow">transfer</span><span class="mbox left" data-t="Rakuten account"><span class="mbox none" data-t="cash">¥10,000</span></span></div>
+<div class="frame" data-caption="<strong>The box.</strong> Inside the account are separate boxes. The difference that matters today: how profits are taxed."><span class="mbox left" data-t="Rakuten account"><span class="mbox none" data-t="cash">¥10,000</span><span class="mbox left" data-t="taxable">empty</span><span class="mbox" data-t="NISA">empty</span></span></div>
+<div class="frame" data-caption="<strong>The product.</strong> You buy a fund and choose the NISA box on the order. Now you're invested."><span class="mbox left" data-t="Rakuten account"><span class="mbox left" data-t="taxable">empty</span><span class="mbox hl" data-t="NISA"><span class="mbox" data-t="fund">¥10,000</span></span></span></div>
+</figure>
+<ul>
+<li><strong>Fund</strong> (投資信託, often 投信): a product that pools many people's money and invests it in many things at once (<a href="https://www.fsa.go.jp/policy/nisa2/knowledge/index.html">FSA</a>). Its price moves every day, up or down. Lesson 3 opens one up.</li>
+<li><strong>Taxable account</strong> (特定口座 or 一般口座): the normal box. Profits are taxed.</li>
+<li><strong>NISA</strong> (ニーサ, 少額投資非課税制度): the box where profits aren't taxed. It's not a product and has no return of its own. What you put inside decides that.</li>
+</ul>
+<p><strong>Why it matters:</strong> an open NISA can sit empty for years, and cash in your account isn't in it. You choose the box on every order (the field is 口座区分), and you <a href="https://www.jsda.or.jp/shijyo/seido/tax/files/202509_nisa_qa.pdf">can't move a fund into the NISA later</a> (Q14).</p>
+
+<h2>Round 1 · Which is which?</h2>
+<form class="quiz">
+<fieldset data-answer="b" data-why="The NISA is the box. Aya bought some product, such as a fund, inside it. The product decides whether she gains or loses.">
+<legend><span class="qn">1.</span> Aya says: “I bought some NISA today.” What's wrong with that?</legend>
+<label><input type="radio" name="q1" value="a"> NISA is a loan, not savings</label>
+<label><input type="radio" name="q1" value="b"> NISA is a box, not a product</label>
+<label><input type="radio" name="q1" value="c"> NISA is a bank, not a broker</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="Money only becomes an investment when you buy something. Until then it&#x27;s cash waiting in the account.">
+<legend><span class="qn">2.</span> Ken moves ¥50,000 from his bank to his securities account and stops there. What does he own?</legend>
+<label><input type="radio" name="q2" value="a"> ¥50,000 of a NISA fund</label>
+<label><input type="radio" name="q2" value="b"> ¥50,000 of mixed shares</label>
+<label><input type="radio" name="q2" value="c"> ¥50,000 of waiting cash</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="The box is chosen on each order. An open NISA stays empty until an order names it.">
+<legend><span class="qn">3.</span> Mia's NISA is open. She buys a fund, but the order says 特定口座. Where is the fund?</legend>
+<label><input type="radio" name="q3" value="a"> In her taxable account</label>
+<label><input type="radio" name="q3" value="b"> In her new NISA account</label>
+<label><input type="radio" name="q3" value="c"> In both, half and half</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>2 · What the box saves you</h2>
+<p>Outside a NISA, Japan takes <strong>20.315%</strong> of your profit: <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1476.htm">15.315% national tax plus 5% residents' tax</a>. Only the profit is taxed, never the money you put in. Inside a NISA, <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1535.htm">that tax is zero</a>, both on the gain when you sell and on payouts along the way (分配金, 配当).</p>
+<p>Switch the price and the box:</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;You sell at&quot;, &quot;options&quot;: [&quot;¥600,000&quot;, &quot;¥1,000,000&quot;, &quot;¥400,000&quot;]}, {&quot;label&quot;: &quot;Held in&quot;, &quot;options&quot;: [&quot;taxable account&quot;, &quot;NISA&quot;]}], &quot;code&quot;: &quot;You bought a fund for ¥500,000.\nYears later you sell all of it for {0}.\nIt was held in: {1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;profit ¥100,000 · tax ¥20,315 · you receive ¥579,685&quot;, &quot;0|1&quot;: &quot;profit ¥100,000 · tax ¥0 · you receive ¥600,000&quot;, &quot;1|0&quot;: &quot;profit ¥500,000 · tax ¥101,575 · you receive ¥898,425&quot;, &quot;1|1&quot;: &quot;profit ¥500,000 · tax ¥0 · you receive ¥1,000,000&quot;, &quot;2|0&quot;: &quot;loss ¥100,000 · tax ¥0 · you receive ¥400,000&quot;, &quot;2|1&quot;: &quot;loss ¥100,000 · tax ¥0 · you receive ¥400,000&quot;}, &quot;warn&quot;: {&quot;2|1&quot;: &quot;Still a loss. A NISA only removes tax. It also has a catch: a loss inside it doesn&#x27;t count for tax, so it can&#x27;t lower the tax on profits you make elsewhere.&quot;}}"></figure>
+<h3>What to remember</h3>
+<ul>
+<li><strong>More profit, more saved.</strong> With no profit, the NISA saves you nothing.</li>
+<li><strong>It doesn't protect you.</strong> Prices fall inside a NISA exactly as they do outside, and you can get back less than you paid (元本割れ).</li>
+<li><strong>Losses don't count.</strong> For tax, a loss inside a NISA <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1535.htm">is treated as if it never happened</a>. Outside, a loss can be set against other investment profits.</li>
+</ul>
+<p>Why would the state give up this tax? The NISA exists to encourage ordinary households to build savings through small investments, modelled on <a href="https://www.fsa.go.jp/policy/nisa2/know/index.html">the UK's ISA</a>. That's also why the box has a size limit, which is the next lesson.</p>
+
+<h2>Round 2 · Tax, in and out of the box</h2>
+<form class="quiz">
+<fieldset data-answer="c" data-why="20.315% of the ¥100,000 profit is ¥20,315. The amount she first paid in isn&#x27;t taxed.">
+<legend><span class="qn">4.</span> A baker sells a fund from her taxable account with a ¥100,000 profit. How much tax?</legend>
+<label><input type="radio" name="q4" value="a"> ¥0, funds are exempt</label>
+<label><input type="radio" name="q4" value="b"> ¥2,031, around 2%</label>
+<label><input type="radio" name="q4" value="c"> ¥20,315, around 20%</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="Every yen of profit inside the NISA is tax-free. In a taxable account the tax would have been ¥60,945.">
+<legend><span class="qn">5.</span> A drummer sells a fund from his NISA with a ¥300,000 profit. How much tax?</legend>
+<label><input type="radio" name="q5" value="a"> ¥0, all of it is his</label>
+<label><input type="radio" name="q5" value="b"> ¥30,000, about 10%</label>
+<label><input type="radio" name="q5" value="c"> ¥60,945, about 20%</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="For tax, the loss doesn&#x27;t exist. That&#x27;s the price of also not having the gains taxed.">
+<legend><span class="qn">6.</span> A nurse sells a NISA fund for ¥100,000 less than she paid. What can the loss do for her tax?</legend>
+<label><input type="radio" name="q6" value="a"> Refund part of the loss</label>
+<label><input type="radio" name="q6" value="b"> Nothing: it isn't counted</label>
+<label><input type="radio" name="q6" value="c"> Cancel tax on other gains</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>3 · One person, one NISA</h2>
+<p>You can have a NISA at <a href="https://www.fsa.go.jp/policy/nisa2/know/index.html">only one company at a time</a>, counting every bank and broker. So “is my NISA open?” is really two questions: is there one, and is it at Rakuten? One opened at a bank years ago still counts.</p>
+<p>You can move it to another company, one calendar year at a time. For a given year, <a href="https://www.fsa.go.jp/policy/nisa2/question/">apply between 1 October of the year before and 30 September</a>, and before buying anything in the NISA that year.</p>
+
+<h2>Round 3 · Rules of the box</h2>
+<form class="quiz">
+<fieldset data-answer="c" data-why="Holdings can&#x27;t be moved into a NISA. Selling and buying again works, but any profit so far is taxed at the sale.">
+<legend><span class="qn">7.</span> Nao wants a fund from the taxable account to be in the NISA. What works?</legend>
+<label><input type="radio" name="q7" value="a"> Drag it over in the app</label>
+<label><input type="radio" name="q7" value="b"> Ask the tax office first</label>
+<label><input type="radio" name="q7" value="c"> Sell it, then buy it again</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="The tax office keeps the record across all companies. Rakuten says it can&#x27;t look up NISAs held elsewhere.">
+<legend><span class="qn">8.</span> Ren opened a NISA years ago and forgot where. Who can tell him?</legend>
+<label><input type="radio" name="q8" value="a"> The tax office, or e-Tax</label>
+<label><input type="radio" name="q8" value="b"> Rakuten's chat support</label>
+<label><input type="radio" name="q8" value="c"> Any bank he visits</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="One person, one NISA. A second application gets rejected, so Leo moves the one he has.">
+<legend><span class="qn">9.</span> Leo's NISA is at his bank, and he'd rather use Rakuten. What should he do?</legend>
+<label><input type="radio" name="q9" value="a"> Open a second NISA there</label>
+<label><input type="radio" name="q9" value="b"> Move his NISA to Rakuten</label>
+<label><input type="radio" name="q9" value="c"> Close the Rakuten account</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>4 · Your turn: is yours open?</h2>
+<p>Do this now, on a computer. The menu path comes from <a href="https://www.rakuten-sec.co.jp/web/nisa/support/">Rakuten's FAQ</a>.</p>
+<ol>
+<li>Go to rakuten-sec.co.jp by typing it or from your bookmarks, never from a link in an email. Log in.</li>
+<li>Open <strong>マイメニュー</strong> → <strong>基本情報（マイナンバー・ログイン関連）</strong> → the <strong>NISA・特定・未成年口座状況</strong> tab. Read the status next to <strong>NISA口座</strong>, and which year it's for.</li>
+<li>Not open there? Find out whether one is open elsewhere: log in to e-Tax with your My Number card → <strong>マイページ</strong> → <strong>NISA</strong>. It shows the company's name and the status. It only works if you've filed something with your My Number at the tax office before. If not, ask at your local tax office.</li>
+</ol>
+<p>Then pick what you saw:</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;You see&quot;, &quot;options&quot;: [&quot;NISA: open (開設済)&quot;, &quot;NISA: not open&quot;, &quot;tax office: open at another company&quot;, &quot;tax office: no NISA anywhere&quot;]}], &quot;code&quot;: &quot;My check says: {0}&quot;, &quot;out&quot;: {&quot;0&quot;: &quot;Done. You&#x27;re ready for the next lessons.&quot;, &quot;1&quot;: &quot;Don&#x27;t apply yet. First ask the tax office (step 3) whether one is open elsewhere.&quot;, &quot;2&quot;: &quot;Pick one: use it there, or move your NISA to Rakuten (金融機関変更).&quot;, &quot;3&quot;: &quot;Apply at Rakuten: log in and choose NISA口座を追加で開設.&quot;}, &quot;warn&quot;: {&quot;1&quot;: &quot;If you apply while another company holds your NISA, the tax office rejects the new one. Anything you already bought in it moves to a taxable account.&quot;}}"></figure>
+<p>If you do need to apply, Rakuten usually opens a provisional NISA within <a href="https://www.rakuten-sec.co.jp/web/info/info20261019-02.html">1–2 business days</a> online. The tax office's own check then takes <a href="https://www.rakuten-sec.co.jp/web/nisa/startup/">about 1–2 weeks</a>.</p>
+
+<h2>Spot the mistake</h2>
+<p>A friend shows you a plan and some notes. Click the line that's wrong.</p>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;1. Log in to Rakuten Securities.&quot;, &quot;2. Check that my NISA is open.&quot;, &quot;3. Pick a fund.&quot;, &quot;4. Leave the account type (口座区分) on taxable.&quot;, &quot;5. Sell in 20 years and pay no tax.&quot;], &quot;bug&quot;: [3], &quot;happens&quot;: &quot;The fund sits in the taxable account. A ¥100,000 profit costs ¥20,315 in tax.&quot;, &quot;why&quot;: &quot;Having a NISA doesn&#x27;t put anything in it. You choose the account on each order, and you can&#x27;t move the fund across later.&quot;, &quot;fix&quot;: {&quot;from&quot;: [3], &quot;to&quot;: [&quot;4. Set the account type (口座区分) to NISA.&quot;]}}"></figure>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;Profits inside my NISA aren&#x27;t taxed.&quot;, &quot;I can have one NISA, at one company.&quot;, &quot;If my fund falls, the NISA covers the loss.&quot;, &quot;Cash waiting in my account isn&#x27;t invested yet.&quot;], &quot;bug&quot;: [2], &quot;happens&quot;: &quot;Bought for ¥500,000, sold for ¥400,000: ¥100,000 is gone, NISA or not.&quot;, &quot;why&quot;: &quot;A NISA changes the tax, never the price. What protects you is what you buy, how long you hold it, and not investing money you&#x27;ll need soon. Later lessons cover all three.&quot;, &quot;fix&quot;: {&quot;from&quot;: [2], &quot;to&quot;: [&quot;If my fund falls, I lose money, and that loss can&#x27;t lower my other tax.&quot;]}}"></figure>
+
+<h2>Round 4 · From memory</h2>
+<p>Don't scroll up.</p>
+<form class="quiz">
+<fieldset data-answer="a" data-why="The tax changes, the price doesn&#x27;t. A 30% fall is a 30% fall in either box.">
+<legend><span class="qn">10.</span> Prices fall 30% the week after Yui buys in her NISA. What does the NISA do?</legend>
+<label><input type="radio" name="q10" value="a"> Nothing: it only cuts tax</label>
+<label><input type="radio" name="q10" value="b"> It pays back up to half</label>
+<label><input type="radio" name="q10" value="c"> It pauses the fund's price</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="The tax office rejects the second NISA, and purchases already made in it move to a taxable account.">
+<legend><span class="qn">11.</span> Omar forgot his NISA at a bank, opens one at Rakuten and buys a fund. What happens to it?</legend>
+<label><input type="radio" name="q11" value="a"> It's sold and refunded</label>
+<label><input type="radio" name="q11" value="b"> It stays tax-free anyway</label>
+<label><input type="radio" name="q11" value="c"> It moves to a taxable box</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="Two things must be true: the NISA is open, and the order names it. Moving cash does neither.">
+<legend><span class="qn">12.</span> Which step actually puts money to work inside a NISA?</legend>
+<label><input type="radio" name="q12" value="a"> Moving cash to the broker</label>
+<label><input type="radio" name="q12" value="b"> Ordering a fund into it</label>
+<label><input type="radio" name="q12" value="c"> Getting the NISA approved</label>
+<div class="fb"></div></fieldset>
+</form>
+<p class="score"></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> <a href="https://www.fsa.go.jp/policy/nisa2/know/index.html">NISAを知る</a>, the Financial Services Agency's one-page guide. It's in Japanese, so use your browser's translation if you need it. Read it down to the picture of the limits, which is where lesson 2 starts.</p>
+<p class="callout">Anything unclear? Ask your teacher (Claude): “what's the difference between 特定口座 and 一般口座?”, “my status page says something else”, or “is it bad that mine sat empty?” Tell me what your check showed, and the next lesson will start from there.</p>
+<p class="note">Facts checked on 25 December 2026. This course explains how things work. It isn't personal financial advice, and it doesn't fit US citizens or green card holders, whose US tax rules treat Japanese funds differently.</p>
+</main>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/stepper.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/spotbug.js"></script>
+<script src="../assets/fx.js"></script>
+</body>
+</html>

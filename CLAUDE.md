@@ -1,6 +1,6 @@
 # Learning repo
 
-One folder per topic, each a course built with the `/mattpocock-skills:teach` skill (the learner starts it; it can't be auto-invoked). Current course: `go-samber-mo/` (samber/mo, pinned in its `go.mod`); its entry page is `go-samber-mo/index.html`. A new course is also listed in the root `index.html`, the landing page of https://learning.nanders.app.
+One folder per topic, each a course built with the `/mattpocock-skills:teach` skill (the learner starts it; it can't be auto-invoked). Current courses, each entered at its `index.html`: `go-samber-mo/` (samber/mo, pinned in its `go.mod`) and `nisa-investing/` (NISA at Rakuten Securities). A new course is also listed in the root `index.html`, the landing page of https://learning.nanders.app.
 
 What the learner prefers in every course is under "The learner" below. A course's own decisions live in its `NOTES.md`: read it before changing that course and append new ones there. A new preference about how the learner learns or reads, whatever the topic, goes under "The learner" instead.
 
@@ -23,7 +23,7 @@ The learner starts every course and lesson with Matt Pocock's teach skill (`/mat
 2. **Assets:** copy `go-samber-mo/assets/` into the new course's `assets/` rather than writing new ones: `style.css` imports `../../assets/themes.css`, so it works as is from the same depth. Then:
    - in the copied `quiz.js`, change `REVIEW_KEY` (and the same key in the course's `index.html`) to the course's own name, such as `investing-basics:missed`, or the courses share one review list on the site;
    - `code.js` colours Go only: for another language, give it that language's rules or leave code uncoloured.
-3. **Theme:** reuse a theme in `/assets/themes.css` when the type matches (`theme-code` for programming). For a new type, add `theme-<type>` there by the Themed rule: its light palette, its dark one inside the `screen and (prefers-color-scheme: dark)` block, and its class in both shared lists that hold `--good`, `--bad`, `--warn` and the `--tk-*` code colours, or it loses them.
+3. **Theme:** reuse a theme in `/assets/themes.css` when the type matches (`theme-code` for programming, `theme-ledger` for money). For a new type, add `theme-<type>` there by the Themed rule: its light palette, its dark one inside the `screen and (prefers-color-scheme: dark)` block, and its class in both shared lists that hold `--good`, `--bad`, `--warn` and the `--tk-*` code colours, or it loses them.
 4. **Pages:** `<html lang="en" class="theme-<type>">` on every page.
 5. **Landing page:** a row in the root `index.html` with a 24px icon in the lucide style (stroke 1.8, round caps) inside `<span class="icon theme-<type>">`, and a row in the README's Topics table.
 

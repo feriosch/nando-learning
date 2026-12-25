@@ -37,8 +37,21 @@
   --code: #e9ece9;
 }
 
+/* Ledger: money and investing courses. Cool account-book paper with blue ink. */
+.theme-ledger {
+  --bg: #eff2f6;
+  --surface: #fcfdfe;
+  --ink: #1a1e24;
+  --sub: #58616d;
+  --line: #d8dee6;
+  --fill: #e3e8ef;
+  --accent: #1f5591;
+  --accent-ink: #ffffff;
+  --code: #e8ecf2;
+}
+
 /* What every theme shares in light: answers, warnings and code colouring. */
-.theme-paper, .theme-code {
+.theme-paper, .theme-code, .theme-ledger {
   --good: #256d2c;
   --bad: #b3261e;
   --warn: #8a5a12;
@@ -75,7 +88,19 @@
     --code: #232725;
   }
 
-  .theme-paper, .theme-code {
+  .theme-ledger {
+    --bg: #101317;
+    --surface: #1a1e24;
+    --ink: #e7ebf0;
+    --sub: #9aa4b1;
+    --line: #2d343d;
+    --fill: #262c35;
+    --accent: #8dbdf2;
+    --accent-ink: #0a1a2c;
+    --code: #222830;
+  }
+
+  .theme-paper, .theme-code, .theme-ledger {
     --good: #7cc98a;
     --bad: #f28b80;
     --warn: #e3b35a;
