@@ -9,6 +9,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 | Topic | What it covers | Start here |
 |---|---|---|
 | [`go-samber-mo/`](go-samber-mo/) | [samber/mo](https://github.com/samber/mo) for Go: Option, Result, Either, Do and Fold | [`index.html`](go-samber-mo/index.html) |
+| [`nisa-investing/`](nisa-investing/) | Investing from zero with NISA at Rakuten Securities (楽天証券) in Japan | [`index.html`](nisa-investing/index.html) |
 
 ## Inside a topic
 

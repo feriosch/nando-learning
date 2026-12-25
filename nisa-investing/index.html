@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-ledger">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NISA investing course</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course">NISA investing course · Home · <a href="MISSION.md">Mission</a> · <a href="RESOURCES.md">Resources</a></nav>
+<h1>Investing with NISA in Japan</h1>
+<p class="subtitle">From zero to an automatic monthly purchase at Rakuten Securities (楽天証券), understanding every step.</p>
+
+<h2>Review: questions you missed</h2>
+<p id="review-intro"></p>
+<p class="score"></p>
+<form class="quiz" id="review"></form>
+<p><button type="button" id="review-clear" class="sb-show" hidden>Clear the review list</button></p>
+
+<h2>Lessons</h2>
+<ol class="course-list">
+<li><a href="lessons/0001-nisa-is-a-box.html"><strong>NISA: the box where profits aren't taxed</strong></a>
+  <span>Account, box and product; what the box saves; is yours open? <em>12 questions, money stepper, tax lab, a check in your own account.</em></span></li>
+</ol>
+
+<h2>Cheat sheets</h2>
+<ul class="course-list">
+<li><a href="reference/nisa.html"><strong>NISA</strong></a> <span>rules, tax, how to check yours, words on the screen</span></li>
+</ul>
+<p class="note">Facts are checked against the Financial Services Agency, the National Tax Agency and Rakuten Securities, and each page says when. This course explains how things work; it isn't personal financial advice. Questions, confusion, or a lesson idea? Ask your teacher (Claude).</p>
+</main>
+<script>
+// Fill the review list before quiz.js wires up the questions.
+(() => {
+  let all = {};
+  try { all = JSON.parse(localStorage.getItem('nisa-investing:missed')) || {}; } catch { /* storage blocked */ }
+  const ids = Object.keys(all).sort((a, b) => all[a].at - all[b].at);
+  const intro = document.getElementById('review-intro');
+  if (!ids.length) {
+    intro.textContent = 'Nothing to review yet. Questions you miss on the first try in any lesson show up here, so you can retry them later. Answer one right on the first try and it leaves the list.';
+    document.querySelectorAll('.score').forEach(e => e.remove());
+    return;
+  }
+  intro.textContent = `${ids.length} question${ids.length > 1 ? 's' : ''} you missed, oldest first. Get one right on the first try and it leaves the list.`;
+  const form = document.getElementById('review');
+  ids.forEach((id, n) => {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = all[id].html;
+    const fs = tmp.firstElementChild;
+    fs.dataset.reviewId = id;
+    fs.querySelectorAll('input').forEach(i => { i.name = 'review-' + n; });
+    const from = document.createElement('a');
+    from.className = 'review-from'; from.href = 'lessons/' + all[id].page; from.textContent = 'from ' + all[id].lesson;
+    fs.querySelector('legend').append(' ', from);
+    form.append(fs);
+  });
+  const clear = document.getElementById('review-clear');
+  clear.hidden = false;
+  clear.onclick = () => { localStorage.removeItem('nisa-investing:missed'); location.reload(); };
+})();
+</script>
+<script src="assets/quiz.js"></script>
+<script src="assets/fx.js"></script>
+</body>
+</html>
