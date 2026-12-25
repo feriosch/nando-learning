@@ -4,4 +4,4 @@ Funds, indexes, fees and diversification all need explaining from the start. A R
 
 **Evidence**: self-reported at the first session (2026-12-25).
 
-**Implications**: if the check finds no NISA at Rakuten, or one somewhere else, teach opening or changing provider before the first purchase.
+**Implications**: the lesson 0001 check is done, so opening a NISA or changing provider doesn't need teaching. Go straight on to limits, funds and the first purchase.

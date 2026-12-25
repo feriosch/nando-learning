@@ -244,3 +244,20 @@ figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams
   .fx { opacity:1 !important; transform:none !important; }
   .lab-picker button:not(.on) { display:none; }
 }
+
+/* ---------- NISA box (nisabox.js) ---------- */
+figure.nisabox { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
+.nb-act { margin:1rem 0 1.2rem; }
+.nb-act button:disabled { opacity:.4; cursor:default; }
+.nb-row { display:grid; grid-template-columns:9.5rem 1fr 8.5rem; align-items:center; gap:.8rem; margin:.5rem 0; font-size:15px; }
+.nb-row b { font-variant-numeric:tabular-nums; text-align:right; }
+.nb-bar { display:flex; height:14px; border-radius:7px; overflow:hidden; background:var(--fill); }
+.nb-life .nb-bar { height:30px; border-radius:10px; }
+.nb-bar i { width:0; transition:width .3s ease; }
+.nisabox .t { --c:var(--good); } .nisabox .g { --c:var(--accent); }
+.nb-bar i, .nb-key span::before { background:var(--c); }
+.nisabox .lock, .nb-key .lock::before { background:repeating-linear-gradient(45deg, var(--sub) 0 3px, transparent 3px 7px); }
+.nb-key { display:flex; flex-wrap:wrap; gap:.3rem 1.2rem; font-size:14px; color:var(--sub); }
+.nb-key .lock { background:none; }
+.nb-key span::before { content:""; display:inline-block; width:12px; height:12px; margin-right:.4rem; border-radius:3px; vertical-align:-1px; }
+.nb-msg { min-height:3.2em; margin:0; }
