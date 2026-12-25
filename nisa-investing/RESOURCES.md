@@ -18,6 +18,10 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Menu paths and opening steps. Use for: anything about where to click. Rakuten also sells products: use it for procedures, not for what to buy.
 - [Rakuten: 2027 NISA schedule](https://www.rakuten-sec.co.jp/web/info/info20261019-02.html)
   Which orders count towards which year. Use for: the first-purchase lesson.
+- [Rakuten: NISAつみたて投資枠 setup guide](https://www.rakuten-sec.co.jp/smartphone/rfund/guide/sousa/sousa_nisatsumitate.html), [ways to pay and dates](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/way.html), [changing](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/sousa_tsumitate_henko.html) and [stopping](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/sousa_tsumitate_kaijyo.html)
+  Every screen with pictures, and the deadline for each way to pay. Use for: setting up, changing or stopping a 積立.
+- [FSA: phishing warning](https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html)
+  How brokerage logins get stolen, and what to do. Use for: any lesson that sends the learner to log in.
 - [IMAJ: 投資信託を学ぼう](https://www.imaj.or.jp/study/investmenttrust/)
   The fund industry association's basics, a page per topic. Use for: what a fund is, 基準価額 and payouts, every fee, what happens if a company fails.
 - [Investor.gov: Index Fund](https://www.investor.gov/introduction-investing/investing-basics/glossary/index-fund)

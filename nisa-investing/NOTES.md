@@ -15,4 +15,7 @@
 - The learner writes a fund choice and "if it fell by half, I would ___". Ask for both before lesson 0005, which builds on the second. Keep them out of this repo.
 - Lesson 0005's crash figures are worked out from MSCI's month-end levels (index 892400, net, JPY), buying at each month-end, no fund fees. Only results are published: the levels are MSCI's, so keep the series out of the repo.
 - The learner fills a crash plan in lesson 0005. Ask which gap was hardest, never for the yen amounts, before lesson 0006.
-- Next, in order: 0006 the first 積立 at Rakuten, including which year a purchase counts for.
+- Lesson 0006 follows Rakuten's public setup guide (labels from its phone screenshots), not the learner's own screens. If theirs differ, fix the practice screens. Its lab uses January to March 2027 dates from Rakuten's calendar: redo it for later readers.
+- Lesson 0006 added `assets/practice.js`, a mock app to tap through. Reuse it for any other screen.
+- Rakuten's guides show 変更 and 解除 for a 積立, and no pause.
+- The planned lessons end with 0006. Write a learning record once the learner says the first purchase arrived. Ideas after that: a once-a-year check, selling, iDeCo.
