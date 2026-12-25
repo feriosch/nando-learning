@@ -18,6 +18,14 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Menu paths and opening steps. Use for: anything about where to click. Rakuten also sells products: use it for procedures, not for what to buy.
 - [Rakuten: 2027 NISA schedule](https://www.rakuten-sec.co.jp/web/info/info20261019-02.html)
   Which orders count towards which year. Use for: the first-purchase lesson.
+- [IMAJ: 投資信託を学ぼう](https://www.imaj.or.jp/study/investmenttrust/)
+  The fund industry association's basics, a page per topic. Use for: what a fund is, 基準価額 and payouts, every fee, what happens if a company fails.
+- [Investor.gov: Index Fund](https://www.investor.gov/introduction-investing/investing-basics/glossary/index-fund)
+  The US regulator's short definition, in English. Use for: index and active funds.
+- [MSCI ACWI factsheet (PDF, monthly)](https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf)
+  Countries, top ten and past returns of the "all country" index. Use for: what オルカン funds hold, and how far they have fallen.
+- [FSA: つみたて投資枠 product list](https://www.fsa.go.jp/policy/nisa2/products/index.html)
+  Every product allowed in つみたて. Use for: checking a fund qualifies, and the fee averages and caps.
 
 ## Wisdom (Communities)
 

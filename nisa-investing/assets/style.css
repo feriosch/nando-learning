@@ -246,7 +246,7 @@ figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams
 }
 
 /* ---------- NISA box (nisabox.js) ---------- */
-figure.nisabox { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
+figure.nisabox, figure.bars { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
 .nb-act { margin:1rem 0 1.2rem; }
 .nb-act button:disabled { opacity:.4; cursor:default; }
 .nb-row { display:grid; grid-template-columns:9.5rem 1fr 8.5rem; align-items:center; gap:.8rem; margin:.5rem 0; font-size:15px; }
