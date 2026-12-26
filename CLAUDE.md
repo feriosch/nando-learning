@@ -6,7 +6,7 @@ What the learner prefers in every course is under "The learner" below. A course'
 
 ## The learner
 
-- **Reads on a MacBook or an iPad**, rarely an iPhone. Light themes in daylight, since dark ones tire the eyes; dark only when the system is in dark mode.
+- **Reads on a MacBook, an iPad and an iPhone 17**, so every page has to work on all three. Light themes in daylight, since dark ones tire the eyes; dark only when the system is in dark mode.
 - **Practice lives in the HTML**, not in exercise files: many questions, and for code topics, choosing between snippets.
 - **Visuals, animation and "switch it and see"** help a lot: interactive diagrams, labs and builders in every lesson. Respect `prefers-reduced-motion`.
 - **Wants the why** behind a design, not just the rule: keep explaining choices.
@@ -38,6 +38,10 @@ Every lesson and every change to one meets all of these:
 - **Visual.** The teach skill builds the lesson; this repo's look and widgets go on top of it. Animate what changes: a value moving through a pipeline, a box filling, an answer landing (`fx.js`, `stepper.js`, `railway.js`, the quiz's pop and shake). Take input visually: tap a choice, flip a pill, drag to order, click the line, rather than typing an answer. When a lesson needs a widget that doesn't exist yet, add it to the course's `assets/` with its usage in a header comment, as the others have. Keep motion short (about 300ms, as in Nando) and CSS-only, so `prefers-reduced-motion` turns it off.
 - **Fair quizzes.** Three options of similar length, numbered legends (`<span class="qn">`), a `data-why` on every question. `quiz.js` doesn't shuffle, so spread right answers evenly: shuffle positions within each block of three questions.
 - **Themed.** Every page has its course's theme on `<html>` (`<html lang="en" class="theme-code">` for programming courses) and colours only with the theme tokens (`var(--accent)`, `var(--surface)`…) from `/assets/themes.css`, which a course's `style.css` imports. A course of a new type gets its own light theme, with a dark variant for the system's dark mode, after nando-web's `nando-design` skill: every text colour at least 4.5:1 on `bg`, `surface`, `fill` and `code`, and an icon for its row on the root `index.html`.
+- **Fits a phone.** Every lesson, cheat sheet and course home works on an iPhone 17 (402px wide), with no sideways scrolling of the page. The rules are the "phones" block in each course's `style.css`: change it in every course at once, and leave the Mac and iPad layouts alone.
+  - A table with four or more columns, or long text in three, is `<table class="cards">`: the first row holds the `<th>`s, and every `<td>` but the first in a row has `data-label="<its column>"`. It stacks into cards on a phone.
+  - Buttons, answers and puzzle lines are at least 44px tall there. A new widget gets its own phone rules when it's added.
+  - Bars and pictures stay wide enough to read. Something that fits can still be squashed to nothing, so look at it. Only railway diagrams scroll sideways, inside their box.
 - **Readable code.** Lines under ~70 characters; comments on their own line, because a wrapped trailing comment reads as code. Load `code.js` before `spotbug.js`.
 - **Linked.** Ends with "Read next" (a primary source) and a callout inviting follow-up questions. The previous lesson gets a "Next:" link, `index.html` lists the lesson, and the matching `reference/` cheat sheet gains its material.
 
@@ -52,7 +56,8 @@ Use Playwright (headless Chromium) on every touched page:
 - No `pageerror` or console errors.
 - Save screenshots to the scratchpad, never the repo.
 - Measure layout numerically (`getBoundingClientRect`) and wait for animations before trusting a screenshot.
-- Look at it at MacBook (1440×900) and iPad (834×1194) sizes, in light and dark (`colorScheme: 'dark'`).
+- Look at it at MacBook (1440×900), iPad (834×1194) and iPhone 17 (`devices['iPhone 17']`) sizes, in light and dark (`colorScheme: 'dark'`).
+- On the iPhone, step through every stepper and tap every lab button, then compare `scrollWidth` with 402, not with `innerWidth`: a phone zooms out to fit a page that is too wide, and `innerWidth` grows with it.
 
 ## Hosting
 
