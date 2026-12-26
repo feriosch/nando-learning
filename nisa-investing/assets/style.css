@@ -246,7 +246,7 @@ figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams
 }
 
 /* ---------- NISA box (nisabox.js) ---------- */
-figure.nisabox, figure.bars { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
+figure.nisabox, figure.bars, figure.looks { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
 .nb-act { margin:1rem 0 1.2rem; }
 .nb-act button:disabled { opacity:.4; cursor:default; }
 .nb-row { display:grid; grid-template-columns:9.5rem 1fr 8.5rem; align-items:center; gap:.8rem; margin:.5rem 0; font-size:15px; }
@@ -264,6 +264,12 @@ figure.nisabox, figure.bars { margin:1.8rem 0; padding:1.1rem 1.2rem; background
 .rm .nb-bar { grid-column:1 / -1; height:26px; border-radius:9px; }
 .rm .t { --c:var(--good); } .rm span { text-align:left; } .rm b { text-align:right; }
 .nb-msg { min-height:3.2em; margin:0; }
+
+/* ---------- looks (looks.js): one square per look, 25 to a row, so 25 years fill one ---------- */
+.lk-sum { margin:.2rem 0 .8rem; }
+.lk-grid { display:grid; grid-template-columns:repeat(25, 1fr); gap:3px; align-content:start; aspect-ratio:25 / 13; max-width:30rem; margin:0 auto; }
+.lk-grid i { aspect-ratio:1; border-radius:22%; background:color-mix(in srgb, var(--good) 22%, var(--surface)); animation: box-in .3s ease-out; }
+.lk-grid .dn { background:var(--bad); }
 
 /* ---------- practice (practice.js): tap through a mock app ---------- */
 .pr-goal { margin:0 0 .4rem; }

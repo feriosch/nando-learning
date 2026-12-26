@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-ledger">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0007 · After the first purchase</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">NISA investing course</a> · Lesson 0007 · <a href="0006-your-first-automatic-purchase.html">← 0006 First purchase</a> · <a href="../reference/nisa.html">NISA cheat sheet</a></nav>
+
+<h1>After the first purchase</h1>
+<p class="subtitle">One win: you can check a purchase in one minute, and your whole plan once a year.</p>
+<p>About 20 minutes. You can do this lesson before your first purchase arrives. Then you'll know what to expect.</p>
+<p class="score"></p>
+
+<h2>Round 1 · Warm-up from lessons 0003, 0005 and 0006</h2>
+<p>From memory first.</p>
+<form class="quiz">
+<fieldset data-answer="a" data-why="基準価額 is the price of 10,000 units. ¥10,000 ÷ 20,000 × 10,000 is 5,000 units.">
+<legend><span class="qn">1.</span> A barista buys ¥10,000 of a fund. Its 基準価額 is 20,000. How many units does he get?</legend>
+<label><input type="radio" name="q1" value="a"> 5,000口</label>
+<label><input type="radio" name="q1" value="b"> 10,000口</label>
+<label><input type="radio" name="q1" value="c"> 20,000口</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="The plan was written for exactly this day. The same yen now buys more units.">
+<legend><span class="qn">2.</span> Prices fall by half in a librarian's third year. Her money can stay for ten more years. What does her crash plan say?</legend>
+<label><input type="radio" name="q2" value="a"> Sell before it gets worse</label>
+<label><input type="radio" name="q2" value="b"> Wait in cash until it's calm</label>
+<label><input type="radio" name="q2" value="c"> Change nothing, keep paying in</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="受渡日 is the settlement date. It decides the year.">
+<legend><span class="qn">3.</span> Which date decides which year's NISA room a purchase uses?</legend>
+<label><input type="radio" name="q3" value="a"> The day you set it up</label>
+<label><input type="radio" name="q3" value="b"> The day it settles</label>
+<label><input type="radio" name="q3" value="c"> The day you log in</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>1 · The first week</h2>
+<p>A fund purchase isn't like a purchase in a shop. It takes several days, and at first your list looks empty. That's normal. Follow one purchase of ¥20,000 in a world fund:</p>
+<figure class="stepper">
+<div class="frame" data-caption="<strong>Mon 25 Jan: the order</strong> (注文, ちゅうもん). On your day, Rakuten sends it by itself. You don't have the fund yet."><span class="mbox none" data-t="cash">¥20,000</span><span class="marrow">order</span><span class="mbox left" data-t="your list">empty</span></div>
+<div class="frame" data-caption="<strong>Tue 26 Jan: the price is set</strong> (約定日, やくじょうび). The fund's price that day is 25,000, so ¥20,000 buys 8,000 units."><span class="mbox none" data-t="cash">¥20,000</span><span class="marrow">at 25,000</span><span class="mbox hl" data-t="units">8,000口</span></div>
+<div class="frame" data-caption="<strong>By Wed 27 Jan: it's in your list</strong> (保有商品一覧, ほゆうしょうひんいちらん, “list of what you hold”). Now you can see it."><span class="mbox left" data-t="your list"><span class="mbox hl" data-t="fund">8,000口</span></span></div>
+<div class="frame" data-caption="<strong>Mon 1 Feb: it settles</strong> (受渡日, うけわたしび). The money and the units change hands, and the purchase counts for this year's NISA room."><span class="mbox" data-t="NISA 2027"><span class="mbox" data-t="fund">8,000口</span></span></div>
+</figure>
+<p>The new word is <strong>約定日</strong>: <a href="https://www.rakuten-sec.co.jp/ITS/smt/smt_fu_ord_inquiry-01.html">the day the deal is made</a>. Its price is the one you pay. You can't know that price when the order goes in, and nobody else can either.</p>
+<p>How long it takes depends on the fund. <a href="https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/">A fund of Japanese companies often gets its price the same day. A fund of foreign ones gets it a working day later, or more</a>. It settles some days after that. For the six funds in lesson 4, it's the 4th to the 7th working day, counting the order day.</p>
+<p><strong>Try it.</strong> When would you see it?</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Order day&quot;, &quot;options&quot;: [&quot;Mon 25 Jan&quot;, &quot;Wed 24 Feb&quot;, &quot;Fri 12 Mar&quot;]}, {&quot;label&quot;: &quot;The fund&quot;, &quot;options&quot;: [&quot;world fund&quot;, &quot;Japan fund&quot;]}], &quot;code&quot;: &quot;Your order goes in on {0}.\nIt&#x27;s a {1}.&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;price set Tue 26 Jan · in your list by Wed 27 Jan · settles Mon 1 Feb&quot;, &quot;0|1&quot;: &quot;price set Mon 25 Jan · in your list by Tue 26 Jan · settles Thu 28 Jan&quot;, &quot;1|0&quot;: &quot;price set Thu 25 Feb · in your list by Fri 26 Feb · settles Wed 3 Mar&quot;, &quot;1|1&quot;: &quot;price set Wed 24 Feb · in your list by Thu 25 Feb · settles Mon 1 Mar&quot;, &quot;2|0&quot;: &quot;price set Mon 15 Mar · in your list by Tue 16 Mar · settles Fri 19 Mar&quot;, &quot;2|1&quot;: &quot;price set Fri 12 Mar · in your list by Mon 15 Mar · settles Wed 17 Mar&quot;}}"></figure>
+<p class="note">Here the world fund settles on the 6th working day and the Japan fund on the 4th. If the fund itself is closed that day (ファンド休業日), it takes longer. Your fund's page shows its own 約定日 and 受渡日.</p>
+
+<h2>2 · Did it go through?</h2>
+<p>Two lines answer that. Both are in <strong>購入・売却履歴</strong> (こうにゅう・ばいきゃくりれき), your history of buying and selling, in Rakuten's fund section (投資信託).</p>
+<p><strong>Line one is 注文状況</strong> (ちゅうもんじょうきょう), the <a href="https://www.rakuten-sec.co.jp/ITS/smt/smt_fu_ord_inquiry-01.html">status of the order</a>:</p>
+<table>
+<tr><th>It says</th><th>It means</th></tr>
+<tr><td style="white-space:nowrap"><strong>受付済み</strong><br>うけつけずみ</td><td>Received. The order is waiting.</td></tr>
+<tr><td style="white-space:nowrap"><strong>手続き中</strong><br>てつづきちゅう</td><td>In progress. It can't be cancelled any more.</td></tr>
+<tr><td style="white-space:nowrap"><strong>完了（約定）</strong><br>かんりょう<br>（やくじょう）</td><td><strong>Done.</strong> It's yours, and it's in your list.</td></tr>
+<tr><td style="white-space:nowrap"><strong>積立エラー</strong><br>つみたてエラー</td><td><strong>Nothing was bought.</strong> There wasn't enough money, or the card was refused. <a href="https://www.rakuten-sec.co.jp/ITS/smt/smt_fu_top-01.html">There's no second try this month, but the setting carries on</a>. After three in a row, a card setting stops.</td></tr>
+<tr><td style="white-space:nowrap"><strong>金額が調整されました</strong><br>きんがくが<br>ちょうせいされました</td><td>Bought, but for less, because the year's room was almost full.</td></tr>
+</table>
+<p><strong>Line two is 口座区分</strong>, the box. It should say <strong>NISAつみたて投資枠</strong>.</p>
+<p>If it says 特定 instead, that purchase is in the taxable account, and <a href="https://www.jsda.or.jp/shijyo/seido/tax/files/202609_nisa_qa.pdf">it can't be moved into the NISA</a> (Q15). It isn't lost: you still own it. Set up a new 積立 with the right box, and stop the old one, so that the next purchase lands in the NISA.</p>
+
+<h2>Round 2 · Has it arrived?</h2>
+<form class="quiz">
+<fieldset data-answer="c" data-why="A world fund gets its price a working day later, and shows up after that.">
+<legend><span class="qn">4.</span> A drummer's order for a world fund went in this morning. Tonight his list is empty. What's wrong?</legend>
+<label><input type="radio" name="q4" value="a"> The card was refused</label>
+<label><input type="radio" name="q4" value="b"> The order was cancelled</label>
+<label><input type="radio" name="q4" value="c"> Nothing, it takes days</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="One month is skipped. The setting carries on.">
+<legend><span class="qn">5.</span> A gardener sees 積立エラー for March. She fixes the payment. What happens in April?</legend>
+<label><input type="radio" name="q5" value="a"> It tries again as usual</label>
+<label><input type="radio" name="q5" value="b"> It buys two months' worth</label>
+<label><input type="radio" name="q5" value="c"> It has to be set up again</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="手続き中 is “in progress”. The status to wait for is 完了（約定）.">
+<legend><span class="qn">6.</span> A pilot's order says 手続き中. What does that tell him?</legend>
+<label><input type="radio" name="q6" value="a"> It was refused</label>
+<label><input type="radio" name="q6" value="b"> It's being processed</label>
+<label><input type="radio" name="q6" value="c"> It's finished</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>3 · Reading what you hold</h2>
+<p><a href="https://member.rakuten-sec.co.jp/ITS/qaS010101-006-02.html">保有商品一覧</a> shows a lot of numbers. Here is that same purchase a few weeks later, when the fund's price has gone from 25,000 to 25,500:</p>
+<table class="cards">
+<tr><th>Line</th><th>In the example</th><th>What it says</th></tr>
+<tr><td><strong>保有数量</strong><br>ほゆうすうりょう</td><td data-label="In the example">8,000口</td><td data-label="What it says">How many units (口) you hold.</td></tr>
+<tr><td><strong>基準価額</strong><br>きじゅんかがく</td><td data-label="In the example">25,500円</td><td data-label="What it says">Today's price of 10,000 units, from the last working day.</td></tr>
+<tr><td><strong>平均取得価額</strong><br>へいきんしゅとくかがく</td><td data-label="In the example">25,000円</td><td data-label="What it says">The average price you paid for 10,000 units.</td></tr>
+<tr><td><strong>取得総額</strong><br>しゅとくそうがく</td><td data-label="In the example">20,000円</td><td data-label="What it says"><strong>What you put in</strong>, for what you hold now.</td></tr>
+<tr><td><strong>評価額</strong><br>ひょうかがく</td><td data-label="In the example">20,400円</td><td data-label="What it says"><strong>What it's worth now</strong>: 8,000 × 25,500 ÷ 10,000. Some pages say 時価評価額.</td></tr>
+<tr><td><strong>評価損益</strong><br>ひょうかそんえき</td><td data-label="In the example">+400円, or +2.00%</td><td data-label="What it says"><strong>How far ahead or behind you are</strong>: worth now, minus what you put in.</td></tr>
+</table>
+<p><strong>You only need two of them:</strong> 取得総額, what you put in, and 評価損益, how far ahead or behind you are.</p>
+<p>The word 評価 (ひょうか) means “valued at”. The gain or loss is an estimate at today's price. Nothing is won or lost until you sell.</p>
+<p><strong>It may show a small minus on the first day.</strong> That isn't a fee: Rakuten's buying fee is ¥0. The price simply moved. It moves every working day.</p>
+<p><strong>Try it.</strong> The first purchase was at 25,000. A month later the price had fallen to 20,000, and the second ¥20,000 went in.</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;You&#x27;ve bought&quot;, &quot;options&quot;: [&quot;once: 25,000&quot;, &quot;twice: 25,000, then 20,000&quot;]}, {&quot;label&quot;: &quot;Price today&quot;, &quot;options&quot;: [&quot;20,000&quot;, &quot;22,500&quot;, &quot;25,500&quot;]}], &quot;code&quot;: &quot;¥20,000 each time. Bought {0}\n基準価額 today: {1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;評価額 16,000円 · 評価損益 −4,000円 (−20.00%)&quot;, &quot;0|1&quot;: &quot;評価額 18,000円 · 評価損益 −2,000円 (−10.00%)&quot;, &quot;0|2&quot;: &quot;評価額 20,400円 · 評価損益 +400円 (+2.00%)&quot;, &quot;1|0&quot;: &quot;評価額 36,000円 · 評価損益 −4,000円 (−10.00%)&quot;, &quot;1|1&quot;: &quot;評価額 40,500円 · 評価損益 +500円 (+1.25%)&quot;, &quot;1|2&quot;: &quot;評価額 45,900円 · 評価損益 +5,900円 (+14.75%)&quot;}}"></figure>
+<p>Pick “twice” and a price of 22,500. You're ahead, although the price is still below the one you first paid. The second month bought more units for the same money, and that pulled your average price down to about 22,222.</p>
+<p>You'll also see <strong>トータルリターン</strong>, total return. It counts from your very first purchase and <a href="https://member.rakuten-sec.co.jp/ITS/qaS010101-006-02.html">includes parts you've sold and payouts you've received</a>. If you've never sold and get no payouts, it's the same as 評価損益.</p>
+
+<h3>Practice run</h3>
+<p>These are practice screens with an invented fund. Tap what the goal asks for, and try the wrong ones too.</p>
+<figure class="practice" data-config="{&quot;screens&quot;: [{&quot;goal&quot;: &quot;Your day has passed. Find out whether the purchase went through.&quot;, &quot;title&quot;: &quot;投資信託&quot;, &quot;btns&quot;: [&quot;積立設定一覧&quot;, &quot;購入・売却履歴&quot;, &quot;ランキング&quot;], &quot;ok&quot;: 1, &quot;yes&quot;: &quot;Right. 履歴 (りれき) is history: what really happened.&quot;, &quot;no&quot;: {&quot;0&quot;: &quot;That&#x27;s the list of your settings. It says what should happen, not what did.&quot;, &quot;2&quot;: &quot;That&#x27;s a ranking of popular funds. It says nothing about your order.&quot;}}, {&quot;goal&quot;: &quot;Tap the line that says the purchase is done.&quot;, &quot;title&quot;: &quot;購入・売却履歴&quot;, &quot;rows&quot;: [[&quot;ファンド名&quot;, &quot;世界株式ファンド（例）&quot;]], &quot;btns&quot;: [&quot;取引種別：積立購入&quot;, &quot;注文状況：完了（約定）&quot;, &quot;受渡日：2027年2月1日&quot;], &quot;ok&quot;: 1, &quot;yes&quot;: &quot;Right. 完了 (かんりょう) means finished, and 約定 means the price is set.&quot;, &quot;no&quot;: {&quot;0&quot;: &quot;That&#x27;s the kind of order. 積立購入 is an automatic purchase.&quot;, &quot;2&quot;: &quot;That&#x27;s the day the money and the units change hands.&quot;}}, {&quot;goal&quot;: &quot;Tap the line that says profits won&#x27;t be taxed.&quot;, &quot;title&quot;: &quot;購入・売却履歴&quot;, &quot;rows&quot;: [[&quot;ファンド名&quot;, &quot;世界株式ファンド（例）&quot;], [&quot;注文状況&quot;, &quot;完了（約定）&quot;]], &quot;btns&quot;: [&quot;口座区分：NISAつみたて投資枠&quot;, &quot;注文金額：20,000円&quot;, &quot;引落方法：証券口座&quot;], &quot;ok&quot;: 0, &quot;yes&quot;: &quot;Right. The box is the one line worth checking twice.&quot;, &quot;no&quot;: {&quot;1&quot;: &quot;That&#x27;s how much you ordered.&quot;, &quot;2&quot;: &quot;That&#x27;s how you paid. It doesn&#x27;t decide the tax.&quot;}}, {&quot;goal&quot;: &quot;Now find out what you hold.&quot;, &quot;title&quot;: &quot;投資信託&quot;, &quot;btns&quot;: [&quot;購入・売却履歴&quot;, &quot;積立設定一覧&quot;, &quot;保有商品一覧&quot;], &quot;ok&quot;: 2, &quot;yes&quot;: &quot;Right. 保有 (ほゆう) means holding.&quot;, &quot;no&quot;: {&quot;0&quot;: &quot;You were just there. It shows orders, not what they&#x27;re worth today.&quot;, &quot;1&quot;: &quot;Those are the settings for future purchases.&quot;}}, {&quot;goal&quot;: &quot;Tap the line that says how much you&#x27;ve put in.&quot;, &quot;title&quot;: &quot;保有商品一覧&quot;, &quot;rows&quot;: [[&quot;ファンド名&quot;, &quot;世界株式ファンド（例）&quot;], [&quot;保有数量&quot;, &quot;8,000口&quot;]], &quot;btns&quot;: [&quot;評価額：20,400円&quot;, &quot;取得総額：20,000円&quot;, &quot;基準価額：25,500円&quot;], &quot;ok&quot;: 1, &quot;yes&quot;: &quot;Right. 取得総額 is everything you paid for what you hold.&quot;, &quot;no&quot;: {&quot;0&quot;: &quot;That&#x27;s what it&#x27;s worth now.&quot;, &quot;2&quot;: &quot;That&#x27;s the price of 10,000 units, the same for everyone who holds this fund.&quot;}}, {&quot;goal&quot;: &quot;Last one. Tap the line that says how far ahead or behind you are.&quot;, &quot;title&quot;: &quot;保有商品一覧&quot;, &quot;rows&quot;: [[&quot;ファンド名&quot;, &quot;世界株式ファンド（例）&quot;], [&quot;取得総額&quot;, &quot;20,000円&quot;]], &quot;btns&quot;: [&quot;評価損益：+400円&quot;, &quot;評価額：20,400円&quot;, &quot;平均取得価額：25,000円&quot;], &quot;ok&quot;: 0, &quot;yes&quot;: &quot;Right. Two taps to open, two lines to read. That&#x27;s the whole check.&quot;, &quot;no&quot;: {&quot;1&quot;: &quot;That&#x27;s the worth. You&#x27;d still have to take away what you paid.&quot;, &quot;2&quot;: &quot;That&#x27;s the average price you paid for 10,000 units.&quot;}}]}"></figure>
+
+<h2>Round 3 · Reading the numbers</h2>
+<form class="quiz">
+<fieldset data-answer="b" data-why="Worth now, minus what went in: 57,000 − 60,000.">
+<legend><span class="qn">7.</span> A plumber's list says 取得総額 60,000円 and 評価額 57,000円. What's her 評価損益?</legend>
+<label><input type="radio" name="q7" value="a"> +3,000円</label>
+<label><input type="radio" name="q7" value="b"> −3,000円</label>
+<label><input type="radio" name="q7" value="c"> −57,000円</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="There&#x27;s no buying fee, and tax only ever applies to profits. In a NISA there&#x27;s none.">
+<legend><span class="qn">8.</span> The day after his first purchase, a vet sees −120円. What is it?</legend>
+<label><input type="radio" name="q8" value="a"> The price moved</label>
+<label><input type="radio" name="q8" value="b"> The buying fee</label>
+<label><input type="radio" name="q8" value="c"> A tax payment</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="取得総額 is what you paid. 評価額 is what it&#x27;s worth. 基準価額 is the fund&#x27;s own price.">
+<legend><span class="qn">9.</span> Which line tells you how much you've put in?</legend>
+<label><input type="radio" name="q9" value="a"> 評価額</label>
+<label><input type="radio" name="q9" value="b"> 基準価額</label>
+<label><input type="radio" name="q9" value="c"> 取得総額</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>4 · How often should you look?</h2>
+<p>Take the world list, in yen, since December 2000. Each square is one look at it. Red means it was lower than at the look before.</p>
+<figure class="looks" data-config="{&quot;options&quot;: [{&quot;label&quot;: &quot;every month&quot;, &quot;looks&quot;: &quot;+--+-+---+++--+------++----++++--+++++-+++--+-++-++-+++-+-+++-++-++++++++-++++--++-----++---------+++++++--+--++--+-+-++++++-----+--+++--+-++++++++++-+-++++-++++++++++--+-++-+--++---+-+-++-+++-++++++-+++++--+-++-+-+-++++-++-++++---+++++--++++++++-+-+-+--+---+--++-+++++++---+-++++++--+++++---+++-++++++-+++-+---&quot;}, {&quot;label&quot;: &quot;every 3 months&quot;, &quot;looks&quot;: &quot;-+-++--+-+-+-++++++++-++++---+---++++-+++--++-++++++-+++++-+--++++++-++-++++-+++++-+---+++-+++-+-+++-+-&quot;}, {&quot;label&quot;: &quot;once a year&quot;, &quot;looks&quot;: &quot;--+++++-+--+++-++-+++-+++&quot;}]}"></figure>
+<p>It's the same fund and the same 26 years. Someone who looked every month saw a fall 121 times. Someone who looked each December saw 8. <strong>Looking more often didn't change the result. It only added bad days</strong>, and each one is a chance to sell in a panic.</p>
+<p>FINRA, which oversees brokers in the US, says a check <a href="https://www.finra.org/investors/investing/investing-basics/evaluating-performance">once a year, at about the same time each year, is often enough</a>. It calls that a middle way between forgetting the plan and watching it all the time.</p>
+<p>So after the first purchase:</p>
+<ul>
+<li><strong>Next month</strong>, look once more, to see that it really repeats by itself.</li>
+<li><strong>After that, once a year.</strong></li>
+<li><strong>Sooner only if something changes in your life</strong>, or if your card or bank account does. A new card has to be registered at Rakuten, or the payments fail.</li>
+</ul>
+<p class="note">Worked out from MSCI's month-end levels of the <a href="https://www.msci.com/indexes/index/892400">MSCI ACWI index</a>, in yen with dividends included, December 2000 to November 2026. Fund fees aren't taken off. Past results don't promise future ones.</p>
+
+<h2>5 · The once-a-year check</h2>
+<p>Five questions, about 15 minutes. Notice what they ask about: mostly your life, not the market.</p>
+<table class="cards">
+<tr><th>Question</th><th>Where to look</th><th>If something's off</th></tr>
+<tr><td><strong>1. Is it still running?</strong></td><td data-label="Where to look">購入・売却履歴 for 積立エラー, and 積立設定一覧 for the amount and the box</td><td data-label="If something's off">Fix the payment, or set it up again</td></tr>
+<tr><td><strong>2. Is the emergency money still there?</strong></td><td data-label="Where to look">your bank</td><td data-label="If something's off">Fill that first. Lower or stop the purchases until it's back</td></tr>
+<tr><td><strong>3. Does the monthly amount still fit?</strong></td><td data-label="Where to look">your last few months of spending</td><td data-label="If something's off">変更, up or down</td></tr>
+<tr><td><strong>4. Will I need this money soon?</strong></td><td data-label="Where to look">your plans for the next few years: a home, a school, a move abroad</td><td data-label="If something's off">New savings for it go to the bank. Plan the rest calmly</td></tr>
+<tr><td><strong>5. Is it still the same fund?</strong></td><td data-label="Where to look">its page and its 目論見書: the list it copies, and 総経費率</td><td data-label="If something's off">Read why it changed, then ask</td></tr>
+</table>
+<p>If you moved or changed your name, <a href="https://www.jsda.or.jp/shijyo/seido/tax/files/202609_nisa_qa.pdf">tell Rakuten without delay</a> (Q61). And if you do nothing else, that's fine: a check that ends in “change nothing” worked.</p>
+<p><strong>What isn't on the list:</strong> whether the price went up or down, what other funds did, and what the news expects.</p>
+<p><strong>What about tax?</strong> For your NISA there's <a href="https://www.jsda.or.jp/shijyo/seido/tax/files/202609_nisa_qa.pdf">nothing to report</a> (Q32). Profits aren't taxed, so they don't go on a tax return (確定申告, かくていしんこく).</p>
+<p><strong>What's rebalancing?</strong> You may read about リバランス: when someone holds several funds, one can grow too big, so they <a href="https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset">bring the mix back to the plan, usually every 6 or 12 months</a>. With a single world fund there's nothing to bring back.</p>
+<p><strong>Try it.</strong> Change the first row, then the second. Which one changes the answer?</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;The fund&quot;, &quot;options&quot;: [&quot;fell 30%&quot;, &quot;hardly moved&quot;, &quot;rose 30%&quot;]}, {&quot;label&quot;: &quot;Your life&quot;, &quot;options&quot;: [&quot;same as last year&quot;, &quot;salary cut&quot;, &quot;buying a home in 2 years&quot;]}], &quot;code&quot;: &quot;This year the fund {0}.\nYour life: {1}.&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;Change nothing. See you next year.&quot;, &quot;0|1&quot;: &quot;Lower the monthly amount with 変更, or stop it for now with 解除. Keep what you hold.&quot;, &quot;0|2&quot;: &quot;From now on, money for the deposit goes to the bank. Then plan, calmly, how much of the fund it needs.&quot;, &quot;1|0&quot;: &quot;Change nothing. See you next year.&quot;, &quot;1|1&quot;: &quot;Lower the monthly amount with 変更, or stop it for now with 解除. Keep what you hold.&quot;, &quot;1|2&quot;: &quot;From now on, money for the deposit goes to the bank. Then plan, calmly, how much of the fund it needs.&quot;, &quot;2|0&quot;: &quot;Change nothing. See you next year.&quot;, &quot;2|1&quot;: &quot;Lower the monthly amount with 変更, or stop it for now with 解除. Keep what you hold.&quot;, &quot;2|2&quot;: &quot;From now on, money for the deposit goes to the bank. Then plan, calmly, how much of the fund it needs.&quot;}}"></figure>
+<p>Only your life does. If the fund fell or rose, that's what you planned for.</p>
+
+<h2>Round 4 · A year later</h2>
+<form class="quiz">
+<fieldset data-answer="a" data-why="Nothing in his life changed, so nothing in the plan does.">
+<legend><span class="qn">10.</span> A florist's world fund rose 30% this year. His life is the same as before. What does the check say?</legend>
+<label><input type="radio" name="q10" value="a"> Change nothing at all</label>
+<label><input type="radio" name="q10" value="b"> Sell this year's gain</label>
+<label><input type="radio" name="q10" value="c"> Double the amount</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="Paying in less is easy to undo. Selling isn&#x27;t: the room only comes back next January.">
+<legend><span class="qn">11.</span> A mechanic's salary is cut, and money is tight each month. What does she change first?</legend>
+<label><input type="radio" name="q11" value="a"> She sells the whole fund</label>
+<label><input type="radio" name="q11" value="b"> She picks a cheaper fund</label>
+<label><input type="radio" name="q11" value="c"> She lowers the amount</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="NISA profits aren&#x27;t taxed, so there&#x27;s nothing to report.">
+<legend><span class="qn">12.</span> A dancer sells part of the fund in his NISA, with a profit of ¥80,000. What goes on his tax return?</legend>
+<label><input type="radio" name="q12" value="a"> The whole ¥80,000</label>
+<label><input type="radio" name="q12" value="b"> Nothing from that sale</label>
+<label><input type="radio" name="q12" value="c"> Half of the ¥80,000</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>Spot the mistake</h2>
+<p>First, a line from 購入・売却履歴. Its owner thinks the month went fine. Then someone's list for the yearly check. Click the line that's wrong.</p>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;取引種別 (kind of order): 積立購入&quot;, &quot;口座区分 (which box): NISAつみたて投資枠&quot;, &quot;引落方法 (payment): 楽天カード&quot;, &quot;注文金額 (amount): 20,000円&quot;, &quot;注文状況 (status): 積立エラー&quot;], &quot;bug&quot;: [4], &quot;happens&quot;: &quot;Nothing was bought this month. There&#x27;s no second try, but the setting carries on and tries again next month.&quot;, &quot;why&quot;: &quot;積立エラー usually means there wasn&#x27;t enough money, or the card was refused. An order in the list isn&#x27;t a purchase until the status says 完了（約定）.&quot;, &quot;fix&quot;: {&quot;from&quot;: [4], &quot;to&quot;: [&quot;注文状況 (status): 完了（約定）&quot;]}}"></figure>
+<figure class="spotbug" data-config="{&quot;lines&quot;: [&quot;1. Look for 積立エラー in 購入・売却履歴.&quot;, &quot;2. Check that the emergency money is still in the bank.&quot;, &quot;3. Swap my fund for the one that rose most this year.&quot;, &quot;4. Ask whether the monthly amount still fits my life.&quot;, &quot;5. Write down the date of next year&#x27;s check.&quot;], &quot;bug&quot;: [2], &quot;happens&quot;: &quot;Swapping means selling. In a NISA, that room comes back only next January, and next year&#x27;s winner is unknown.&quot;, &quot;why&quot;: &quot;Last year&#x27;s returns say little about the next ones (lesson 4). What to compare each year is the list the fund copies and what it costs.&quot;, &quot;fix&quot;: {&quot;from&quot;: [2], &quot;to&quot;: [&quot;3. Check that my fund still copies the same list, at about the same cost.&quot;]}}"></figure>
+
+<h2>6 · Write your own dates</h2>
+<p>Choose a day you won't forget, such as your birthday or a day in the New Year holidays. Put it in your calendar with a yearly repeat, and paste this in:</p>
+<p class="callout">First purchase, order day: ___<br>Look in 購入・売却履歴 a week later. Status 完了（約定）? Box NISAつみたて投資枠?<br>One more look, the month after: ___<br>My yearly check: every ___<br>1. Still running? 2. Emergency money there? 3. Amount still fits? 4. Need the money soon? 5. Same fund, same cost?</p>
+<p>Then close the app. Between those days, your plan has nothing for you to do.</p>
+
+<h2>Round 5 · From memory</h2>
+<p>Don't scroll up.</p>
+<form class="quiz">
+<fieldset data-answer="b" data-why="積立設定一覧 says what should happen. The history says what did.">
+<legend><span class="qn">13.</span> Where do you see whether this month's purchase went through?</legend>
+<label><input type="radio" name="q13" value="a"> 積立設定一覧</label>
+<label><input type="radio" name="q13" value="b"> 購入・売却履歴</label>
+<label><input type="radio" name="q13" value="c"> ランキング</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="完了（約定）: finished, with the price set.">
+<legend><span class="qn">14.</span> Which status means the purchase is done?</legend>
+<label><input type="radio" name="q14" value="a"> 受付済み</label>
+<label><input type="radio" name="q14" value="b"> 手続き中</label>
+<label><input type="radio" name="q14" value="c"> 完了（約定）</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="The yearly check is about your life and your costs, not about the market.">
+<legend><span class="qn">15.</span> Which of these belongs in the yearly check?</legend>
+<label><input type="radio" name="q15" value="a"> Is the emergency money there?</label>
+<label><input type="radio" name="q15" value="b"> Did another fund do better?</label>
+<label><input type="radio" name="q15" value="c"> What will the market do next?</label>
+<div class="fb"></div></fieldset>
+</form>
+<p class="score"></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> <a href="https://member.rakuten-sec.co.jp/ITS/qaS010101-006-02.html">Rakuten's explanation of 保有商品一覧</a>, line by line. Open it next to your own list after the first purchase. It's in Japanese, and you now know the words that matter.</p>
+<p class="callout">Something on your screen looks different? Ask your teacher (Claude): “why does it show a minus?”, “what does this status mean?”, or “what happens when I sell?” Cover your name, account number and balances in any screenshot, and never send your password or 取引暗証番号. Tell me when the first purchase says 完了（約定）, and which questions you missed.</p>
+<p class="note">Facts checked on 26 December 2026. The labels come from Rakuten's guides, so your screen may look a little different. This course explains how things work. It isn't personal financial advice.</p>
+</main>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/stepper.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/practice.js"></script>
+<script src="../assets/looks.js"></script>
+<script src="../assets/spotbug.js"></script>
+<script src="../assets/fx.js"></script>
+</body>
+</html>
