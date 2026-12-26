@@ -12,6 +12,8 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Use for: changing provider, leaving Japan, using only one of the two slots.
 - [JSDA: 2024年以降のNISAに関するQ&A (PDF, September 2025)](https://www.jsda.or.jp/shijyo/seido/tax/files/202509_nisa_qa.pdf)
   The most precise source for edge cases, by question number. Use for: carry-over (Q27), losses (Q29), moving holdings (Q14).
+- [JSDA: the same Q&A, September 2026 edition (PDF)](https://www.jsda.or.jp/shijyo/seido/tax/files/202609_nisa_qa.pdf)
+  Newer, with some questions renumbered. Lessons 0001 to 0006 cite the 2025 numbers. Use for: anything new, such as no tax return (Q32) and a new address (Q61).
 - [NTA No.1535: NISA制度](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1535.htm) and [No.1476: 特定口座制度](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1476.htm)
   The tax agency on what is exempt, and the tax rate outside a NISA. Use for: any tax claim.
 - [Rakuten: NISA FAQ](https://www.rakuten-sec.co.jp/web/nisa/support/) and [NISA口座開設の流れ](https://www.rakuten-sec.co.jp/web/nisa/startup/)
@@ -20,6 +22,10 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Which orders count towards which year. Use for: the first-purchase lesson.
 - [Rakuten: NISAつみたて投資枠 setup guide](https://www.rakuten-sec.co.jp/smartphone/rfund/guide/sousa/sousa_nisatsumitate.html), [ways to pay and dates](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/way.html), [changing](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/sousa_tsumitate_henko.html) and [stopping](https://www.rakuten-sec.co.jp/web/rfund/guide/sousa/sousa_tsumitate_kaijyo.html)
   Every screen with pictures, and the deadline for each way to pay. Use for: setting up, changing or stopping a 積立.
+- [Rakuten: order history](https://www.rakuten-sec.co.jp/ITS/smt/smt_fu_ord_inquiry-01.html) and [what you hold, line by line](https://member.rakuten-sec.co.jp/ITS/qaS010101-006-02.html)
+  Every status and every number, explained. Use for: checking a purchase, reading gains and losses.
+- [FINRA: Evaluating Performance](https://www.finra.org/investors/investing/investing-basics/evaluating-performance)
+  How often to review investments, in English. Use for: the once-a-year check.
 - [FSA: phishing warning](https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html)
   How brokerage logins get stolen, and what to do. Use for: any lesson that sends the learner to log in.
 - [IMAJ: 投資信託を学ぼう](https://www.imaj.or.jp/study/investmenttrust/)

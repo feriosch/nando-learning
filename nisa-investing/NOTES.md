@@ -18,4 +18,8 @@
 - Lesson 0006 follows Rakuten's public setup guide (labels from its phone screenshots), not the learner's own screens. If theirs differ, fix the practice screens. Its lab uses January to March 2027 dates from Rakuten's calendar: redo it for later readers.
 - Lesson 0006 added `assets/practice.js`, a mock app to tap through. Reuse it for any other screen.
 - Rakuten's guides show 変更 and 解除 for a 積立, and no pause.
-- The planned lessons end with 0006. Write a learning record once the learner says the first purchase arrived. Ideas after that: a once-a-year check, selling, iDeCo.
+- Write a learning record once the learner says the first purchase arrived. Ideas for next lessons: selling, then iDeCo.
+- Lesson 0007's labels come from Rakuten's help pages, not the learner's own screens. If theirs differ, fix the practice screens. Rakuten doesn't publish the menu path to 購入・売却履歴, so the lesson only says "fund section".
+- Its lab uses January to March 2027 dates, counted in Japanese working days and checked against Rakuten's own example (24 December to 4 January). Redo it for later readers.
+- Lesson 0007 added `assets/looks.js`, one square per look. Its + and - strings are worked out from the same MSCI month-end levels as lesson 0005. Only the signs are published.
+- FINRA says a yearly check is often enough. SEC pages say it may be too rare for some goals, so lesson 0007 adds "sooner if your life or your card changes".
