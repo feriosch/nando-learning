@@ -231,7 +231,7 @@ ol.course-list li::before { content:counter(row); grid-column:1; grid-row:1 / sp
 /* Text stays a readable column; diagrams, labs and code use the full width. */
 main > * { max-width: 44rem; margin-left: auto !important; margin-right: auto !important; }   /* beats per-class margin shorthands */
 main > :is(figure, pre) { max-width: none; }
-/* Tables stay tables at every width: code in cells wraps anywhere (below), so a table fits its column. */
+/* Tables stay tables: code in cells wraps anywhere (below), so a table fits its column. Only .cards ones stack on a phone. */
 figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams and code lines scroll inside their box */
 :not(pre) > code { overflow-wrap:anywhere; }
 
@@ -242,4 +242,24 @@ figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams
   .stepper .frame { display:block !important; }
   .fx { opacity:1 !important; transform:none !important; }
   .lab-picker button:not(.on) { display:none; }
+}
+
+/* ---------- phones, up to 600px wide: the same block in every course (CLAUDE.md, "Fits a phone") ---------- */
+@media screen and (max-width: 600px) {
+  nav.course { line-height:2.2; }
+  /* Tap areas at least 44px tall, Apple's minimum. */
+  .rw-controls button, .st-nav button, .lab-picker button, .sb-show { min-height:44px; }
+  .pl-order button { min-width:44px; min-height:44px; }
+  .quiz label { padding-block:.55rem; }
+  .sb-line { padding-block:.68rem; overflow-wrap:anywhere; }
+  /* Box pictures wrap instead of sticking out. */
+  .mbox { flex-wrap:wrap; max-width:100%; }
+  /* <table class="cards">: each row becomes a card. The first cell is its title, the others name their column in data-label. */
+  table.cards, .cards tbody, .cards tr, .cards td { display:block; }
+  .cards tr:first-child { display:none; }
+  .cards tr { padding:.7rem 0; border-bottom:.5px solid var(--line); }
+  .cards tr:last-child { border-bottom:none; }
+  .cards td { border-bottom:none; padding:.2rem .9rem; }
+  .cards td[data-label] { position:relative; padding-left:9.6rem; }
+  .cards td[data-label]::before { content:attr(data-label); position:absolute; left:.9rem; width:8.4rem; color:var(--sub); }
 }
