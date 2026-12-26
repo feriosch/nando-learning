@@ -24,6 +24,8 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Every screen with pictures, and the deadline for each way to pay. Use for: setting up, changing or stopping a 積立.
 - [Rakuten: order history](https://www.rakuten-sec.co.jp/ITS/smt/smt_fu_ord_inquiry-01.html) and [what you hold, line by line](https://member.rakuten-sec.co.jp/ITS/qaS010101-006-02.html)
   Every status and every number, explained. Use for: checking a purchase, reading gains and losses.
+- [Rakuten: how to sell](https://www.rakuten-sec.co.jp/smartphone/rfund/guide/sousa/sousa_sell.html), [selling by amount](https://www.rakuten-sec.co.jp/web/info/info20200819-01.html), [sending money to your bank](https://www.rakuten-sec.co.jp/smartphone/service/pay/disbursement.html) and [regular selling](https://www.rakuten-sec.co.jp/web/rfund/guide/teikibaikyaku.html)
+  Every screen, with the cut-off times. Use for: selling, 出金, taking money out in steps.
 - [FINRA: Evaluating Performance](https://www.finra.org/investors/investing/investing-basics/evaluating-performance)
   How often to review investments, in English. Use for: the once-a-year check.
 - [FSA: phishing warning](https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html)
