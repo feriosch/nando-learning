@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-japanese-basic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0145 · After three, and “how many?”</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">Basic Japanese grammar</a> · Lesson 0145 · <a href="../reference/counting-and-counters.html">Counting cheat sheet</a> · <a href="../reference/grammar-words.html">Grammar words</a></nav>
+
+<h1>After three, and “how many?”</h1>
+<p class="subtitle">One win: say さんぼん and なんびき, but よんほん.</p>
+<p class="score"></p>
+<h2>Warm-up</h2>
+<p>From earlier lessons, from memory.</p>
+<form class="quiz">
+<fieldset data-answer="c" data-why="ち turns into the small っ, and ひ into ぴ.">
+<legend><span class="qn">1.</span> 「蚊が一匹入ってきた。」 How do you read 一匹?</legend>
+<label><input type="radio" name="q1" value="a"> いちひき</label>
+<label><input type="radio" name="q1" value="b"> いちびき</label>
+<label><input type="radio" name="q1" value="c"> いっぴき</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="に marks the one it came from. を marks what you learned, コツ, and へ points towards someone.">
+<legend><span class="qn">2.</span> You learned the trick from an older colleague. 「先輩__コツを教わった。」</legend>
+<label><input type="radio" name="q2" value="a"> に</label>
+<label><input type="radio" name="q2" value="b"> を</label>
+<label><input type="radio" name="q2" value="c"> へ</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>さん lends its voice</h2>
+<p>さん ends in ん, a sound you hum. The voice is still on when the counter starts, so it colours the next sound: ほ becomes ぼ, ひ becomes び. 千 and 百 do it too: さんぜん, さんびゃく.</p>
+<p><strong>何 is なん here, with the same ん, so “how many?” goes like three.</strong> Learn one, and you have the other.</p>
+<table class="cards">
+<tr><th>Counter</th><th>3</th><th>how many?</th><th>4</th></tr>
+<tr><td>本</td><td data-label="3">さんぼん</td><td data-label="how many?">なんぼん</td><td data-label="4">よんほん</td></tr>
+<tr><td>匹</td><td data-label="3">さんびき</td><td data-label="how many?">なんびき</td><td data-label="4">よんひき</td></tr>
+<tr><td>杯</td><td data-label="3">さんばい</td><td data-label="how many?">なんばい</td><td data-label="4">よんはい</td></tr>
+<tr><td>分, minutes</td><td data-label="3">さんぷん</td><td data-label="how many?">なんぷん</td><td data-label="4">よんぷん</td></tr>
+<tr><td>泊, nights in a hotel</td><td data-label="3">さんぱく</td><td data-label="how many?">なんぱく</td><td data-label="4">よんぱく</td></tr>
+<tr><td>階, floors</td><td data-label="3">さんがい, さんかい</td><td data-label="how many?">なんがい, なんかい</td><td data-label="4">よんかい</td></tr>
+<tr><td>足</td><td data-label="3">さんぞく, さんそく</td><td data-label="how many?">なんぞく, なんそく</td><td data-label="4">よんそく</td></tr>
+<tr><td>軒, houses</td><td data-label="3">さんげん</td><td data-label="how many?">なんげん</td><td data-label="4">よんけん</td></tr>
+<tr><td>羽</td><td data-label="3">さんわ, さんば</td><td data-label="how many?">なんわ, なんば</td><td data-label="4">よんわ</td></tr>
+<tr><td>no change: 冊, 個, 回, 頭…</td><td data-label="3">さんさつ</td><td data-label="how many?">なんさつ</td><td data-label="4">よんさつ</td></tr>
+</table>
+<p>Four things to see in the table:</p>
+<ul>
+<li>本, 匹 and 杯 take ぼ, び, ば. 分 and 泊 take ぷ and ぱ (p. 607), and with four as well.</li>
+<li>軒, the counter for houses, takes げ: さんげん. 階 and 足 change too, but many people leave them alone today: さんかい, さんそく. If you say さんがい for the third floor, nobody can take it for 三回, three times.</li>
+<li>羽 is わ by itself. The book gives さんば (p. 606). さんわ is now just as common.</li>
+<li><strong>よん ends in ん and changes almost nothing</strong>: よんほん, よんひき. It comes from Japan’s own set and took over from し later, so it never learned the habit. Of the counters here, only 分 and 泊 go along.</li>
+</ul>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Number&quot;, &quot;options&quot;: [&quot;三&quot;, &quot;四&quot;, &quot;何&quot;]}, {&quot;label&quot;: &quot;Counter&quot;, &quot;options&quot;: [&quot;本&quot;, &quot;匹&quot;, &quot;分&quot;, &quot;冊&quot;]}], &quot;code&quot;: &quot;{0}{1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;さんぼん&quot;, &quot;0|1&quot;: &quot;さんびき&quot;, &quot;0|2&quot;: &quot;さんぷん&quot;, &quot;0|3&quot;: &quot;さんさつ. 冊 doesn’t change.&quot;, &quot;1|0&quot;: &quot;よんほん&quot;, &quot;1|1&quot;: &quot;よんひき&quot;, &quot;1|2&quot;: &quot;よんぷん&quot;, &quot;1|3&quot;: &quot;よんさつ&quot;, &quot;2|0&quot;: &quot;なんぼん? How many (long things)?&quot;, &quot;2|1&quot;: &quot;なんびき? How many (small animals)?&quot;, &quot;2|2&quot;: &quot;なんぷん? How many minutes?&quot;, &quot;2|3&quot;: &quot;なんさつ? How many (books)?&quot;}}"></figure>
+<p>For things you count with つ, “how many” is いくつ. いくら is “how much money”.</p>
+
+<h2>Practice</h2>
+<form class="quiz">
+<fieldset data-answer="b" data-why="The voice of ん goes on into the counter: ほ becomes ぼ. ぽ comes behind the small っ, as in いっぽん.">
+<legend><span class="qn">3.</span> 「歯を三本抜いた。」 How do you read 三本?</legend>
+<label><input type="radio" name="q3" value="a"> さんほん</label>
+<label><input type="radio" name="q3" value="b"> さんぼん</label>
+<label><input type="radio" name="q3" value="c"> さんぽん</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="よん leaves the counter alone: よんほん. 分 and 泊 are the exceptions.">
+<legend><span class="qn">4.</span> 「タオルを四本持ってきた。」 How do you read 四本?</legend>
+<label><input type="radio" name="q4" value="a"> よんほん</label>
+<label><input type="radio" name="q4" value="b"> よんぼん</label>
+<label><input type="radio" name="q4" value="c"> よんぽん</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-then data-why="さん and ほん both came from China, and the change is an old habit between the two. よん is from Japan’s own set and joined these counters later.">
+<legend><span class="qn">5.</span> さん and よん both end in ん. Why is it さんぼん, but よんほん?</legend>
+<label><input type="radio" name="q5" value="a"> 四 is an unlucky number</label>
+<label><input type="radio" name="q5" value="b"> 四本 would sound too long</label>
+<label><input type="radio" name="q5" value="c"> よん isn’t a Chinese number</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="何 goes like three: さんぷん, なんぷん. なんぶん is for fractions.">
+<legend><span class="qn">6.</span> 「空港まで何分かかる？」 How do you read 何分?</legend>
+<label><input type="radio" name="q6" value="a"> なんふん</label>
+<label><input type="radio" name="q6" value="b"> なんぷん</label>
+<label><input type="radio" name="q6" value="c"> なんぶん</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>Quick round</h2>
+<figure class="drill" data-config="{&quot;ask&quot;: &quot;Which reading?&quot;, &quot;items&quot;: [{&quot;say&quot;: &quot;子犬が三匹生まれた。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;After さん, ひ becomes び.&quot;, &quot;options&quot;: [&quot;さんひき&quot;, &quot;さんびき&quot;]}, {&quot;say&quot;: &quot;ご飯を三杯食べた。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;After さん, は becomes ば.&quot;, &quot;options&quot;: [&quot;さんばい&quot;, &quot;さんはい&quot;]}, {&quot;say&quot;: &quot;猫を四匹飼っている。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;よん leaves the counter alone.&quot;, &quot;options&quot;: [&quot;よんびき&quot;, &quot;よんひき&quot;]}, {&quot;say&quot;: &quot;辞書が三冊ある。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;冊 doesn’t change after three.&quot;, &quot;options&quot;: [&quot;さんさつ&quot;, &quot;さんざつ&quot;]}, {&quot;say&quot;: &quot;あと三分待って。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;分 takes ぷ after three.&quot;, &quot;options&quot;: [&quot;さんふん&quot;, &quot;さんぷん&quot;]}, {&quot;say&quot;: &quot;ビールを何本買う？&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;何 goes like three.&quot;, &quot;options&quot;: [&quot;なんぼん&quot;, &quot;なんほん&quot;]}, {&quot;say&quot;: &quot;参加者は三百人だ。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;After さん, ひゃく becomes びゃく.&quot;, &quot;options&quot;: [&quot;さんひゃく&quot;, &quot;さんびゃく&quot;]}, {&quot;say&quot;: &quot;みかんを三個もらった。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;個 doesn’t change after three.&quot;, &quot;options&quot;: [&quot;さんこ&quot;, &quot;さんご&quot;]}, {&quot;say&quot;: &quot;会費は三千円だ。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;After さん, せん becomes ぜん.&quot;, &quot;options&quot;: [&quot;さんぜん&quot;, &quot;さんせん&quot;]}]}"></figure>
+<p class="score"></p>
+
+<p><strong>Next:</strong> <a href="0146-number-two-or-two-of-them.html">Number two, or two of them</a></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> your copy of <a href="https://bookclub.japantimes.co.jp/en/book/b309630.html">A Dictionary of Basic Japanese Grammar</a>, pages 606 and 607. Free and online: <a href="https://imabi.org/counters-vi/">IMABI’s tables for 羽, 泊, 軒 and others</a>, where 3 and “how many” stand out.</p>
+<p class="callout">Anything unclear? Ask your teacher (Claude): “make me a quiz on 何本, 何匹 and 何杯.” Saying what was too easy or too long helps the next lessons.</p>
+<p class="note">The rules follow Makino and Tsutsui, by page. The explanations and the example sentences are this course’s own. Checked on 28 December 2026.</p>
+</main>
+<script src="../../assets/courses.js"></script>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/drill.js"></script>
+<script src="../assets/fx.js"></script>
+<script src="../assets/ja.js"></script>
+</body>
+</html>
