@@ -18,8 +18,12 @@
 - Lesson 0006 follows Rakuten's public setup guide (labels from its phone screenshots), not the learner's own screens. If theirs differ, fix the practice screens. Its lab uses January to March 2027 dates from Rakuten's calendar: redo it for later readers.
 - Lesson 0006 added `assets/practice.js`, a mock app to tap through. Reuse it for any other screen.
 - Rakuten's guides show 変更 and 解除 for a 積立, and no pause.
-- Write a learning record once the learner says the first purchase arrived. Ideas for next lessons: selling, then iDeCo.
-- Lesson 0007's labels come from Rakuten's help pages, not the learner's own screens. If theirs differ, fix the practice screens. Rakuten doesn't publish the menu path to 購入・売却履歴, so the lesson only says "fund section".
+- Write a learning record once the learner says the first purchase arrived. Idea for the next lesson: iDeCo, once the NISA is running.
+- Lesson 0007's labels come from Rakuten's help pages, not the learner's own screens. If theirs differ, fix the practice screens. The menu path to 購入・売却履歴 is on Rakuten's selling guide.
 - Its lab uses January to March 2027 dates, counted in Japanese working days and checked against Rakuten's own example (24 December to 4 January). Redo it for later readers.
 - Lesson 0007 added `assets/looks.js`, one square per look. Its + and - strings are worked out from the same MSCI month-end levels as lesson 0005. Only the signs are published.
 - FINRA says a yearly check is often enough. SEC pages say it may be too rare for some goals, so lesson 0007 adds "sooner if your life or your card changes".
+- Lesson 0008 uses no new widget. Its dates (January and Golden Week 2027) are counted in Japanese working days: redo them for later readers. A fund's own holidays can add days, and the lesson says so.
+- "Selling doesn't stop the 積立" is written on Rakuten's らくらく投資 page. The normal guide only says the reverse, that 解除 doesn't sell.
+- Lesson 0008's two-year results come from the same MSCI month-end levels as lesson 0005: 288 stretches, only results published. Selling in steps fell short about as often as waiting (64 against 61), so the lesson doesn't call steps "safer", only "a smaller worst case".
+- A sale late in December wasn't covered: no source found for which year it counts in.
