@@ -50,8 +50,23 @@
   --code: #e8ecf2;
 }
 
+/* Japanese courses wear the colours of the dictionary volume they follow. Basic: yellow cover, red title,
+ * black band. The accent is the band, because red already means a wrong answer. */
+.theme-japanese-basic {
+  --bg: #faf3bf;
+  --surface: #fffdf1;
+  --ink: #211e14;
+  --sub: #615b3f;
+  --line: #e5dba0;
+  --fill: #f4eb9e;
+  --accent: #2b2716;
+  --accent-ink: #f8ea6c;
+  --code: #f8f1c6;
+  --title: #bf1f14;
+}
+
 /* What every theme shares in light: answers, warnings and code colouring. */
-.theme-paper, .theme-code, .theme-ledger {
+.theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic {
   --good: #256d2c;
   --bad: #b3261e;
   --warn: #8a5a12;
@@ -100,7 +115,20 @@
     --code: #222830;
   }
 
-  .theme-paper, .theme-code, .theme-ledger {
+  .theme-japanese-basic {
+    --bg: #12110b;
+    --surface: #1e1c13;
+    --ink: #f0ecdb;
+    --sub: #aaa58d;
+    --line: #37331f;
+    --fill: #2d2a18;
+    --accent: #f1de5c;
+    --accent-ink: #1d1900;
+    --code: #262315;
+    --title: #ff8f7c;
+  }
+
+  .theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic {
     --good: #7cc98a;
     --bad: #f28b80;
     --warn: #e3b35a;
