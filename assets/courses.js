@@ -9,6 +9,12 @@
   // Only learning.<domain> has a Nando to talk to.
   const nando = name => location.hostname.startsWith('learning.') && location.origin.replace('//learning.', `//${name}.`);
   const signIn = document.createElement('span');
+  // Opening the page, coming back to it (also from the sign-in page), and being online again.
+  const onReturn = refresh => {
+    addEventListener('pageshow', refresh);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+    addEventListener('online', refresh);
+  };
 
   // What one course's lessons are, here and in Nando. draw: shows it, after every change.
   const open = (course, draw) => {
@@ -32,10 +38,12 @@
     });
     const run = async () => {
       if (!nando('api') || lesson && !Object.keys(load().unsent).length) return;
+      const before = JSON.stringify(load());
       const answer = await call('GET');
       signIn.hidden = answer.status !== 401;
       if (!answer.ok) return;
       const names = (await answer.json()).map(c => c.lesson);
+      if (JSON.stringify(load()) !== before) return sync(); // changed meanwhile, maybe in another tab: this answer may be older
       update(all => { all.done = names; });
       for (const [name, at] of Object.entries(load().unsent)) {
         if (load().unsent[name] !== at) continue; // tapped since: the next sync has it
@@ -50,17 +58,14 @@
     // One at a time. Offline or a server error: what is unsent waits for the next one.
     let last = Promise.resolve();
     const sync = () => { last = last.then(run).catch(() => {}); };
-    // Opening the page, coming back to it (also from the sign-in page), and being online again.
-    addEventListener('pageshow', () => { draw(); sync(); });
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) { draw(); sync(); } });
-    addEventListener('online', sync);
+    onReturn(() => { draw(); sync(); });
     return { isDone, set };
   };
   const lessonLinks = page => [...page.querySelectorAll('ol.course-list a[href^="lessons/"]')];
   const nameOf = a => a.getAttribute('href').slice('lessons/'.length, -'.html'.length);
 
   // The home page: a course is completed while every lesson that its page lists is. Not kept anywhere, so a new lesson undoes it.
-  if (location.protocol !== 'file:') document.querySelectorAll('ul.course-list a[href$="/"]').forEach(async a => { // a page can't read another from disk
+  if (location.protocol !== 'file:') document.querySelectorAll('ul.course-list a[href$="/"]').forEach(a => { // a page can't read another from disk
     const mark = document.createElement('span');
     mark.className = 'course-done'; mark.setAttribute('role', 'img'); mark.setAttribute('aria-label', 'Completed');
     let lessons = [];
@@ -69,10 +74,13 @@
       if (done !== mark.isConnected) done ? a.parentElement.querySelector('.icon').append(mark) : mark.remove();
     };
     const course = open(a.getAttribute('href').slice(0, -1), draw);
-    const page = await fetch(a.href).catch(() => ({})); // offline: no mark
-    if (!page.ok) return;
-    lessons = lessonLinks(new DOMParser().parseFromString(await page.text(), 'text/html')).map(nameOf);
-    draw();
+    // Read again on every return: a tab can stay open while a lesson is added.
+    onReturn(async () => {
+      const html = await fetch(a.href).then(page => page.ok && page.text()).catch(() => ''); // offline: the list it had
+      if (!html) return;
+      lessons = lessonLinks(new DOMParser().parseFromString(html, 'text/html')).map(nameOf);
+      draw();
+    });
   });
 
   // The course page.
