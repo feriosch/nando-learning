@@ -83,9 +83,9 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 | 48 | のだ, the explaining sentence | のだ 325, の (sentence end) 322 | 0581 to 0594 |
 | 49 | The last word: か, ね, よ and the rest | pp. 45–50, か (question) 166, かい 170, だい 90, かしら 181, ね 286, よ 543, わ 520, な (don’t) 266 | 0595 to 0612 |
 | 50 | How sure are you? | だろう 100, かもしれない 173, に違いない 304, はず 133 | 0613 to 0625 |
-| 51 | Looks like, sounds like, I hear | そうだ (I hear) 407, そうだ (looks) 410, ようだ・みたいだ 547, ように (like) 554, らしい 373 |  |
-| 52 | わけだ and ものだ | わけだ 531, もの（だ） 257 |  |
-| 53 | あまり, やはり, たまらない | あまり 72, やはり 538, たまらない 445 |  |
+| 51 | Looks like, sounds like, I hear | そうだ (I hear) 407, そうだ (looks) 410, ようだ・みたいだ 547, ように (like) 554, らしい 373 | 0626 to 0646 |
+| 52 | わけだ and ものだ | わけだ 531, もの（だ） 257 | 0647 to 0659 |
+| 53 | あまり, やはり, たまらない | あまり 72, やはり 538, たまらない 445 | 0660 to 0669 |
 
 ## Part 7: Politeness, words and reading
 
