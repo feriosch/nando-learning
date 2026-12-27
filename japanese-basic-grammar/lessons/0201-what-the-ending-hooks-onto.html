@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-japanese-basic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0201 · What does this ending hook onto?</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">Basic Japanese grammar</a> · Lesson 0201 · <a href="../reference/all-the-forms.html">Cheat sheet: All the forms, and what hooks onto them</a> · <a href="../reference/grammar-words.html">Grammar words</a></nav>
+
+<h1>What does this ending hook onto?</h1>
+<p class="subtitle">One win: pick the right verb form for an ending.</p>
+<p class="score"></p>
+<h2>Warm-up</h2>
+<p>From earlier lessons, from memory.</p>
+<form class="quiz">
+<fieldset data-answer="b" data-why="にくい is an い-adjective, so its past is にくかった.">
+<legend><span class="qn">1.</span> “This pen was hard to write with.” 「このペンは…」</legend>
+<label><input type="radio" name="q1" value="a"> 書きにくいだった</label>
+<label><input type="radio" name="q1" value="b"> 書きにくかった</label>
+<label><input type="radio" name="q1" value="c"> 書きにくいかった</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="に marks where the key ends up.">
+<legend><span class="qn">2.</span> “I put the key on the shelf.” 「鍵を棚…置いた。」</legend>
+<label><input type="radio" name="q2" value="a"> で</label>
+<label><input type="radio" name="q2" value="b"> を</label>
+<label><input type="radio" name="q2" value="c"> に</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>The form follows the job</h2>
+<p>The book lists about ninety endings for verbs, with the form each one needs (pp. 589–593). But there’s a reason behind every group:</p>
+<table class="cards">
+<tr><th>The ending…</th><th>so it takes</th><th>Examples</th></tr>
+<tr><td>has a “not” in it</td><td data-label="so it takes">the あ step</td><td data-label="Examples">ないで (without), なければならない (must)</td></tr>
+<tr><td>builds one longer word</td><td data-label="so it takes">the ます-stem</td><td data-label="Examples">たい (want to), すぎる (too much), ながら (while)</td></tr>
+<tr><td>speaks of what isn’t done yet, or of any time</td><td data-label="so it takes">the dictionary form</td><td data-label="Examples">前に (before), つもりだ (I plan to), ことができる (can)</td></tr>
+<tr><td>speaks of what is done</td><td data-label="so it takes">the た-form</td><td data-label="Examples">あとで (after), ことがある (have ever), ほうがいい (you’d better)</td></tr>
+<tr><td>carries on from the action</td><td data-label="so it takes">the て-form</td><td data-label="Examples">いる (be doing), みる (try), ください (please), から (after)</td></tr>
+<tr><td>comments on a finished sentence</td><td data-label="so it takes">any plain form</td><td data-label="Examples">だろう, かもしれない, はずだ, ので</td></tr>
+</table>
+<p>The て-form comes in the next topic, but you can already make it. It’s the た-form with て for た, and で for だ: 走った → 走って, 飲んだ → 飲んで.</p>
+<p><strong>So ask: is it done, not done yet, or does it not matter?</strong> With “before” it can’t be done. With “after” it must be. And “maybe” doesn’t care, because it only adds a comment: 走るかもしれない, 走ったかもしれない.</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Form&quot;, &quot;options&quot;: [&quot;走る&quot;, &quot;走った&quot;, &quot;走り&quot;, &quot;走って&quot;]}, {&quot;label&quot;: &quot;Ending&quot;, &quot;options&quot;: [&quot;前に&quot;, &quot;あとで&quot;, &quot;ながら&quot;, &quot;から&quot;]}], &quot;code&quot;: &quot;{0} + {1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;走る前に · before I run&quot;, &quot;0|1&quot;: &quot;走るあとで&quot;, &quot;0|2&quot;: &quot;走るながら&quot;, &quot;0|3&quot;: &quot;走るから · because I run&quot;, &quot;1|0&quot;: &quot;走った前に&quot;, &quot;1|1&quot;: &quot;走ったあとで · after I run&quot;, &quot;1|2&quot;: &quot;走ったながら&quot;, &quot;1|3&quot;: &quot;走ったから · because I ran&quot;, &quot;2|0&quot;: &quot;走り前に&quot;, &quot;2|1&quot;: &quot;走りあとで&quot;, &quot;2|2&quot;: &quot;走りながら · while running&quot;, &quot;2|3&quot;: &quot;走りから&quot;, &quot;3|0&quot;: &quot;走って前に&quot;, &quot;3|1&quot;: &quot;走ってあとで&quot;, &quot;3|2&quot;: &quot;走ってながら&quot;, &quot;3|3&quot;: &quot;走ってから · after running, and only then&quot;}, &quot;warn&quot;: {&quot;0|1&quot;: &quot;After the run, it’s done. So it’s the た-form: 走ったあとで.&quot;, &quot;0|2&quot;: &quot;ながら builds one word with the verb. So it’s the ます-stem: 走りながら.&quot;, &quot;1|0&quot;: &quot;Before the run, nothing is done yet. So it’s the dictionary form: 走る前に.&quot;, &quot;1|2&quot;: &quot;ながら builds one word with the verb. So it’s the ます-stem: 走りながら.&quot;, &quot;2|0&quot;: &quot;Before the run, nothing is done yet. So it’s the dictionary form: 走る前に.&quot;, &quot;2|1&quot;: &quot;After the run, it’s done. So it’s the た-form: 走ったあとで.&quot;, &quot;2|3&quot;: &quot;から takes 走る, 走った or 走って, and says something different each time.&quot;, &quot;3|0&quot;: &quot;Before the run, nothing is done yet. So it’s the dictionary form: 走る前に.&quot;, &quot;3|1&quot;: &quot;After the run, it’s done. So it’s the た-form: 走ったあとで.&quot;, &quot;3|2&quot;: &quot;ながら builds one word with the verb. So it’s the ます-stem: 走りながら.&quot;}}"></figure>
+
+<h2>Practice</h2>
+<form class="quiz">
+<fieldset data-answer="a" data-why="Before is always “not done yet”, so it’s the dictionary form.">
+<legend><span class="qn">3.</span> “I check the mirror before I pull out.” 「車を…前に、ミラーを見る。」</legend>
+<label><input type="radio" name="q3" value="a"> 出す</label>
+<label><input type="radio" name="q3" value="b"> 出した</label>
+<label><input type="radio" name="q3" value="c"> 出し</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="ながら makes one word with the verb, on its ます-stem.">
+<legend><span class="qn">4.</span> “I eat breakfast while I read the news.” 「ニュースを…ながら、朝ご飯を食べる。」</legend>
+<label><input type="radio" name="q4" value="a"> 読む</label>
+<label><input type="radio" name="q4" value="b"> 読んだ</label>
+<label><input type="radio" name="q4" value="c"> 読み</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="After is “done”, so it’s the た-form.">
+<legend><span class="qn">5.</span> “After I put the shelf together, I took a photo of it.” 「棚を…あとで、写真を撮った。」</legend>
+<label><input type="radio" name="q5" value="a"> 組み立てた</label>
+<label><input type="radio" name="q5" value="b"> 組み立てる</label>
+<label><input type="radio" name="q5" value="c"> 組み立て</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-then data-why="かもしれない says “maybe” about a whole statement, whatever its time. So any plain form will do.">
+<legend><span class="qn">6.</span> Why does かもしれない take both 走る and 走った?</legend>
+<label><input type="radio" name="q6" value="a"> It builds one single longer word</label>
+<label><input type="radio" name="q6" value="b"> It comments on a finished sentence</label>
+<label><input type="radio" name="q6" value="c"> It only looks at the future</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>Quick round</h2>
+<figure class="drill" data-config="{&quot;ask&quot;: &quot;Which form goes there?&quot;, &quot;items&quot;: [{&quot;say&quot;: &quot;もう少し{}たい。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;たい builds one word: ます-stem. I want to sleep a bit more.&quot;, &quot;options&quot;: [&quot;寝る&quot;, &quot;寝&quot;]}, {&quot;say&quot;: &quot;駅まで{}つもりだ。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;A plan isn’t done yet: dictionary form. I plan to walk to the station.&quot;, &quot;options&quot;: [&quot;歩く&quot;, &quot;歩き&quot;]}, {&quot;say&quot;: &quot;ここに車を{}ください。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;ください goes on the て-form. Please park here.&quot;, &quot;options&quot;: [&quot;止めた&quot;, &quot;止めて&quot;]}, {&quot;say&quot;: &quot;明日は雪が{}かもしれない。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;A comment on a sentence: any plain form. It may snow tomorrow.&quot;, &quot;options&quot;: [&quot;降り&quot;, &quot;降る&quot;]}, {&quot;say&quot;: &quot;先に手を{}ほうがいい。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;“You’d better” takes the た-form: think of it as done. You’d better wash your hands first.&quot;, &quot;options&quot;: [&quot;洗った&quot;, &quot;洗い&quot;]}, {&quot;say&quot;: &quot;ベルトを{}ないで走ってはいけない。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;ないで has a “not” in it, and 締める stays still. You mustn’t drive without your belt on.&quot;, &quot;options&quot;: [&quot;締め&quot;, &quot;締める&quot;]}, {&quot;say&quot;: &quot;この坂は一人で{}ことができる。&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;In general, not one time: dictionary form. You can climb this hill alone.&quot;, &quot;options&quot;: [&quot;上った&quot;, &quot;上る&quot;]}, {&quot;say&quot;: &quot;大将の話を{}ながら食べた。&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;While: ます-stem. I ate while listening to the chef’s stories.&quot;, &quot;options&quot;: [&quot;聞き&quot;, &quot;聞く&quot;]}]}"></figure>
+<p class="score"></p>
+
+<p><strong>Next:</strong> <a href="0202-same-ending-two-forms.html">倒れそうだ and 倒れるそうだ</a></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> your copy of <a href="https://bookclub.japantimes.co.jp/en/book/b309630.html">A Dictionary of Basic Japanese Grammar</a>, pages 589 to 593. The cheat sheet has the full table. Free and online: <a href="https://imabi.org/the-bases/">IMABI on the forms and their endings</a>.</p>
+<p class="callout">Anything unclear? Ask your teacher (Claude): “what does 〜がち hook onto?” Saying what was too easy or too long helps the next lessons.</p>
+<p class="note">The rules follow Makino and Tsutsui, by page. The explanations and the example sentences are this course’s own. Checked on 28 December 2026.</p>
+</main>
+<script src="../../assets/courses.js"></script>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/drill.js"></script>
+<script src="../assets/fx.js"></script>
+<script src="../assets/ja.js"></script>
+</body>
+</html>
