@@ -53,11 +53,11 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 | Topic | About | Entries (page) | Lessons |
 |---|---|---|---|
-| 31 | あげる, くれる, もらう | pp. 57–60, あげる 63, くれる 213, もらう 261 |  |
-| 32 | てあげる, てくれる, てもらう | てあげる 65, てくれる 216, てもらう 263 |  |
-| 33 | The passive | pp. 33–35, られる (passive) 364 |  |
-| 34 | The causative | させる 387 |  |
-| 35 | 自分 | 自分 (viewpoint) 159, 自分 (contrast) 161 |  |
+| 31 | あげる, くれる, もらう | pp. 57–60, あげる 63, くれる 213, もらう 261 | 0379 to 0388 |
+| 32 | てあげる, てくれる, てもらう | てあげる 65, てくれる 216, てもらう 263 | 0389 to 0399 |
+| 33 | The passive | pp. 33–35, られる (passive) 364 | 0400 to 0410 |
+| 34 | The causative | させる 387 | 0411 to 0420 |
+| 35 | 自分 | 自分 (viewpoint) 159, 自分 (contrast) 161 | 0421 to 0426 |
 
 ## Part 5: Joining ideas
 
