@@ -1,6 +1,6 @@
 // Completed lessons: a circle beside each lesson on a course page, the same in every browser signed in to Nando.
 // A lesson completes when quiz.js says all its questions are answered ('quiz:done'); a tap on a circle changes it too.
-// Every course page and lesson loads this file. There is nothing to configure.
+// Every course page and lesson loads this file, before quiz.js. There is nothing to configure.
 // The browser keeps each change until Nando has it, so it also works signed out, offline and from disk.
 // Why, and what Nando keeps: nando-server's ADR 0024.
 (() => {
@@ -12,7 +12,15 @@
   const load = () => { try { return { done: [], unsent: {}, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { return { done: [], unsent: {} }; } };
   const update = change => { const all = load(); change(all); try { localStorage.setItem(KEY, JSON.stringify(all)); } catch { /* storage blocked */ } draw(); };
   const isDone = name => { const { done, unsent } = load(); return name in unsent ? !!unsent[name] : done.includes(name); };
-  const set = (name, done) => { update(all => { all.unsent[name] = done ? new Date().toISOString() : null; }); sync(); };
+  const sent = new Set(); // sent from this page, so Nando may have them even if its answer never came
+  const set = (name, done) => {
+    update(all => {
+      if (done) all.unsent[name] ||= new Date().toISOString(); // the first time counts
+      else if (all.done.includes(name) || sent.has(name)) all.unsent[name] = null;
+      else delete all.unsent[name]; // Nando never had it from here: an undo would only erase another device's
+    });
+    sync();
+  };
 
   // Only learning.<domain> has a Nando to talk to.
   const nando = name => location.hostname.startsWith('learning.') && location.origin.replace('//learning.', `//${name}.`);
@@ -27,6 +35,8 @@
     const names = (await answer.json()).map(c => c.lesson);
     update(all => { all.done = names; });
     for (const [name, at] of Object.entries(load().unsent)) {
+      if (load().unsent[name] !== at) continue; // tapped since: the next sync has it
+      sent.add(name);
       if (!(await call(at ? 'PUT' : 'DELETE', name, at && { completedAt: at })).ok) continue;
       update(all => {
         all.done = all.done.filter(d => d !== name).concat(at ? name : []);

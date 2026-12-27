@@ -24,7 +24,7 @@ The learner starts every course and lesson with Matt Pocock's teach skill (`/mat
    - in the copied `quiz.js`, change `REVIEW_KEY` (and the same key in the course's `index.html`) to the course's own name, such as `investing-basics:missed`, or the courses share one review list on the site (the answers of unfinished lessons follow the same name);
    - `code.js` colours Go only: for another language, give it that language's rules or leave code uncoloured.
 3. **Theme:** reuse a theme in `/assets/themes.css` when the type matches (`theme-code` for programming, `theme-ledger` for money). For a new type, add `theme-<type>` there by the Themed rule: its light palette, its dark one inside the `screen and (prefers-color-scheme: dark)` block, and its class in both shared lists that hold `--good`, `--bad`, `--warn` and the `--tk-*` code colours, or it loses them.
-4. **Pages:** `<html lang="en" class="theme-<type>">` on every page. The course's `index.html` and every lesson load `/assets/courses.js` (see **Completed** below), as the other courses do.
+4. **Pages:** `<html lang="en" class="theme-<type>">` on every page. The course's `index.html` and every lesson load `/assets/courses.js` before `quiz.js` (see **Completed** below), as the other courses do.
 5. **Landing page:** a row in the root `index.html` with a 24px icon in the lucide style (stroke 1.8, round caps) inside `<span class="icon theme-<type>">`, and a row in the README's Topics table.
 
 
@@ -43,7 +43,7 @@ Every lesson and every change to one meets all of these:
   - Buttons, answers and puzzle lines are at least 44px tall there. A new widget gets its own phone rules when it's added.
   - Bars and pictures stay wide enough to read. Something that fits can still be squashed to nothing, so look at it. Only railway diagrams scroll sideways, inside their box.
 - **Readable code.** Lines under ~70 characters; comments on their own line, because a wrapped trailing comment reads as code. Load `code.js` before `spotbug.js`.
-- **Completed.** The lesson loads `../../assets/courses.js`, which fills its circle on the course page once every question is answered, and keeps it in Nando (nando-server's ADR 0024). Nando knows a lesson by its folder and file name, so **never rename a course's folder or a lesson's file once it's merged**: its circle would be lost. A changed lesson stays completed: if the change matters, tell the learner, who can undo the circle.
+- **Completed.** The lesson loads `../../assets/courses.js` before `quiz.js`. It fills its circle on the course page once every question is answered, and keeps it in Nando (nando-server's ADR 0024). Nando knows a lesson by its folder and file name, so **never rename a course's folder or a lesson's file once it's merged**: its circle would be lost. A changed lesson stays completed: if the change matters, tell the learner, who can undo the circle.
 - **Linked.** Ends with "Read next" (a primary source) and a callout inviting follow-up questions. The previous lesson gets a "Next:" link, `index.html` lists the lesson, and the matching `reference/` cheat sheet gains its material.
 
 Build pages with a throwaway Python generator: write `data-config` as `html.escape(json.dumps(cfg), quote=True)`. Generators stay out of the repo; edit the HTML in place for small changes.

@@ -32,7 +32,8 @@ const showScore = () => document.querySelectorAll('.score').forEach(el => {
     `<b style="width:${100 * quizScore.right / quizScore.total}%"></b></span>`;
 });
 const ANSWERS_KEY = REVIEW_KEY.replace('missed', 'answers'), PAGE = location.pathname.split('/').pop();
-// { page: { question: [first answer, last answer] } }, for unfinished lessons only.
+// { page: { question's whole text: [first answer, last answer] } }, for unfinished lessons only. By text, not by its
+// name (q3), so a question that was changed or moved since isn't shown with another one's answer.
 const answers = {
   load() { try { return JSON.parse(localStorage.getItem(ANSWERS_KEY)) || {}; } catch { return {}; } },
   save(mine) {
@@ -47,30 +48,29 @@ const explain = (fs, ok) => {
   fb.className = 'fb ' + (ok ? 'good' : 'bad');
   fb.textContent = (ok ? 'Right. ' : 'Not quite. ') + (fs.dataset.why || '');
 };
-const keep = (fs, value) => {
+const finish = () => { quizScore.finished = true; answers.save(null); document.dispatchEvent(new Event('quiz:done')); };
+const keep = (fs, question, value) => {
   if (fs.dataset.reviewId || quizScore.finished) return;
-  if (quizScore.asked === quizScore.total) {
-    quizScore.finished = true;
-    answers.save(null);
-    document.dispatchEvent(new Event('quiz:done'));
-    return;
-  }
-  const mine = answers.load()[PAGE] || {}, name = fs.querySelector('input').name;
-  answers.save({ ...mine, [name]: [(mine[name] || [value])[0], value] });
+  if (quizScore.asked === quizScore.total) return finish();
+  const mine = answers.load()[PAGE] || {};
+  answers.save({ ...mine, [question]: [(mine[question] || [value])[0], value] });
 };
 document.querySelectorAll('.quiz fieldset').forEach(fs => {
+  const question = fs.textContent; // before there is feedback in it, and before code.js
   fs.addEventListener('change', e => {
     const fb = fs.querySelector('.fb');
     const ok = e.target.value === fs.dataset.answer;
     if (!fs.dataset.tried) { count(fs, ok); showScore(); remember(fs, ok); }
-    keep(fs, e.target.value);
+    keep(fs, question, e.target.value);
     fb.className = 'fb';
     void fb.offsetWidth; // restart the feedback animation on every answer
     explain(fs, ok);
     fs.classList.remove('shake', 'pop'); void fs.offsetWidth; fs.classList.add(ok ? 'pop' : 'shake');
   });
-  const [first, chosen] = (answers.load()[PAGE] || {})[fs.querySelector('input').name] || [];
+  const [first, chosen] = (answers.load()[PAGE] || {})[question] || [];
   const input = !fs.dataset.reviewId && [...fs.querySelectorAll('input')].find(i => i.value === chosen);
   if (input) { input.checked = true; count(fs, first === fs.dataset.answer); explain(fs, chosen === fs.dataset.answer); }
 });
 showScore();
+// All restored, none left to answer: the last one was answered in another tab, or is no longer in the lesson.
+if (quizScore.total && quizScore.asked === quizScore.total) finish();
