@@ -19,4 +19,4 @@ Start investing through a NISA at Rakuten Securities (楽天証券), and underst
 ## Out of scope
 - Picking individual shares, FX, crypto, CFDs and margin trading
 - US citizens and green card holders: US tax rules treat Japanese funds differently, so this course doesn't fit them
-- iDeCo, until the NISA is running
+- Whether to open an iDeCo: lesson 0009 explains the box, and the choice stays with the learner
