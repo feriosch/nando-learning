@@ -315,8 +315,8 @@ figure.nisabox, figure.bars, figure.looks { margin:1.8rem 0; padding:1.1rem 1.2r
   .cards tr { padding:.7rem 0; border-bottom:.5px solid var(--line); }
   .cards tr:last-child { border-bottom:none; }
   .cards td { border-bottom:none; padding:.2rem .9rem; }
-  .cards td[data-label] { position:relative; padding-left:9.6rem; }
-  .cards td[data-label]::before { content:attr(data-label); position:absolute; left:.9rem; width:8.4rem; color:var(--sub); }
+  .cards td[data-label] { display:flow-root; padding-left:9.6rem; }
+  .cards td[data-label]::before { content:attr(data-label); float:left; width:8.4rem; margin-left:-8.7rem; color:var(--sub); }
 }
 /* This course's own widgets on a phone: a bar gets its own full-width line, under its label and value. */
 @media screen and (max-width: 600px) {
