@@ -19,10 +19,10 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 | Topic | About | Entries (page) | Lessons |
 |---|---|---|---|
-| 7 | を: what the verb touches, crosses and leaves | を (object) 347, を (through) 349, を (leaving) 351, を (feelings) 352 |  |
-| 8 | に and へ: when and where | に (point in time) 289, に (where something is) 299, に (direction) 302, に (onto) 295, へ 116 |  |
-| 9 | に: people and purpose | に (to someone) 291, に (by, from someone) 292, に (purpose) 297 |  |
-| 10 | で, and で against に | で (place) 105, で (means) 106, で (joining, cause) 107, で (time limit) 109 |  |
+| 7 | を: what the verb touches, crosses and leaves | を (object) 347, を (through) 349, を (leaving) 351, を (feelings) 352 | 0056 to 0064 |
+| 8 | に and へ: when and where | に (point in time) 289, に (where something is) 299, に (direction) 302, に (onto) 295, へ 116 | 0065 to 0073 |
+| 9 | に: people and purpose | に (to someone) 291, に (by, from someone) 292, に (purpose) 297 | 0074 to 0079 |
+| 10 | で, and で against に | で (place) 105, で (means) 106, で (joining, cause) 107, で (time limit) 109 | 0080 to 0089 |
 | 11 | There is, there are | ある 73, いる (be) 153, 多い 354, 少ない 427 |  |
 | 12 | と, や, とか and も | と (and) 473, と (with) 476, や 536, とか 488, など 267, も (also) 247, 〜も〜も 255 |  |
 | 13 | From, until, by, every | から (from) 176, まで 225, までに 228, ごろ 126, 毎〜 233, ごとに 128 |  |
