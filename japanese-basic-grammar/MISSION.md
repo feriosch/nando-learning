@@ -15,6 +15,7 @@ Speaking Japanese every day doesn't mean knowing its rules. The learner wants to
 - Examples at about N2 level, in normal writing: no furigana and no romaji
 - Explanations in English, with Spanish where it helps
 - Practice by choosing, switching and building from tiles, never by writing
+- Short lessons with one idea each, however many it takes
 - No fixed pace: a few lessons at a time, and more when the learner asks
 
 ## Out of scope
