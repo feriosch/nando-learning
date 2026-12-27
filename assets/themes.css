@@ -50,8 +50,21 @@
   --code: #e8ecf2;
 }
 
+/* Ai-zome: Japanese courses, after Nando's Japanese module. Washi paper written on in indigo ink. */
+.theme-japanese {
+  --bg: #f3efe6;
+  --surface: #fcfaf5;
+  --ink: #1d2230;
+  --sub: #5a5f6f;
+  --line: #e2dccf;
+  --fill: #ebe5d8;
+  --accent: #2f4b7c;
+  --accent-ink: #ffffff;
+  --code: #efeade;
+}
+
 /* What every theme shares in light: answers, warnings and code colouring. */
-.theme-paper, .theme-code, .theme-ledger {
+.theme-paper, .theme-code, .theme-ledger, .theme-japanese {
   --good: #256d2c;
   --bad: #b3261e;
   --warn: #8a5a12;
@@ -100,7 +113,19 @@
     --code: #222830;
   }
 
-  .theme-paper, .theme-code, .theme-ledger {
+  .theme-japanese {
+    --bg: #0f121a;
+    --surface: #191d28;
+    --ink: #ece8df;
+    --sub: #a3a7b5;
+    --line: #2c3140;
+    --fill: #242937;
+    --accent: #93acdb;
+    --accent-ink: #0e1730;
+    --code: #212634;
+  }
+
+  .theme-paper, .theme-code, .theme-ledger, .theme-japanese {
     --good: #7cc98a;
     --bad: #f28b80;
     --warn: #e3b35a;
