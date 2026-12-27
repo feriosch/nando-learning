@@ -35,8 +35,8 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 | Topic | About | Entries (page) | Lessons |
 |---|---|---|---|
-| 18 | The forms, and what each is for | pp. 576–584, 589–599, 〜しい 397, 〜さ 381, 〜方 183 |  |
-| 19 | て: joining actions | て 464, てから 177, あとで 78, 前に 231, ないで 271, なくて 279 |  |
+| 18 | The forms, and what each is for | pp. 576–584, 589–599, 〜しい 397, 〜さ 381, 〜方 183 | 0178 to 0210 |
+| 19 | て: joining actions | て 464, てから 177, あとで 78, 前に 231, ないで 271, なくて 279 | 0211 to 0227 |
 | 20 | ている and てある, 開く and 開ける | pp. 585–588, ている 155, てある 76, 知る 406 |  |
 | 21 | Already, and not yet | もう 254, まだ 224 |  |
 | 22 | ておく, てしまう, てみる, まま | ておく 357, てしまう 403, てみる 246, まま 236 |  |
