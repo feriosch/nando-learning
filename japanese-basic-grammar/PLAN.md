@@ -63,14 +63,14 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 | Topic | About | Entries (page) | Lessons |
 |---|---|---|---|
-| 36 | Sentences that describe a noun | Noun-modifying clauses 376 |  |
-| 37 | の, こと and という | の (making a noun) 318, こと (making a noun) 193, という 486, 〜のは〜だ 337 |  |
-| 38 | Because | から (because) 179, ので 328, し 395, それで 413 |  |
-| 39 | For a purpose | ため（に） 447, のに (in order to) 335, ように (so that) 553 |  |
-| 40 | But, although, instead | が (but) 120, けれども 187, のに (although) 331, 〜ことは 206, 代わりに 184, せっかく 392 |  |
-| 41 | If, part 1: と and ば | と (if, when) 480, ば 81, ばよかった 87 |  |
-| 42 | If, part 2: たら and なら | たら 452, なら 281, それなら 419, たらどうですか 457, どう 114 |  |
-| 43 | Even if | ても 468, たって 461 |  |
+| 36 | Sentences that describe a noun | Noun-modifying clauses 376 | 0427 to 0437 |
+| 37 | の, こと and という | の (making a noun) 318, こと (making a noun) 193, という 486, 〜のは〜だ 337 | 0438 to 0453 |
+| 38 | Because | から (because) 179, ので 328, し 395, それで 413 | 0454 to 0464 |
+| 39 | For a purpose | ため（に） 447, のに (in order to) 335, ように (so that) 553 | 0465 to 0475 |
+| 40 | But, although, instead | が (but) 120, けれども 187, のに (although) 331, 〜ことは 206, 代わりに 184, せっかく 392 | 0476 to 0493 |
+| 41 | If, part 1: と and ば | と (if, when) 480, ば 81, ばよかった 87 | 0494 to 0504 |
+| 42 | If, part 2: たら and なら | たら 452, なら 281, それなら 419, たらどうですか 457, どう 114 | 0505 to 0522 |
+| 43 | Even if | ても 468, たって 461 | 0523 to 0529 |
 | 44 | Quoting and asking inside a sentence | と (quote) 478, って (quote) 510, か（どうか） 168, ように言う 556 |  |
 | 45 | Comparing | 〜ほうが〜より 140, より (than) 564, より (side) 567, 一番 148, ほど 135 |  |
 | 46 | Linking and listing | たり〜たりする 458, そして 422, それから 416, それでは 414, すると 437, それとも 421, か (or) 164, だけで（は）なく 97 |  |
