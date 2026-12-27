@@ -23,7 +23,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 | `NOTES.md` | How I learn best, and decisions made along the way |
 | `learning-records/` | Where I started and what changed |
 
-Lessons are plain HTML files: open them straight from disk in a browser, with no server or build step. Online, the circles are kept in [Nando](https://github.com/feriosch/nando-server), so they are the same on all my devices (`assets/courses.js`); without a sign-in they stay in the browser.
+Lessons are plain HTML files: open them straight from disk in a browser, with no server or build step. Online, the circles are kept in [Nando](https://github.com/feriosch/nando-server), so they are the same on all my devices (`assets/courses.js`); without a sign-in they stay in the browser. The site's home page marks a course while all its lessons are completed.
 
 Every merge to `main` deploys the repo to Cloud Run (`.github/workflows/deploy.yml`), where nginx serves it as it is (`Dockerfile`, `deploy/nginx.conf.template`). Dotfiles are left out; everything else is public, like the repo. How the hosting fits together, and how to debug it, is in `CLAUDE.md` under Hosting.
 

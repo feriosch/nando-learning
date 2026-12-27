@@ -6,8 +6,8 @@ base="${1%/}"
 fail() { echo "FAIL: $*" >&2; exit 1; }
 cd "$(dirname "$0")/.."
 
-# Without it a lesson never completes, and nothing else would show that.
-missing="$(grep -L 'assets/courses.js"' */index.html */lessons/*.html || true)"
+# Without it a lesson or course never completes, and nothing else would show that.
+missing="$(grep -L 'assets/courses.js"' index.html */index.html */lessons/*.html || true)"
 [[ -z "$missing" ]] || fail "courses.js not loaded in: $missing"
 
 curl -fsS "$base/" | grep -q 'href="go-samber-mo/"' || fail "/ does not list go-samber-mo"
