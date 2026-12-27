@@ -91,10 +91,10 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 | Topic | About | Entries (page) | Lessons |
 |---|---|---|---|
-| 54 | Casual and polite | pp. 36–45 |  |
-| 55 | 敬語: raising them, lowering me | お〜・ご〜 343, お〜になる 358, お〜する 360 |  |
-| 56 | Asking and telling people to do things | てください 209, なさい 284 |  |
-| 57 | Names, titles and groups | 〜様・さん 384, 〜君 211, 〜たち 440, 〜屋 535 |  |
-| 58 | Words made of two words | pp. 608–611 |  |
-| 59 | Sound words | pp. 50–56 |  |
-| 60 | Reading a long sentence | pp. 612–618 |  |
+| 54 | Casual and polite | pp. 36–45 | 0670 to 0675 |
+| 55 | 敬語: raising them, lowering me | お〜・ご〜 343, お〜になる 358, お〜する 360 | 0676 to 0692 |
+| 56 | Asking and telling people to do things | てください 209, なさい 284 | 0693 to 0698 |
+| 57 | Names, titles and groups | 〜様・さん 384, 〜君 211, 〜たち 440, 〜屋 535 | 0699 to 0704 |
+| 58 | Words made of two words | pp. 608–611 | 0705 to 0711 |
+| 59 | Sound words | pp. 50–56 | 0712 to 0719 |
+| 60 | Reading a long sentence | pp. 612–618 | 0720 to 0728 |

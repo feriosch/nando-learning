@@ -38,3 +38,30 @@
 - 0002: a plain present たい is the speaker's own wish (p. 443), so the stepper says "I". たがる comes with the wishes, in topic 26.
 - 0007: opening with 友だちと and a comma (友だちと、妹がすすめてくれたカフェで…) is natural too, and the tiles say so once they're solved.
 - Every lesson: a second Claude, reading without the teacher's notes, checked its sentences, answers and tile orders against the pages of the book. No native speaker has.
+
+## Worth asking a native speaker
+
+The book is from 1986, and no native speaker has read the course. These statements about how people talk today rest on our own judgement, or on sources that disagree:
+
+- 0076: 会社に許可をもらう is heard today, though the book wants から.
+- 0108: 昨日は古着とか買った, with とか for one real occasion, as casual talk.
+- 0123: 夜ごろ is wrong, as in the book. Some people say it.
+- 0227: ないで for a plain reason (バスが来ないで遅れました) is much less common than なくて.
+- 0276: 九時までに配ってしまった for a finished job, but 九時に配り終わった.
+- 0341: advice takes たほうがいい, and るほうがいい weighs one thing against another.
+- 0458: でしょうので is said, but often criticised.
+- 0472: 〜ないために is for titles and advice. Everyday sentences take ないように.
+- 0483: a “don’t” can follow のに: 熱があるのに、無理しないで.
+- 0499: 雨がやめば、出発しましょう is fine. The book is stricter.
+- 0522: ば hardly fits a warning.
+- 0555: 昨日より寒くない is fine.
+- 0576: 椅子としては低い for a box used as a chair, not 椅子にしては低い.
+- 0607, 0609 and 0611: which endings sound male, female, old or rough today, and what is common in western Japan.
+- 0616: when でしょ？ is soft and when it's pushy.
+- 0646: which is surer, ようだ or らしい. The book and IMABI disagree.
+- 0659: men say もん too, with people they're close to; ものですから to a client.
+- 0671: うちの母 sounds less stiff to a friend than 母.
+- 0686: おられますか as respect. Many say it, and some object.
+- 0697: なさい between adults at work sounds like scolding.
+- 0689 and 0700: お疲れ様でした to a boss. The sources disagree.
+- 0704: 花屋さん, not 花屋, to or about the person in the shop.
