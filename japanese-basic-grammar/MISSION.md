@@ -16,7 +16,7 @@ Speaking Japanese every day doesn't mean knowing its rules. The learner wants to
 - Explanations in English, with Spanish where it helps
 - Practice by choosing, switching and building from tiles, never by writing
 - Short lessons with one idea each, however many it takes
-- No fixed pace: a few lessons at a time, and more when the learner asks
+- No fixed pace: the learner takes them when there's time
 
 ## Out of scope
 - The intermediate and advanced volumes of the dictionary: each will be its own course

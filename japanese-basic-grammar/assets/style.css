@@ -239,7 +239,7 @@ ol.course-list .done[aria-pressed="true"]::after { content:""; position:absolute
 .course-list a { color:var(--ink); text-decoration:none; }
 .course-list a::before { content:""; position:absolute; inset:0; }
 .course-list a strong { font-weight:600; }
-.course-list span { display:block; font-size:15px; color:var(--sub); }
+.course-list li > span { display:block; font-size:15px; color:var(--sub); }
 .course-list .icon { grid-column:1; grid-row:1 / span 2; display:grid; place-items:center; width:40px; height:40px; border-radius:10px; background:var(--fill); color:var(--accent); }
 .review-from { font-size:13px; margin-left:.4rem; font-weight:400; }
 #review-clear { background:var(--fill); color:var(--bad); }
@@ -310,9 +310,9 @@ figure.railway, figure.pl-rail, .sb-code { overflow-x:auto; }   /* long diagrams
 .guess:hover { background:color-mix(in srgb, var(--accent) 14%, var(--fill)); }
 
 /* ---------- tiles.js: build a sentence ---------- */
-figure.tiles { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border:1.5px solid transparent; border-radius:14px; transition: border-color .3s; }
-figure.tiles.good { border-color:var(--good); }
-figure.tiles.bad { border-color:var(--bad); animation: shake .3s ease-in-out; }
+figure:is(.tiles, .drill) { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border:1.5px solid transparent; border-radius:14px; transition: border-color .3s; }
+figure:is(.tiles, .drill).good { border-color:var(--good); }
+figure:is(.tiles, .drill).bad { border-color:var(--bad); animation: shake .3s ease-in-out; }
 .tl-say { margin:0 0 .8rem; font-weight:600; }
 .tl-line, .tl-pool { display:flex; flex-wrap:wrap; gap:.45rem; }
 .tl-line { padding:.7rem; border-radius:12px; background:var(--code); }
@@ -325,6 +325,39 @@ figure.tiles.bad { border-color:var(--bad); animation: shake .3s ease-in-out; }
 .good .tl-tile { border-color:var(--good); cursor:default; }
 .tl-line .tl-tile.off { border-color:var(--bad); }
 .tl-msg { min-height:1.6em; margin:.8rem 0 0; font-size:15px; }
+
+/* ---------- drill.js: a quick round, one sentence at a time ---------- */
+.dr-left { float:right; font-weight:400; font-size:14px; color:var(--sub); }
+.dr-say { margin:0 0 .9rem; padding:.8rem 1rem; border-radius:12px; background:var(--code); font-size:19px; line-height:1.7; }
+.dr-say mark { padding:.05rem .25rem; border-radius:5px; background:color-mix(in srgb, var(--accent) 24%, transparent); color:inherit; min-width:2.4em; display:inline-block; text-align:center; }
+.dr-options { display:flex; flex-wrap:wrap; gap:.45rem; }
+.dr-options .tl-tile { min-width:3.6rem; }
+.dr-options .tl-tile:disabled { cursor:default; opacity:.55; }
+.dr-options .tl-tile.yes { border-color:var(--good); opacity:1; }
+.dr-options .tl-tile.no { border-color:var(--bad); opacity:1; }
+.dr-msg { margin:.8rem 0; font-size:15px; }
+.dr-next { min-height:44px; padding:.3rem 1.3rem; border:none; border-radius:999px; background:var(--accent); color:var(--accent-ink); font:inherit; font-weight:600; cursor:pointer; }
+
+/* ---------- a timeline: rows of bars and dots, past on the left ---------- */
+.timeline { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
+.time { position:relative; width:100%; padding:1.7rem 0 .3rem; }
+.tm-row { position:relative; height:3rem; border-bottom:1.5px solid var(--line); }
+.tm-bar { position:absolute; bottom:.35rem; height:2rem; display:flex; align-items:center; justify-content:center; border:1.5px solid var(--good); border-radius:8px; background:color-mix(in srgb, var(--good) 14%, var(--surface)); font-size:15px; white-space:nowrap; animation: box-in .3s ease-out; }
+.tm-bar.open { border-right-style:dashed; }                          /* it goes on */
+.tm-bar.faint { border-color:var(--sub); border-style:dashed; background:transparent; color:var(--sub); }
+.tm-dot { position:absolute; bottom:.55rem; translate:-50% 0; font-size:15px; line-height:1.4; white-space:nowrap; animation: box-in .3s ease-out; }
+.tm-dot::after { content:""; position:absolute; left:50%; bottom:-.95rem; width:11px; height:11px; margin-left:-5.5px; border-radius:50%; background:var(--accent); }
+.tm-now { position:absolute; top:0; bottom:.3rem; padding-left:.3rem; border-left:1.5px dashed var(--bad); font-size:13px; line-height:1.2; color:var(--bad); }
+
+/* ---------- the course home: a block per topic, with a check once all its lessons are completed ---------- */
+.topic { margin:.6rem 0; }
+.topic summary { position:relative; display:flex; flex-wrap:wrap; align-items:baseline; gap:.1rem .7rem; min-height:52px; box-sizing:border-box; padding:.8rem 2.6rem .8rem 1.1rem; border-radius:14px; background:var(--surface); color:var(--ink); }
+.topic summary strong { font-weight:600; }
+.topic summary > span { font-size:15px; color:var(--sub); }
+.topic summary::after { content:"＋"; position:absolute; right:1.1rem; top:.8rem; color:var(--sub); }
+.topic[open] summary::after { content:"−"; }
+.topic:has(.done):not(:has(.done[aria-pressed="false"])) summary::after { content:"✓"; color:var(--good); font-weight:700; }
+.topic .course-list { margin:.5rem 0; }
 .good .tl-msg { color:var(--good); } .bad .tl-msg { color:var(--bad); }
 @media screen and (max-width: 600px) { .guess { min-height:44px; } }
 @media print { .guess, .tl-msg { display:none; } }
