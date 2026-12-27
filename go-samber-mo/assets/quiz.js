@@ -5,6 +5,8 @@
 // Optional <p class="score"></p> anywhere: counts first attempts only, so changing an answer doesn't inflate it.
 // Review queue: a question missed on the first try is saved in localStorage (with its page and HTML) and
 // shows up on the course home page (index.html); answering it right on the first try removes it.
+// Unfinished lesson: its answers are kept in localStorage and shown again on the next visit, until every question is
+// answered. Then they are dropped, so the lesson opens empty for practice, and 'quiz:done' tells courses.js.
 const REVIEW_KEY = 'samber-mo-course:missed';
 const review = {
   load() { try { return JSON.parse(localStorage.getItem(REVIEW_KEY)) || {}; } catch { return {}; } },
@@ -29,16 +31,46 @@ const showScore = () => document.querySelectorAll('.score').forEach(el => {
     `<span class="score-bar"><i style="width:${100 * quizScore.asked / quizScore.total}%"></i>` +
     `<b style="width:${100 * quizScore.right / quizScore.total}%"></b></span>`;
 });
+const ANSWERS_KEY = REVIEW_KEY.replace('missed', 'answers'), PAGE = location.pathname.split('/').pop();
+// { page: { question's whole text: [first answer, last answer] } }, for unfinished lessons only. By text, not by its
+// name (q3), so a question that was changed or moved since isn't shown with another one's answer.
+const answers = {
+  load() { try { return JSON.parse(localStorage.getItem(ANSWERS_KEY)) || {}; } catch { return {}; } },
+  save(mine) {
+    const all = answers.load();
+    if (mine) all[PAGE] = mine; else delete all[PAGE];
+    try { localStorage.setItem(ANSWERS_KEY, JSON.stringify(all)); } catch { /* storage blocked: a reload starts over */ }
+  },
+};
+const count = (fs, ok) => { fs.dataset.tried = '1'; quizScore.asked++; if (ok) quizScore.right++; };
+const explain = (fs, ok) => {
+  const fb = fs.querySelector('.fb');
+  fb.className = 'fb ' + (ok ? 'good' : 'bad');
+  fb.textContent = (ok ? 'Right. ' : 'Not quite. ') + (fs.dataset.why || '');
+};
+const finish = () => { quizScore.finished = true; answers.save(null); document.dispatchEvent(new Event('quiz:done')); };
+const keep = (fs, question, value) => {
+  if (fs.dataset.reviewId || quizScore.finished) return;
+  if (quizScore.asked === quizScore.total) return finish();
+  const mine = answers.load()[PAGE] || {};
+  answers.save({ ...mine, [question]: [(mine[question] || [value])[0], value] });
+};
 document.querySelectorAll('.quiz fieldset').forEach(fs => {
+  const question = fs.textContent; // before there is feedback in it, and before code.js
   fs.addEventListener('change', e => {
     const fb = fs.querySelector('.fb');
     const ok = e.target.value === fs.dataset.answer;
-    if (!fs.dataset.tried) { fs.dataset.tried = '1'; quizScore.asked++; if (ok) quizScore.right++; showScore(); remember(fs, ok); }
+    if (!fs.dataset.tried) { count(fs, ok); showScore(); remember(fs, ok); }
+    keep(fs, question, e.target.value);
     fb.className = 'fb';
     void fb.offsetWidth; // restart the feedback animation on every answer
-    fb.className = 'fb ' + (ok ? 'good' : 'bad');
+    explain(fs, ok);
     fs.classList.remove('shake', 'pop'); void fs.offsetWidth; fs.classList.add(ok ? 'pop' : 'shake');
-    fb.textContent = (ok ? 'Right. ' : 'Not quite. ') + (fs.dataset.why || '');
   });
+  const [first, chosen] = (answers.load()[PAGE] || {})[question] || [];
+  const input = !fs.dataset.reviewId && [...fs.querySelectorAll('input')].find(i => i.value === chosen);
+  if (input) { input.checked = true; count(fs, first === fs.dataset.answer); explain(fs, chosen === fs.dataset.answer); }
 });
 showScore();
+// All restored, none left to answer: the last one was answered in another tab, or is no longer in the lesson.
+if (quizScore.total && quizScore.asked === quizScore.total) finish();
