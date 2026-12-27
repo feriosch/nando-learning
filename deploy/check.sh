@@ -4,10 +4,15 @@
 set -euo pipefail
 base="${1%/}"
 fail() { echo "FAIL: $*" >&2; exit 1; }
+cd "$(dirname "$0")/.."
+
+# Without it a lesson never completes, and nothing else would show that.
+missing="$(grep -L 'assets/courses.js"' */index.html */lessons/*.html || true)"
+[[ -z "$missing" ]] || fail "courses.js not loaded in: $missing"
 
 curl -fsS "$base/" | grep -q 'href="go-samber-mo/"' || fail "/ does not list go-samber-mo"
 curl -fsS "$base/go-samber-mo/" | grep -q '<h1>' || fail "/go-samber-mo/ is not the course home"
-lesson="$(cd "$(dirname "$0")/.." && ls go-samber-mo/lessons/*.html | head -1)"
+lesson="$(ls go-samber-mo/lessons/*.html | head -1)"
 curl -fsS -o /dev/null "$base/$lesson" || fail "$lesson not served"
 type="$(curl -fsS -o /dev/null -w '%{content_type}' "$base/go-samber-mo/MISSION.md")"
 [[ "$type" == text/plain* ]] || fail "MISSION.md served as $type"

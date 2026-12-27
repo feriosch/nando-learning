@@ -15,7 +15,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 
 | Path | What it is |
 |---|---|
-| `index.html` | Course home: every lesson and cheat sheet, plus a list of questions I got wrong, to review |
+| `index.html` | Course home: every lesson, with a circle that fills once I complete it, every cheat sheet, and a list of questions I got wrong, to review |
 | `lessons/` | Numbered HTML lessons with quizzes, diagrams and hands-on labs |
 | `reference/` | Cheat sheets to keep open while working |
 | `MISSION.md` | Why I'm learning this and what success looks like |
@@ -23,7 +23,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 | `NOTES.md` | How I learn best, and decisions made along the way |
 | `learning-records/` | Where I started and what changed |
 
-Lessons are plain HTML files: open them straight from disk in a browser, with no server or build step.
+Lessons are plain HTML files: open them straight from disk in a browser, with no server or build step. Online, the circles are kept in [Nando](https://github.com/feriosch/nando-server), so they are the same on all my devices (`assets/courses.js`); without a sign-in they stay in the browser.
 
 Every merge to `main` deploys the repo to Cloud Run (`.github/workflows/deploy.yml`), where nginx serves it as it is (`Dockerfile`, `deploy/nginx.conf.template`). Dotfiles are left out; everything else is public, like the repo. How the hosting fits together, and how to debug it, is in `CLAUDE.md` under Hosting.
 
