@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-japanese-basic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0411 · The causative: you cause it, they do it</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">Basic Japanese grammar</a> · Lesson 0411 · <a href="../reference/causative.html">Cheat sheet: The causative</a> · <a href="../reference/grammar-words.html">Grammar words</a></nav>
+
+<h1>The causative: you cause it, they do it</h1>
+<p class="subtitle">One win: say that somebody has somebody else do something.</p>
+<p class="score"></p>
+<h2>Warm-up</h2>
+<p>From earlier lessons, from memory.</p>
+<form class="quiz">
+<fieldset data-answer="b" data-why="Nobody asked him to, and they’re your drawings: 笑われた. 笑った would make you the one who laughs, and with くれた it would have to be 弟が.">
+<legend><span class="qn">1.</span> Your brother found your old school drawings. 「弟に、昔の絵を__。」</legend>
+<label><input type="radio" name="q1" value="a"> 笑ってくれた</label>
+<label><input type="radio" name="q1" value="b"> 笑われた</label>
+<label><input type="radio" name="q1" value="c"> 笑った</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="First the check, then home: dictionary form + 前に. あとに needs 帰った, and by then it’s too late. ながら goes on the ます-stem.">
+<legend><span class="qn">2.</span> The kitchen closes, and there’s one job left. 「帰る__、火を確かめてください。」</legend>
+<label><input type="radio" name="q2" value="a"> あとに</label>
+<label><input type="radio" name="q2" value="b"> ながら</label>
+<label><input type="radio" name="q2" value="c"> 前に</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>A second person above the action</h2>
+<p>見習いが皿を洗った: the trainee washed the dishes. One person, one action. Now there’s somebody behind it: 料理長<strong>は</strong>見習い<strong>に</strong>皿を<strong>洗わせた</strong>. The chef had the trainee wash the dishes.</p>
+<figure class="stepper">
+<div class="frame" data-caption="見習い&lt;strong&gt;が&lt;/strong&gt;皿を洗った。 One person acts."><span class="mbox" data-t="does it">見習い</span><span class="marrow">洗う</span><span class="mbox left" data-t="を">皿</span></div>
+<div class="frame" data-caption="料理長&lt;strong&gt;は&lt;/strong&gt;見習い&lt;strong&gt;に&lt;/strong&gt;皿を洗&lt;strong&gt;わせ&lt;/strong&gt;た。 The chef is the subject now. The trainee still does the washing."><span class="mbox" data-t="causes it">料理長</span><span class="marrow">せる</span><span class="mbox" data-t="does it">見習い</span><span class="marrow">洗う</span><span class="mbox left" data-t="を">皿</span></div>
+</figure>
+<p>This is the <strong>causative</strong> (使役). <strong>The one who causes it is the subject, and with a verb that has an object, the one who does it takes に</strong> (pp. 387, 390). It can’t be を, because the dishes have を already, and one verb doesn’t take two.</p>
+<table class="cards">
+<tr><th>Verb</th><th>Causative</th><th>How</th></tr>
+<tr><td>洗う</td><td data-label="Causative">洗わせる</td><td data-label="How">う-verb: the last sound moves to あ (う gives わ), then せる</td></tr>
+<tr><td>待つ</td><td data-label="Causative">待たせる</td><td data-label="How">the same</td></tr>
+<tr><td>片づける</td><td data-label="Causative">片づけさせる</td><td data-label="How">る-verb: させる in place of る</td></tr>
+<tr><td>掃除する</td><td data-label="Causative">掃除させる</td><td data-label="How">する gives させる</td></tr>
+<tr><td>来る</td><td data-label="Causative">来させる</td><td data-label="How">来る gives 来させる</td></tr>
+</table>
+<p>All of them are る-verbs (pp. 390–391): 洗わせない, 洗わせて, 洗わせました.</p>
+<p>The one who causes it takes は in an ordinary sentence. Inside a longer one it takes が (p. 389): 料理長<strong>が</strong>見習いに洗わせた皿, <em>the plates that the chef had the trainee wash</em>.</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;The trainee&quot;, &quot;options&quot;: [&quot;見習いに&quot;, &quot;見習いを&quot;, &quot;見習いが&quot;]}, {&quot;label&quot;: &quot;Verb&quot;, &quot;options&quot;: [&quot;洗わせた&quot;, &quot;洗った&quot;]}], &quot;code&quot;: &quot;料理長は{0}皿を{1}。&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;The chef had the trainee wash the dishes.&quot;, &quot;0|1&quot;: &quot;The chef washed the dishes… to the trainee?&quot;, &quot;1|0&quot;: &quot;It falls apart.&quot;, &quot;1|1&quot;: &quot;It falls apart.&quot;, &quot;2|0&quot;: &quot;It falls apart.&quot;, &quot;2|1&quot;: &quot;It falls apart.&quot;}, &quot;warn&quot;: {&quot;0|1&quot;: &quot;Without せる, there’s only one who acts, and に has no job.&quot;, &quot;1|0&quot;: &quot;Two を for one verb: the trainee and the dishes. The trainee needs に.&quot;, &quot;1|1&quot;: &quot;Two を, and nothing says that somebody causes it.&quot;, &quot;2|0&quot;: &quot;The chef is the subject already. The one who’s made to act takes に.&quot;, &quot;2|1&quot;: &quot;Two people who both seem to wash, and nothing that links them.&quot;}}"></figure>
+
+<h2>Practice</h2>
+<form class="quiz">
+<fieldset data-answer="a" data-why="The lead says the line, and 台詞 has the を already: に. A second を isn’t possible, and with が there’d be two subjects.">
+<legend><span class="qn">3.</span> A film director wants more feeling. She doesn’t cry herself. 「監督は、主役__同じ台詞を十回言わせた。」</legend>
+<label><input type="radio" name="q3" value="a"> に</label>
+<label><input type="radio" name="q3" value="b"> を</label>
+<label><input type="radio" name="q3" value="c"> が</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="使わ + せる. 使える is “can use”, and 使われる is the passive, “is used”.">
+<legend><span class="qn">4.</span> What’s the causative of 使う?</legend>
+<label><input type="radio" name="q4" value="a"> 使える</label>
+<label><input type="radio" name="q4" value="b"> 使われる</label>
+<label><input type="radio" name="q4" value="c"> 使わせる</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="The one with に does it. The mother is the subject: she caused it, and perhaps she stayed on the sofa.">
+<legend><span class="qn">5.</span> 「母は、弟に犬の散歩をさせた。」 Who walked the dog?</legend>
+<label><input type="radio" name="q5" value="a"> The mother did</label>
+<label><input type="radio" name="q5" value="b"> The brother did</label>
+<label><input type="radio" name="q5" value="c"> Both went together</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-then data-why="One verb doesn’t take two を. The dishes are what’s washed, so the one who washes needs another mark. It isn’t about rank or politeness.">
+<legend><span class="qn">6.</span> Why does 料理長は見習いに皿を洗わせた use に, and not を?</legend>
+<label><input type="radio" name="q6" value="a"> 皿 already has を</label>
+<label><input type="radio" name="q6" value="b"> Trainees rank too low</label>
+<label><input type="radio" name="q6" value="c"> に is always politer</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>Quick round</h2>
+<figure class="drill" data-config="{&quot;ask&quot;: &quot;Which one is the causative?&quot;, &quot;items&quot;: [{&quot;say&quot;: &quot;待つ → {}&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;待た + せる. 待たれる is the passive.&quot;, &quot;options&quot;: [&quot;待たせる&quot;, &quot;待たれる&quot;]}, {&quot;say&quot;: &quot;運ぶ → {}&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;運ば + せる. 運べる is “can carry”.&quot;, &quot;options&quot;: [&quot;運べる&quot;, &quot;運ばせる&quot;]}, {&quot;say&quot;: &quot;片づける → {}&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;る-verb: 片づけ + させる. 片づけられる is “can”, or the passive.&quot;, &quot;options&quot;: [&quot;片づけられる&quot;, &quot;片づけさせる&quot;]}, {&quot;say&quot;: &quot;歌う → {}&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;う gives わ: 歌わ + せる. 歌える is “can sing”.&quot;, &quot;options&quot;: [&quot;歌わせる&quot;, &quot;歌える&quot;]}, {&quot;say&quot;: &quot;来る → {}&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;来させる. 来られる is “can come”, or the passive.&quot;, &quot;options&quot;: [&quot;来させる&quot;, &quot;来られる&quot;]}, {&quot;say&quot;: &quot;練習する → {}&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;する gives させる. される is the passive.&quot;, &quot;options&quot;: [&quot;練習される&quot;, &quot;練習させる&quot;]}, {&quot;say&quot;: &quot;着替える → {}&quot;, &quot;answer&quot;: 0, &quot;why&quot;: &quot;る-verb: 着替え + させる. 着替えせる isn’t a form.&quot;, &quot;options&quot;: [&quot;着替えさせる&quot;, &quot;着替えせる&quot;]}, {&quot;say&quot;: &quot;手伝う → {}&quot;, &quot;answer&quot;: 1, &quot;why&quot;: &quot;手伝わ + せる. 手伝える is “can help”.&quot;, &quot;options&quot;: [&quot;手伝える&quot;, &quot;手伝わせる&quot;]}]}"></figure>
+<p class="score"></p>
+
+<p><strong>Next:</strong> <a href="0412-make-or-let.html">Make or let?</a></p>
+
+<h2>Read next</h2>
+<p><strong>Primary source:</strong> your copy of <a href="https://bookclub.japantimes.co.jp/en/book/b309630.html">A Dictionary of Basic Japanese Grammar</a>, pages 387 to 391. Free and online: <a href="https://guidetojapanese.org/learn/grammar/causepass">Tae Kim on the causative</a>, with a table to compare your forms.</p>
+<p class="callout">Anything unclear? Ask your teacher (Claude): “who does it and who causes it in this sentence?” Saying what was too easy or too long helps the next lessons.</p>
+<p class="note">The rules follow Makino and Tsutsui, by page. The explanations and the example sentences are this course’s own. Checked on 28 December 2026.</p>
+</main>
+<script src="../../assets/courses.js"></script>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/stepper.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/drill.js"></script>
+<script src="../assets/fx.js"></script>
+<script src="../assets/ja.js"></script>
+</body>
+</html>
