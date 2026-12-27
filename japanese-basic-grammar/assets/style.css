@@ -358,6 +358,7 @@ figure:is(.tiles, .drill).bad { border-color:var(--bad); animation: shake .3s ea
 .topic[open] summary::after { content:"−"; }
 .topic:has(.done):not(:has(.done[aria-pressed="false"])) summary::after { content:"✓"; color:var(--good); font-weight:700; }
 .topic .course-list { margin:.5rem 0; }
+.topic .course-list .done { font-size:12px; letter-spacing:-.02em; }     /* three digits in a circle */
 .good .tl-msg { color:var(--good); } .bad .tl-msg { color:var(--bad); }
 @media screen and (max-width: 600px) { .guess { min-height:44px; } }
 @media print { .guess, .tl-msg { display:none; } }

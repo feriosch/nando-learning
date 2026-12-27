@@ -23,13 +23,13 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 | 8 | に and へ: when and where | に (point in time) 289, に (where something is) 299, に (direction) 302, に (onto) 295, へ 116 | 0065 to 0073 |
 | 9 | に: people and purpose | に (to someone) 291, に (by, from someone) 292, に (purpose) 297 | 0074 to 0079 |
 | 10 | で, and で against に | で (place) 105, で (means) 106, で (joining, cause) 107, で (time limit) 109 | 0080 to 0089 |
-| 11 | There is, there are | ある 73, いる (be) 153, 多い 354, 少ない 427 |  |
-| 12 | と, や, とか and も | と (and) 473, と (with) 476, や 536, とか 488, など 267, も (also) 247, 〜も〜も 255 |  |
-| 13 | From, until, by, every | から (from) 176, まで 225, までに 228, ごろ 126, 毎〜 233, ごとに 128 |  |
-| 14 | の, and こと as a thing | の (of) 312, の (one) 315, こと (thing) 191 |  |
-| 15 | Counting | pp. 602–607, ずつ 572 |  |
-| 16 | Only, even and how much | だけ 93, しか 398, ばかり 84, くらい 212, も (even) 250, でも (even) 111 |  |
-| 17 | が with likes, needs and senses | 好きだ 426, 嫌いだ 190, 欲しい 144, 要る 157, 分かる 529, 見える 243, 聞こえる 188, する (音がする) 435 |  |
+| 11 | There is, there are | ある 73, いる (be) 153, 多い 354, 少ない 427 | 0090 to 0099 |
+| 12 | と, や, とか and も | と (and) 473, と (with) 476, や 536, とか 488, など 267, も (also) 247, 〜も〜も 255 | 0100 to 0115 |
+| 13 | From, until, by, every | から (from) 176, まで 225, までに 228, ごろ 126, 毎〜 233, ごとに 128 | 0116 to 0127 |
+| 14 | の, and こと as a thing | の (of) 312, の (one) 315, こと (thing) 191 | 0128 to 0136 |
+| 15 | Counting | pp. 602–607, ずつ 572 | 0137 to 0147 |
+| 16 | Only, even and how much | だけ 93, しか 398, ばかり 84, くらい 212, も (even) 250, でも (even) 111 | 0148 to 0165 |
+| 17 | が with likes, needs and senses | 好きだ 426, 嫌いだ 190, 欲しい 144, 要る 157, 分かる 529, 見える 243, 聞こえる 188, する (音がする) 435 | 0166 to 0177 |
 
 ## Part 3: Verbs, adjectives and time
 
