@@ -24,7 +24,7 @@
 - Copied from `nisa-investing` without its own widgets. `quiz.js` differs: "why" questions and "I guessed".
 - `tiles.js`: build a sentence. Orders are judged by rules, so each wrong order can say what it means instead.
 - `ja.js`: marks Japanese as `lang="ja"`, so write Japanese in the HTML with no markup. Load it last on every page.
-- The theme is `theme-japanese`, after Nando's Japanese module.
+- The theme is `theme-japanese-basic`: the book's yellow cover, red title and black band. The learner wants each Japanese course in its volume's colours: intermediate is blue with yellow letters, advanced is red with yellow letters.
 
 ## Lessons
 

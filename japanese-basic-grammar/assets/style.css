@@ -1,14 +1,14 @@
 /* Shared course stylesheet: every lesson and reference page links this.
  * Nando's look (the nando-design skill): system font, large bold titles, content on rounded
  * surfaces, pill buttons. Colours are only the theme tokens from /assets/themes.css; a page picks
- * its theme with a class on <html> (theme-japanese here).
+ * its theme with a class on <html> (theme-japanese-basic here).
  */
 @import url("../../assets/themes.css");
 
 * { box-sizing: border-box; }
 body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 var(--body-font); -webkit-font-smoothing:antialiased; }
 main { max-width: 62rem; margin: 2.5rem auto 5rem; padding: 0 1.25rem; }
-h1 { font-weight:700; font-size:34px; line-height:1.15; letter-spacing:-.01em; margin:0 0 .4rem; }
+h1 { font-weight:700; font-size:34px; line-height:1.15; letter-spacing:-.01em; margin:0 0 .4rem; color:var(--title); }
 h2 { font-weight:700; font-size:22px; line-height:1.25; margin:2.6rem 0 .7rem; }
 h3 { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--sub); margin:1.8rem 0 .5rem; }
 .subtitle { color:var(--sub); font-size:19px; margin:0 0 2rem; }
