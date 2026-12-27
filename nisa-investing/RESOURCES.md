@@ -26,6 +26,12 @@ Checked on 2026-12-25. NISA rules and Rakuten's screens change: check again befo
   Every status and every number, explained. Use for: checking a purchase, reading gains and losses.
 - [Rakuten: how to sell](https://www.rakuten-sec.co.jp/smartphone/rfund/guide/sousa/sousa_sell.html), [selling by amount](https://www.rakuten-sec.co.jp/web/info/info20200819-01.html), [sending money to your bank](https://www.rakuten-sec.co.jp/smartphone/service/pay/disbursement.html) and [regular selling](https://www.rakuten-sec.co.jp/web/rfund/guide/teikibaikyaku.html)
   Every screen, with the cut-off times. Use for: selling, 出金, taking money out in steps.
+- [iDeCo公式サイト](https://www.ideco-koushiki.jp/guide/), [its FAQ](https://www.ideco-koushiki.jp/faq/) and [the two pages to read before joining (PDF, December 2026)](https://www.ideco-koushiki.jp/library/pdf/k-000.pdf)
+  From the association that runs iDeCo. Use for: limits, ages, the lock and the way out, fees, stopping.
+- [NTA No.1135: the iDeCo deduction](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1135.htm), [No.1420: leaving payments](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1420.htm) and [No.2732: when two of them share an allowance](https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2732.htm)
+  Use for: tax when paying in, and when taking everything out at once.
+- [Rakuten iDeCo: fees](https://dc.rakuten-sec.co.jp/service/commission/), [products](https://dc.rakuten-sec.co.jp/service/product/), [joining](https://dc.rakuten-sec.co.jp/admission/) and [setting it up](https://dc.rakuten-sec.co.jp/lp/entry_guide/)
+  Use for: what Rakuten charges, what it sells, and each step. Rakuten also sells products: use it for procedures.
 - [FINRA: Evaluating Performance](https://www.finra.org/investors/investing/investing-basics/evaluating-performance)
   How often to review investments, in English. Use for: the once-a-year check.
 - [FSA: phishing warning](https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html)
