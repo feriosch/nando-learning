@@ -89,9 +89,9 @@
   const links = lessonLinks(document);
   if (links.length) {
     const course = open(here, () => circles.forEach(b => b.setAttribute('aria-pressed', course.isDone(b.name))));
-    const circles = links.map((a, i) => {
+    const circles = links.map(a => {
       const b = document.createElement('button');
-      b.type = 'button'; b.className = 'done'; b.textContent = i + 1;
+      b.type = 'button'; b.className = 'done'; b.textContent = parseInt(nameOf(a)) || 'T'; // a test has no number
       b.setAttribute('aria-label', (japanese ? '完了：' : 'Completed: ') + a.textContent);
       b.name = nameOf(a);
       b.setAttribute('aria-pressed', course.isDone(b.name));

@@ -10,6 +10,7 @@
 - **Answers of the same length**: the same number of words in English, about as many characters in Japanese.
 - **Everything the book says about an entry goes in its lessons**: every rule, formation, note and comparison. They read it here, not in the PDF.
 - **No fixed pace** for the learner. On 28 December 2026 they asked for all of the book, in the order and combination that teach best, with no limit on the number of lessons, and for each pull request to be merged once it's finished.
+- **A test after each set of lessons** (28 December 2026): a little harder than the lessons, in the style of the JLPT's grammar part where possible. And 5 to 10 tests across the course that look back at everything, with a few very challenging exercises.
 - **Basic volume only** in this course. Intermediate and advanced become courses of their own.
 
 ## Decisions
@@ -22,6 +23,18 @@
 - In labs and tiles, gaps between pieces only show the pieces. Everywhere else, write normally.
 - The course page has one block per topic and opens the one with the next lesson to do. The review shows the ten oldest questions at a time, because the list can get long.
 - Look at a page of the PDF as a picture: its text layer has the Japanese garbled. PDF page = book page + 10.
+
+## Tests
+
+- Each topic ends with `lessons/test-NN-….html`: 12, 16 or 20 questions, by the number of its lessons. Nine big tests, `lessons/big-test-N.html`, come after topics 6, 17, 24, 30, 35, 40, 47, 53 and 60: the end of each part, and halfway through parts 3 and 5. They have 24 questions on everything so far, about half of them from before the last big test, and one puzzle.
+- They count as lessons: a circle on the course page (a T, because the file has no number), kept in Nando. So a topic gets its check only when its test is done too, and a test's file is never renamed either.
+- The parts are the JLPT's three kinds of grammar question ([official list](https://www.jlpt.jp/e/guideline/pdf/n3_e.pdf)), then our own: 文の文法1 (pick the form), 文の文法2 (which piece lands on the ★), 文章の文法 (a text with gaps), “One step harder”, and in big tests “Very hard”.
+- Four options, as in the exam, not three. In each block of four questions, a, b, c and d are each right once.
+- `data-see` on a question links to the lesson that teaches it, under the explanation and on the review list.
+- A question about a text repeats the sentence around its gap, because the review list shows it without the text.
+- In a ★ question the grammar forces one order, so two loose pieces (a time and a place) are never both free.
+- The sentences are our own: none from the book, from an exam paper or from the lessons.
+- Like the lessons, a second Claude checked every question without having written it. No native speaker has.
 
 ## Assets
 

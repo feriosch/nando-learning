@@ -10,6 +10,7 @@
 // "Why" question: <fieldset data-then …> stays hidden until the question before it is answered. Its legend has to make
 // sense alone, because the review list shows it without the other one.
 // "I guessed": after a right first answer, puts the question on the review list and takes the point back.
+// Tests: <fieldset data-see="0012-topic-and-contrast"> links to that lesson under the explanation.
 const REVIEW_KEY = 'japanese-basic-grammar:missed';
 const review = {
   load() { try { return JSON.parse(localStorage.getItem(REVIEW_KEY)) || {}; } catch { return {}; } },
@@ -51,6 +52,11 @@ const explain = (fs, ok) => {
   const fb = fs.querySelector('.fb');
   fb.className = 'fb ' + (ok ? 'good' : 'bad');
   fb.textContent = (ok ? 'Right. ' : 'Not quite. ') + (fs.dataset.why || '');
+  if (fs.dataset.see) {
+    const a = document.createElement('a');
+    a.href = (fs.dataset.reviewId ? 'lessons/' : '') + fs.dataset.see + '.html'; a.textContent = `Lesson ${parseInt(fs.dataset.see)}`;
+    fb.append(' ', a);
+  }
   if (fs.nextElementSibling?.matches('[data-then]')) fs.nextElementSibling.hidden = false;
 };
 const finish = () => { quizScore.finished = true; answers.save(null); document.dispatchEvent(new Event('quiz:done')); };
