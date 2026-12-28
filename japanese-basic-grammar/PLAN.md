@@ -4,6 +4,8 @@ All 205 main entries of *A Dictionary of Basic Japanese Grammar* (1986 edition),
 
 **A topic is not a lesson.** Each one becomes as many short lessons as it has ideas, about five minutes each. How a topic splits is decided when it is built, and noted here.
 
+Each topic ends with a test on its lessons. Nine big tests look back at everything so far, after topics 6, 17, 24, 30, 35, 40, 47, 53 and 60.
+
 ## Part 1: The sentence
 
 | Topic | About | Entries (page) | Lessons |
