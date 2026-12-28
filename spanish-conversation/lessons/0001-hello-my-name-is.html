@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja" class="theme-spanish">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. はじめまして、お名前は？</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">スペイン語で話そう</a> · レッスン1 · <a href="../reference/unit-1.html">ユニット1のまとめ</a></nav>
+
+<h1>はじめまして、お名前は？</h1>
+<p class="subtitle">今日のゴール：あいさつをして、自分の名前を言う。</p>
+<p class="score"></p>
+
+<h2>聞いてみよう</h2>
+<p>スペイン語のイベントで、となりの席の人が話しかけてきました。まずは意味を気にせず、最後まで聞いてみてください。セリフをタップすると、一つずつ聞けます。</p>
+<figure class="dialogue">
+<ol>
+<li><b>Luis</b><button type="button" class="say" data-say="hola-buenas-tardes">¡Hola! Buenas tardes.</button><span class="tr">どうも、こんにちは！</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="buenas-tardes">Buenas tardes.</button><span class="tr">こんにちは。</span></li>
+<li><b>Luis</b><button type="button" class="say" data-say="me-llamo-luis-como-te-llamas">Me llamo Luis. ¿Cómo te llamas?</button><span class="tr">ルイスといいます。お名前は？</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="me-llamo-mina-mucho-gusto">Me llamo Mina. Mucho gusto.</button><span class="tr">ミナです。はじめまして。</span></li>
+</ol>
+</figure>
+
+<h2>ことば</h2>
+<p>タップすると音が出ます。</p>
+<ul class="words">
+<li><button type="button" class="say" data-say="hola"><span lang="es">hola</span><span>やあ、どうも</span></button></li>
+<li><button type="button" class="say" data-say="buenos-dias"><span lang="es">buenos días</span><span>おはようございます</span></button></li>
+<li><button type="button" class="say" data-say="buenas-tardes"><span lang="es">buenas tardes</span><span>こんにちは</span></button></li>
+<li><button type="button" class="say" data-say="buenas-noches"><span lang="es">buenas noches</span><span>こんばんは／おやすみなさい</span></button></li>
+<li><button type="button" class="say" data-say="como-te-llamas"><span lang="es">¿Cómo te llamas?</span><span>お名前は？</span></button></li>
+<li><button type="button" class="say" data-say="me-llamo-mina"><span lang="es">me llamo …</span><span>…といいます</span></button></li>
+<li><button type="button" class="say" data-say="mucho-gusto"><span lang="es">mucho gusto</span><span>はじめまして、よろしく</span></button></li>
+<li><button type="button" class="say" data-say="hasta-luego"><span lang="es">hasta luego</span><span>じゃあ、また</span></button></li>
+</ul>
+<p>me llamo は、いまは「…といいます」というかたまりで覚えれば大丈夫。しくみは、もう少し先のユニットで見ます。</p>
+
+<h2>あいさつは時間で変わる</h2>
+<p>hola は一日中使えます。もう少しきちんと言いたいときは、時間に合わせて選びます。日本語と違うところは二つです。</p>
+<ul>
+<li>buenos días は、昼の12時ごろまで。午前11時半でも、まだ buenos días です。</li>
+<li>buenas noches は「こんばんは」にも「おやすみなさい」にもなります。</li>
+</ul>
+<p class="callout"><strong>なぜ、同じことばで両方言えるの？</strong> buenas noches を直訳すると「よい夜」。相手に「よい夜を」と願うことばだと思えば、会ったときにも別れるときにもぴったりです。</p>
+<p>時間と場面を変えてみましょう。</p>
+<figure class="lab" data-config="{&quot;label&quot;: &quot;あいさつ&quot;, &quot;pickers&quot;: [{&quot;label&quot;: &quot;時間&quot;, &quot;options&quot;: [&quot;午前11時&quot;, &quot;午後3時&quot;, &quot;夜9時&quot;]}, {&quot;label&quot;: &quot;場面&quot;, &quot;options&quot;: [&quot;会ったとき&quot;, &quot;別れるとき&quot;]}], &quot;out&quot;: {&quot;0|0&quot;: &quot;Buenos días.&quot;, &quot;1|0&quot;: &quot;Buenas tardes.&quot;, &quot;2|0&quot;: &quot;Buenas noches.&quot;, &quot;0|1&quot;: &quot;Hasta luego.&quot;, &quot;1|1&quot;: &quot;Hasta luego.&quot;, &quot;2|1&quot;: &quot;Buenas noches.&quot;}, &quot;say&quot;: {&quot;0|0&quot;: &quot;buenos-dias&quot;, &quot;1|0&quot;: &quot;buenas-tardes&quot;, &quot;2|0&quot;: &quot;buenas-noches&quot;, &quot;0|1&quot;: &quot;hasta-luego&quot;, &quot;1|1&quot;: &quot;hasta-luego&quot;, &quot;2|1&quot;: &quot;buenas-noches&quot;}}"></figure>
+
+<h2>やってみよう</h2>
+<form class="quiz">
+<fieldset data-answer="c" data-why="Buenas noches. と言っています。会ったときにも、別れるときにも使えます。">
+<legend><span class="qn">1.</span> いつのあいさつ？
+<button type="button" class="say" data-say="buenas-noches-m">音を聞く</button></legend>
+<label><input type="radio" name="q1" value="a"> 朝のあいさつ</label>
+<label><input type="radio" name="q1" value="b"> 昼のあいさつ</label>
+<label><input type="radio" name="q1" value="c"> 夜のあいさつ</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="昼の12時ごろまでは buenos días です。">
+<legend><span class="qn">2.</span> 午前11時、パン屋さんに入りました。お店の人に何と言う？</legend>
+<label><input type="radio" name="q2" value="a"> Buenas noches.</label>
+<label><input type="radio" name="q2" value="b"> Buenos días.</label>
+<label><input type="radio" name="q2" value="c"> Buenas tardes.</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="¿Cómo te llamas? は名前を聞く質問。Me llamo … で答えます。">
+<legend><span class="qn">3.</span> こう聞かれました。答えは？
+<button type="button" class="say" data-say="como-te-llamas-m">音を聞く</button></legend>
+<label><input type="radio" name="q3" value="a"> Me llamo Rosa.</label>
+<label><input type="radio" name="q3" value="b"> Mucho gusto, Rosa.</label>
+<label><input type="radio" name="q3" value="c"> Hasta luego, Rosa.</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="hasta luego は、また会う人と別れるときのことば。mucho gusto は、はじめて会った人に言います。">
+<legend><span class="qn">4.</span> ヨガ教室の帰り、来週も会う人に「じゃあ、また」と言うなら？</legend>
+<label><input type="radio" name="q4" value="a"> Mucho gusto.</label>
+<label><input type="radio" name="q4" value="b"> Hasta luego.</label>
+<label><input type="radio" name="q4" value="c"> Buenos días.</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>ならべてみよう</h2>
+<figure class="tiles" data-config="{&quot;say&quot;: &quot;「マリといいます。はじめまして。」&quot;, &quot;tiles&quot;: [&quot;Me&quot;, &quot;llamo&quot;, &quot;Mari.&quot;, &quot;Mucho gusto.&quot;], &quot;audio&quot;: &quot;me-llamo-mari-mucho-gusto&quot;, &quot;rules&quot;: [[&quot;touch&quot;, 0, 1, &quot;me と llamo はいつもいっしょ。me が先です。&quot;], [&quot;touch&quot;, 1, 2, &quot;名前は llamo のすぐあとに来ます。&quot;]], &quot;why&quot;: &quot;Me llamo のあとに名前を入れるだけ。自分の名前でも言ってみましょう。&quot;}"></figure>
+
+<h2>声に出してみよう</h2>
+<p>お手本のあとに、言うための間があきます。まねして言ってみましょう。録音も採点もしません。</p>
+<figure class="dialogue repeat">
+<ol>
+<li><b>Luis</b><button type="button" class="say" data-say="hola-buenas-tardes">¡Hola! Buenas tardes.</button><span class="tr">どうも、こんにちは！</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="buenas-tardes">Buenas tardes.</button><span class="tr">こんにちは。</span></li>
+<li><b>Luis</b><button type="button" class="say" data-say="me-llamo-luis-como-te-llamas">Me llamo Luis. ¿Cómo te llamas?</button><span class="tr">ルイスといいます。お名前は？</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="me-llamo-mina-mucho-gusto">Me llamo Mina. Mucho gusto.</button><span class="tr">ミナです。はじめまして。</span></li>
+</ol>
+</figure>
+
+<p class="score"></p>
+<p><strong>次のレッスン：</strong><a href="0002-sorry-one-more-time.html">えっ、もう一回！</a></p>
+
+<h2>もっと知りたい人へ</h2>
+<p><a href="https://www.coelang.tufs.ac.jp/mt/es-mx/dmod/class/ja_04.html">東京外国語大学「メキシコのスペイン語」：自己紹介する</a>。メキシコの人が話す短い会話を、日本語訳つきで見られます。まだ難しくて当たり前なので、最後のほうの mucho gusto が聞き取れたら大成功です。</p>
+<p class="callout">「これ、どういう意味？」「なんでこうなるの？」と思ったら、スペイン語を話す友だちや <span lang="en">Claude</span> に聞いてみましょう。「長すぎた」「簡単だった」という感想も、次のレッスンづくりに役立ちます。</p>
+</main>
+<script src="../../assets/courses.js"></script>
+<script src="../assets/audio.js"></script>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/tiles.js"></script>
+<script src="../assets/fx.js"></script>
+<script src="../assets/es.js"></script>
+</body>
+</html>

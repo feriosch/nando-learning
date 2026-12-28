@@ -1,0 +1,255 @@
+/* Shared course stylesheet: every lesson and reference page links this.
+ * Nando's look (the nando-design skill): system font, large bold titles, content on rounded
+ * surfaces, pill buttons. Colours are only the theme tokens from /assets/themes.css; a page picks
+ * its theme with a class on <html> (theme-spanish here).
+ */
+@import url("../../assets/themes.css");
+
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 var(--body-font); -webkit-font-smoothing:antialiased; }
+main { max-width: 62rem; margin: 2.5rem auto 5rem; padding: 0 1.25rem; }
+h1 { font-weight:700; font-size:34px; line-height:1.15; letter-spacing:-.01em; margin:0 0 .4rem; color:var(--title); }
+h2 { font-weight:700; font-size:22px; line-height:1.25; margin:2.6rem 0 .7rem; }
+h3 { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--sub); margin:1.8rem 0 .5rem; }
+.subtitle { color:var(--sub); font-size:19px; margin:0 0 2rem; }
+a { color:var(--accent); text-underline-offset:.15em; }
+code, pre { font:15px/1.5 var(--mono-font); }
+:not(pre) > code { background:var(--code); padding:.08em .35em; border-radius:5px; }
+pre { background:var(--code); padding:.9rem 1.1rem; border-radius:12px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.note { font-size:14px; color:var(--sub); border-top:.5px solid var(--line); padding-top:.7rem; margin-top:2.5rem; }
+.callout { background:var(--fill); border-radius:14px; padding:.8rem 1.1rem; margin:1.4rem 0; }
+.box { background:var(--surface); border-radius:14px; padding:1rem 1.2rem; margin:1.5rem 0; }
+nav.course { font-size:14px; color:var(--sub); margin-bottom:1.6rem; }
+table { border-collapse:separate; border-spacing:0; width:100%; font-size:15px; margin:1rem 0; background:var(--surface); border-radius:14px; }
+th, td { text-align:left; padding:.55rem .8rem; border-bottom:.5px solid var(--line); vertical-align:top; }
+tr:last-child > td { border-bottom:none; }
+th { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.04em; color:var(--sub); }
+/* Small-caps labels never change the case of code inside them. */
+:is(h3, th, .lab-label) code { text-transform:none; letter-spacing:0; }
+details { margin:1rem 0; } summary { cursor:pointer; color:var(--accent); }
+button { font-family:inherit; }
+/* Pill buttons, Nando's quiet variant; .on/.active are the accent one. */
+.rw-controls button, .st-nav button, .lab-picker button, .sb-show {
+  font:inherit; font-size:15px; min-height:36px; padding:.3rem .9rem; border:none; border-radius:999px;
+  background:var(--fill); color:var(--ink); cursor:pointer; transition: background .2s, color .2s, transform .15s; }
+.rw-controls button:hover, .st-nav button:hover:not(:disabled), .lab-picker button:hover { background:color-mix(in srgb, var(--accent) 14%, var(--fill)); }
+.rw-controls button.active, .lab-picker button.on { background:var(--accent); color:var(--accent-ink); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* ---------- quiz.js ---------- */
+.quiz { margin:1.5rem 0; }
+.quiz fieldset { background:var(--surface); border:1.5px solid transparent; border-radius:14px; margin:0 0 1rem; padding:.9rem 1.1rem; min-width:0; }
+.quiz legend { float:left; width:100%; padding:0; margin-bottom:.5rem; font-weight:600; }
+.quiz legend + * { clear:both; }
+.quiz .qn { color:var(--accent); }
+.quiz label { display:block; cursor:pointer; padding:.35rem .5rem; margin:0 -.5rem; border-radius:8px; }
+.quiz label:hover { background:var(--fill); }
+.quiz input { accent-color:var(--accent); }
+.quiz .fb { font-size:15px; margin-top:.4rem; }
+.quiz .fb:empty { margin:0; }   /* no strip under an unanswered question */
+.quiz .fb.good { color:var(--good); } .quiz .fb.bad { color:var(--bad); }
+/* code-choice quizzes: a <pre> inside an answer label */
+.quiz label:has(pre) { display:flex; gap:.6rem; align-items:flex-start; margin:.4rem -.5rem; }
+.quiz label:has(pre) input { margin-top:1rem; }
+.quiz label pre { flex:1; margin:0; border:1.5px solid transparent; }
+.quiz label:has(input:checked) pre { border-color:var(--accent); }
+.score { color:var(--sub); font-size:15px; }
+.quiz .fb.good, .quiz .fb.bad { animation: fb-in .25s ease-out; }
+@keyframes fb-in { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:none; } }
+.quiz fieldset { transition: border-color .3s, background-color .3s; }
+.quiz fieldset.pop { animation: pop .3s ease-out; border-color:var(--good); }
+.quiz fieldset.shake { animation: shake .3s ease-in-out; border-color:var(--bad); }
+@keyframes pop { 50% { transform: scale(1.01); } }
+@keyframes shake { 20%,60% { transform: translateX(-5px); } 40%,80% { transform: translateX(5px); } }
+.score-bar { display:block; position:relative; height:6px; background:var(--fill); border-radius:3px; margin-top:.4rem; overflow:hidden; }
+.score-bar i, .score-bar b { position:absolute; left:0; top:0; bottom:0; border-radius:3px; transition: width .3s ease; }
+.score-bar i { background:color-mix(in srgb, var(--sub) 35%, var(--fill)); } .score-bar b { background:var(--good); }
+
+/* ---------- scroll reveal (fx.js) ---------- */
+.fx { opacity:0; transform:translateY(10px); transition: opacity .3s ease, transform .3s ease; }
+.fx.fx-in { opacity:1; transform:none; }
+
+/* ---------- interactive figures: one rounded surface each ---------- */
+figure.lab {
+  margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border:1.5px solid transparent; border-radius:14px;
+  transition: border-color .3s, box-shadow .3s; }
+
+/* ---------- lab (lab.js): pick inputs, see verified output ---------- */
+figure.lab.danger { border-color:var(--bad); box-shadow:0 0 0 3px color-mix(in srgb, var(--bad) 14%, transparent); }
+.lab-picker { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-bottom:.6rem; }
+.lab-label { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--sub); min-width:6.5rem; }
+.lab-picker button code { background:none !important; font-size:14px; color:inherit; }
+.lab-code { margin:.8rem 0 .6rem; }
+.lab-code mark { background:color-mix(in srgb, var(--accent) 22%, var(--code)); color:var(--ink); border-radius:4px; padding:0 .15em; }
+.lab-out { display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; }
+.lab-arrow { font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--sub); }
+.lab-arrow::after { content:" ⟶"; }
+.lab-result { font-size:15px; padding:.4rem .7rem !important; border:1.5px solid var(--good); background:color-mix(in srgb, var(--good) 10%, var(--surface)) !important; border-radius:10px; }
+.danger .lab-result { border-color:var(--bad); background:color-mix(in srgb, var(--bad) 10%, var(--surface)) !important; }
+.lab-result.flip { animation: flip-in .3s ease-out; }
+@keyframes flip-in { from { opacity:0; transform:rotateX(70deg); } to { opacity:1; transform:none; } }
+.lab-warn { margin:.6rem 0 0; font-size:15px; color:var(--bad); min-height:1.3em; opacity:0; transition: opacity .3s; }
+.lab-warn.on { opacity:1; }
+.chip { display:inline-block; font:13px var(--mono-font); padding:.3rem .6rem; border-radius:8px; background:var(--fill); vertical-align:middle; animation: box-in .3s ease-out; }
+.chip.db::before { content:"DB "; font:600 10px var(--body-font); color:var(--sub); }
+.chip.null { color:var(--sub); font-style:italic; }
+
+/* ---------- course home and landing page: grouped inset lists ---------- */
+.course-list { list-style:none; padding:0; background:var(--surface); border-radius:14px; overflow:hidden; counter-reset:row; }
+.course-list li { position:relative; display:grid; grid-template-columns:1fr; align-items:center; column-gap:.9rem; min-height:52px; padding:.7rem 2.4rem .7rem 1.1rem; margin:0; counter-increment:row; }
+/* A number or an icon in a first column, the title and its line in the second. */
+ol.course-list li, .course-list li:has(.icon) { grid-template-columns:auto 1fr; }
+ol.course-list li > *, .course-list li:has(.icon) > :not(.icon) { grid-column:2; }
+.course-list li + li { border-top:.5px solid var(--line); }
+.course-list li::after { content:""; position:absolute; right:1.1rem; top:50%; width:8px; height:8px; margin-top:-5px;
+  border-right:2px solid var(--sub); border-top:2px solid var(--sub); transform:rotate(45deg); opacity:.6; }
+ol.course-list li::before { content:counter(row); grid-column:1; grid-row:1 / span 2; width:1.4rem; font-weight:600; font-variant-numeric:tabular-nums; color:var(--accent); }
+/* The number becomes a circle that fills once the lesson is completed (courses.js). Its tap area is 44px. */
+ol.course-list li:has(.done)::before { content:none; }
+ol.course-list .done { position:relative; z-index:1; grid-column:1; grid-row:1 / span 2; width:30px; height:30px; padding:0; border-radius:50%;
+  border:1.5px solid var(--sub); background:none; color:var(--accent); font:600 15px var(--body-font); font-variant-numeric:tabular-nums; cursor:pointer; }
+ol.course-list .done::before { content:""; position:absolute; inset:-9px; }
+ol.course-list .done:hover { border-color:var(--good); }
+ol.course-list .done[aria-pressed="true"] { border-color:var(--good); background:var(--good); color:transparent; }
+ol.course-list .done[aria-pressed="true"]::after { content:""; position:absolute; left:10px; top:5px; width:6px; height:11px; border:solid var(--surface);
+  border-width:0 2.5px 2.5px 0; rotate:45deg; animation: box-in .3s ease-out; }
+.done-note { font-size:15px; color:var(--sub); }
+/* The same check on a course's icon on the home page, while all its lessons are completed. */
+.course-list .icon { position:relative; }
+.course-list .course-done { position:absolute; right:-7px; bottom:-7px; width:20px; height:20px; border-radius:50%; background:var(--good); box-shadow:0 0 0 2px var(--surface); }
+.course-done::after { content:""; position:absolute; left:7px; top:3.5px; width:4px; height:8px; border:solid var(--surface);
+  border-width:0 2px 2px 0; rotate:45deg; animation: box-in .3s ease-out; }
+.course-list li:hover { background:var(--fill); }
+/* The whole row is the link. */
+.course-list a { color:var(--ink); text-decoration:none; }
+.course-list a::before { content:""; position:absolute; inset:0; }
+.course-list a strong { font-weight:600; }
+.course-list li > span { display:block; font-size:15px; color:var(--sub); }
+.course-list .icon { grid-column:1; grid-row:1 / span 2; display:grid; place-items:center; width:40px; height:40px; border-radius:10px; background:var(--fill); color:var(--accent); }
+.review-from { font-size:13px; margin-left:.4rem; font-weight:400; }
+#review-clear { background:var(--fill); color:var(--bad); }
+
+/* Text stays a readable column; diagrams, labs and code use the full width. */
+main > * { max-width: 44rem; margin-left: auto !important; margin-right: auto !important; }   /* beats per-class margin shorthands */
+main > :is(figure, pre) { max-width: none; }
+/* Tables stay tables: code in cells wraps anywhere (below), so a table fits its column. Only .cards ones stack on a phone. */
+:not(pre) > code { overflow-wrap:anywhere; }
+
+@media print {
+  body { background:#fff; font-size:12pt; } main { margin:0; max-width:none; } main > * { max-width:none; }
+  .quiz .fb, summary, .rw-controls, .st-nav, .score-bar { display:none; }
+  details, .sb-reveal { display:block !important; }
+  .stepper .frame { display:block !important; }
+  .fx { opacity:1 !important; transform:none !important; }
+  .lab-picker button:not(.on) { display:none; }
+}
+
+/* ---------- phones, up to 600px wide: the same block in every course (CLAUDE.md, "Fits a phone") ---------- */
+@media screen and (max-width: 600px) {
+  nav.course { line-height:2.2; }
+  /* Tap areas at least 44px tall, Apple's minimum. */
+  .rw-controls button, .st-nav button, .lab-picker button, .sb-show { min-height:44px; }
+  .pl-order button { min-width:44px; min-height:44px; }
+  .quiz label { padding-block:.55rem; }
+  .sb-line { padding-block:.68rem; overflow-wrap:anywhere; }
+  /* Box pictures wrap instead of sticking out. */
+  .mbox { flex-wrap:wrap; max-width:100%; }
+  /* <table class="cards">: each row becomes a card. The first cell is its title, the others name their column in data-label. */
+  table.cards, .cards tbody, .cards tr, .cards td { display:block; }
+  .cards tr:first-child { display:none; }
+  .cards tr { padding:.7rem 0; border-bottom:.5px solid var(--line); }
+  .cards tr:last-child { border-bottom:none; }
+  .cards td { border-bottom:none; padding:.2rem .9rem; }
+  .cards td[data-label] { display:flow-root; padding-left:9.6rem; }
+  .cards td[data-label]::before { content:attr(data-label); float:left; width:8.4rem; margin-left:-8.7rem; color:var(--sub); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+
+/* ---------- this course: Japanese pages about Spanish sentences ---------- */
+:root { --mono-font: var(--body-font); }   /* the shared widgets write their content in the "code" font */
+body { line-height:1.75; line-break:strict; }
+body::before { content:""; display:block; height:58px; background:url("papel-picado.svg") repeat-x top center / auto 100%; }
+main { margin-top:1.4rem; }
+h3, .lab-label, .lab-arrow { text-transform:none; letter-spacing:0; }
+.lab-label { min-width:5rem; }
+.lab-warn:empty { display:none; }
+h1 { text-wrap:balance; }
+.lab-code { font-size:17px; }
+.lab-result { font-size:17px; }
+/* es.js marks the Spanish. In running text it gets the turquoise of the titles. */
+:is(p, li, td) [lang="es"] { color:var(--title); font-weight:600; }
+:is(.fb, .tl-msg, .dl-msg, .score, .subtitle, .note, nav, button, a) [lang="es"] { color:inherit; font-weight:inherit; }
+
+/* ---------- audio.js ---------- */
+.say { font:inherit; font-size:16px; min-height:44px; padding:.3rem .9rem; border:1.5px solid var(--line); border-radius:12px; background:var(--surface); color:var(--ink); text-align:left; cursor:pointer; transition: border-color .2s, background .2s; }
+.say::before { content:""; display:inline-block; width:.6em; height:.72em; margin-right:.55em; background:var(--accent); clip-path:polygon(0 0, 100% 50%, 0 100%); }
+.say:hover { border-color:var(--accent); }
+.say.playing { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.quiz legend .say { display:block; margin:.5rem 0 .2rem; font-weight:400; }
+
+.words { list-style:none; margin:1.1rem 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(12.5rem, 1fr)); gap:.6rem; }
+.words .say { display:block; width:100%; height:100%; padding:.7rem .9rem; font-size:18px; font-weight:600; }
+.words .say > span:last-child { display:block; font-size:14px; font-weight:400; line-height:1.5; color:var(--sub); }
+
+.dialogue { margin:1.5rem 0; padding:1.1rem 1.2rem; background:var(--surface); border-radius:14px; }
+.dl-nav { display:flex; flex-wrap:wrap; gap:.45rem; margin-bottom:.9rem; }
+.dl-nav button { font:inherit; font-size:15px; min-height:44px; padding:.3rem 1rem; border:none; border-radius:999px; background:var(--fill); color:var(--ink); cursor:pointer; transition: background .2s, color .2s; }
+.dl-nav button[aria-pressed="true"] { box-shadow:inset 0 0 0 2px var(--accent); }
+.dl-nav .dl-play { background:var(--accent); color:var(--accent-ink); font-weight:600; }
+.dialogue ol { list-style:none; margin:0; padding:0; display:grid; gap:.7rem; }
+.dialogue li { max-width:88%; }
+.dialogue li:nth-child(even) { justify-self:end; text-align:right; }
+.dialogue li > b { display:block; margin:0 .3rem .15rem; font-size:13px; font-weight:600; line-height:1.4; color:var(--sub); }
+.dialogue .say { font-size:19px; line-height:1.5; border-radius:16px 16px 16px 4px; background:var(--code); border-color:transparent; }
+.dialogue li:nth-child(even) .say { border-radius:16px 16px 4px 16px; background:color-mix(in srgb, var(--title) 14%, var(--surface)); }
+.dialogue .say.playing { border-color:var(--accent); }
+.dialogue .say.your-turn { border-color:var(--good); border-style:dashed; }
+.dialogue .tr { display:block; margin:.2rem .3rem 0; font-size:15px; line-height:1.5; color:var(--sub); }
+.dialogue.js:not(.show-tr) .tr { display:none; }
+.dl-msg { min-height:1.75em; margin:.7rem 0 0; text-align:center; font-weight:600; color:var(--good); }
+
+/* Progress, not a score: one bar, and a word of praise at the end. */
+.score.done { color:var(--good); font-weight:600; animation: pop .3s ease-out; }
+
+/* Example sentences: the Spanish large, the Japanese under it. */
+.ex { list-style:none; margin:1.1rem 0; padding:.6rem 1.2rem; background:var(--surface); border-radius:14px; }
+.ex li { padding:.6rem 0; color:var(--sub); font-size:15px; }
+.ex li + li { border-top:.5px solid var(--line); }
+.ex .say { display:block; width:fit-content; margin-bottom:.25rem; font-size:19px; }
+
+/* quiz.js: a "why" question joins the question it belongs to, and the button for a lucky answer. */
+.quiz fieldset:has(+ [data-then]:not([hidden])) { margin-bottom:3px; border-bottom-left-radius:4px; border-bottom-right-radius:4px; }
+.quiz fieldset[data-then] { border-top-left-radius:4px; border-top-right-radius:4px; }
+.guess { display:block; font:inherit; font-size:14px; min-height:44px; margin-top:.5rem; padding:.3rem .9rem; border:none; border-radius:999px; background:var(--fill); color:var(--ink); cursor:pointer; }
+.guess:hover { background:color-mix(in srgb, var(--accent) 14%, var(--fill)); }
+
+/* ---------- tiles.js: build a sentence ---------- */
+figure.tiles { margin:1.8rem 0; padding:1.1rem 1.2rem; background:var(--surface); border:1.5px solid transparent; border-radius:14px; transition: border-color .3s; }
+figure.tiles.good { border-color:var(--good); }
+figure.tiles.bad { border-color:var(--bad); animation: shake .3s ease-in-out; }
+.tl-say { margin:0 0 .8rem; font-weight:600; }
+.tl-line, .tl-pool { display:flex; flex-wrap:wrap; gap:.45rem; }
+.tl-line { padding:.7rem; border-radius:12px; background:var(--code); }
+.tl-pool:not(:empty) { min-height:48px; margin-top:.8rem; }
+.tl-slot { min-width:3.4rem; min-height:48px; border:1.5px dashed var(--sub); border-radius:10px; }
+.tl-tile { min-height:48px; padding:.3rem .9rem; border:1.5px solid var(--line); border-radius:10px; background:var(--surface); color:var(--ink); font-size:18px; cursor:pointer; transition: border-color .2s; }
+.tl-tile.moved { animation: box-in .3s ease-out; }
+.tl-tile:hover { border-color:var(--accent); }
+.tl-line .tl-tile { border-color:var(--accent); }
+.good .tl-tile { border-color:var(--good); cursor:default; }
+.tl-line .tl-tile.off { border-color:var(--bad); }
+.tl-msg { min-height:1.6em; margin:.8rem 0 0; font-size:15px; }
+
+.tl-msg .say { margin-left:.3rem; }
+.good .tl-msg { color:var(--good); } .bad .tl-msg { color:var(--bad); }
+@media screen and (max-width: 600px) {
+  .words { grid-template-columns:1fr 1fr; }
+  .lab-label { flex-basis:100%; }   /* its choices start on their own line */
+}
+@media print { body::before, .guess, .tl-msg, .dl-nav, .dl-msg { display:none; } .dialogue .tr { display:block !important; } }
+
+/* The hint to add the course to the Home Screen goes away once it's opened from there. */
+@media (display-mode: standalone) { .add-home { display:none; } }

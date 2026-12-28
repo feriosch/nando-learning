@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja" class="theme-spanish">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スペイン語で話そう</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/icon.png">
+</head>
+<body>
+<main>
+<h1>スペイン語で話そう</h1>
+<p class="subtitle">1回3〜5分。聞いて、選んで、声に出す、メキシコのスペイン語。</p>
+<p class="callout add-home"><strong>はじめる前に：</strong>このページをホーム画面に追加しておくと、アプリのように開けて、記録も消えにくくなります。<span lang="en">Safari</span> の共有ボタン（□に↑のマーク）から「ホーム画面に追加」を選び、これからはそのアイコンから開いてください。</p>
+
+<h2 id="lessons">ユニット1：はじめまして</h2>
+<ol class="course-list">
+<li><a href="lessons/0001-hello-my-name-is.html"><strong>はじめまして、お名前は？</strong></a>
+  <span>あいさつをして、自分の名前を言う。</span></li>
+<li><a href="lessons/0002-sorry-one-more-time.html"><strong>えっ、もう一回！</strong></a>
+  <span>聞き取れないときに、会話を止めないひとこと。</span></li>
+<li><a href="lessons/0003-soy-and-eres.html"><strong>「私は」は、いらない</strong></a>
+  <span>soy と eres で、出身を言う、聞く。</span></li>
+</ol>
+<p><a href="reference/unit-1.html">ユニット1のまとめ</a>（会話の前にさっと見返すページ）</p>
+<p>続きのレッスンは準備中です。</p>
+
+<h2>おさらい</h2>
+<p id="review-intro"></p>
+<p class="score"></p>
+<form class="quiz" id="review"></form>
+<p><button type="button" id="review-clear" class="sb-show" hidden>おさらいを空にする</button></p>
+
+<p class="note">音声はコンピューターの合成音声です。発音の細かいところは、スペイン語を話す人のまねをするのがいちばんです。</p>
+</main>
+<script>
+// Fill the review list before quiz.js wires up the questions.
+(() => {
+  let all = {};
+  try { all = JSON.parse(localStorage.getItem('spanish-conversation:missed')) || {}; } catch { /* storage blocked */ }
+  const ids = Object.keys(all).sort((a, b) => all[a].at - all[b].at), now = ids.slice(0, 5); // five at a time, to keep it light
+  const intro = document.getElementById('review-intro');
+  if (!ids.length) {
+    intro.textContent = 'いまは空っぽです。まちがえた問題や「ちょっと自信ない」を押した問題が、ここに入ります。';
+    document.querySelectorAll('.score').forEach(e => e.remove());
+    return;
+  }
+  intro.textContent = `もう一度やってみたい問題が${ids.length}問あります。${ids.length > 5 ? '古いものから5問ずつどうぞ。' : ''}一回で正解すると、ここから消えます。`;
+  const form = document.getElementById('review');
+  now.forEach((id, n) => {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = all[id].html;
+    const fs = tmp.firstElementChild;
+    fs.dataset.reviewId = id;
+    fs.querySelectorAll('input').forEach(i => { i.name = 'review-' + n; });
+    const from = document.createElement('a');
+    from.className = 'review-from'; from.href = 'lessons/' + all[id].page; from.textContent = 'レッスン' + all[id].lesson;
+    fs.querySelector('legend').append(' ', from);
+    form.append(fs);
+  });
+  const clear = document.getElementById('review-clear');
+  clear.hidden = false;
+  clear.onclick = () => { localStorage.removeItem('spanish-conversation:missed'); location.reload(); };
+})();
+</script>
+<script src="../assets/courses.js"></script>
+<script src="assets/audio.js"></script>
+<script src="assets/quiz.js"></script>
+<script src="assets/fx.js"></script>
+<script src="assets/es.js"></script>
+</body>
+</html>

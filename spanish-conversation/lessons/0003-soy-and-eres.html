@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja" class="theme-spanish">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. 「私は」は、いらない</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<nav class="course"><a href="../index.html">スペイン語で話そう</a> · レッスン3 · <a href="../reference/unit-1.html">ユニット1のまとめ</a></nav>
+
+<h1>「私は」は、いらない</h1>
+<p class="subtitle">今日のゴール：soy と eres で、出身を言う、聞く。</p>
+<p class="score"></p>
+
+<h2>ウォームアップ</h2>
+<p>前のレッスンから2問。</p>
+<form class="quiz">
+<fieldset data-answer="c" data-why="más despacio が「もっとゆっくり」です。">
+<legend><span class="qn">1.</span> 友だちが電話で道順を教えてくれています。速すぎるときは？</legend>
+<label><input type="radio" name="q1" value="a"> Hasta luego, por favor.</label>
+<label><input type="radio" name="q1" value="b"> Mucho gusto, por favor.</label>
+<label><input type="radio" name="q1" value="c"> Más despacio, por favor.</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="昼の12時ごろから暗くなるまでは buenas tardes です。">
+<legend><span class="qn">2.</span> 午後3時、図書館の受付であいさつするなら？</legend>
+<label><input type="radio" name="q2" value="a"> Buenas tardes.</label>
+<label><input type="radio" name="q2" value="b"> Buenos días.</label>
+<label><input type="radio" name="q2" value="c"> Buenas noches.</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>聞いてみよう</h2>
+<p>ライブが始まるのを待ちながら、となりの人に話しかけてみました。</p>
+<figure class="dialogue">
+<ol>
+<li><b>Mina</b><button type="button" class="say" data-say="pregunta-eres-de-mexico">¿Eres de México?</button><span class="tr">メキシコ出身？</span></li>
+<li><b>Raúl</b><button type="button" class="say" data-say="no-soy-de-peru-y-tu-de-donde-eres">No, soy de Perú. ¿Y tú? ¿De dónde eres?</button><span class="tr">ううん、ペルー出身。きみは？ どこの出身？</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="yo-soy-de-japon-de-osaka">Yo soy de Japón, de Osaka.</button><span class="tr">私は日本の、大阪出身。</span></li>
+</ol>
+</figure>
+
+<h2>ことば</h2>
+<ul class="words">
+<li><button type="button" class="say" data-say="soy-de-japon"><span lang="es">soy de …</span><span>（私は）…出身です</span></button></li>
+<li><button type="button" class="say" data-say="eres-de-mexico"><span lang="es">eres de …</span><span>（あなたは）…出身です</span></button></li>
+<li><button type="button" class="say" data-say="de-donde-eres"><span lang="es">¿De dónde eres?</span><span>出身はどこ？</span></button></li>
+<li><button type="button" class="say" data-say="y-tu"><span lang="es">¿Y tú?</span><span>あなたは？</span></button></li>
+<li><button type="button" class="say" data-say="yo"><span lang="es">yo</span><span>私</span></button></li>
+<li><button type="button" class="say" data-say="de-japon"><span lang="es">de …</span><span>…の、…から</span></button></li>
+</ul>
+
+<h2>形だけで、だれの話かわかる</h2>
+<p>日本語の「です」は、だれの話でも同じ形。スペイン語の「です」は、<strong>だれの話かで形が変わります</strong>。</p>
+<table>
+<tr><th>だれの話？</th><th>形</th><th>例</th></tr>
+<tr><td>私</td><td>soy</td><td>Soy Mina. ミナです。</td></tr>
+<tr><td>あなた</td><td>eres</td><td>¿Eres Mina? ミナさんですか。</td></tr>
+</table>
+<p class="callout"><strong>なぜ「私は」を言わないの？</strong> soy と言うだけで「私」の話だとわかるからです。日本語も「私は」をよく省きますが、日本語は<strong>場面</strong>から、スペイン語は<strong>動詞の形</strong>からわかります。英語の <span lang="en">I am</span> が、soy の一語に入っている感じです。</p>
+<p>切り替えて、形と意味をくらべてみましょう。estudiante は英語の <span lang="en">student</span> とよく似た「学生」です。</p>
+<figure class="lab" data-config="{&quot;label&quot;: &quot;意味&quot;, &quot;code&quot;: &quot;{0} {1}.&quot;, &quot;pickers&quot;: [{&quot;label&quot;: &quot;だれの話？&quot;, &quot;options&quot;: [&quot;Soy&quot;, &quot;Eres&quot;]}, {&quot;label&quot;: &quot;内容&quot;, &quot;options&quot;: [&quot;de Japón&quot;, &quot;de México&quot;, &quot;estudiante&quot;]}], &quot;out&quot;: {&quot;0|0&quot;: &quot;（私は）日本出身です。&quot;, &quot;0|1&quot;: &quot;（私は）メキシコ出身です。&quot;, &quot;0|2&quot;: &quot;（私は）学生です。&quot;, &quot;1|0&quot;: &quot;（あなたは）日本出身です。&quot;, &quot;1|1&quot;: &quot;（あなたは）メキシコ出身です。&quot;, &quot;1|2&quot;: &quot;（あなたは）学生です。&quot;}, &quot;say&quot;: {&quot;0|0&quot;: &quot;soy-de-japon&quot;, &quot;0|1&quot;: &quot;soy-de-mexico&quot;, &quot;0|2&quot;: &quot;soy-estudiante&quot;, &quot;1|0&quot;: &quot;eres-de-japon&quot;, &quot;1|1&quot;: &quot;eres-de-mexico&quot;, &quot;1|2&quot;: &quot;eres-estudiante&quot;}}"></figure>
+<p>名前も soy で言えます。<button type="button" class="say" data-say="soy-mina">Soy Mina.</button> は、レッスン1の Me llamo Mina. と同じように使えます。</p>
+
+<h2>では、yo はいつ使う？</h2>
+<p>ほかの人とくらべるとき。「<strong>私は</strong>」を強く言う感じです。</p>
+<ul class="ex">
+<li><button type="button" class="say" data-say="yo-soy-de-japon-y-tu">Yo soy de Japón. ¿Y tú?</button>私は日本出身です。あなたは？</li>
+</ul>
+
+<h2>やってみよう</h2>
+<form class="quiz">
+<fieldset data-answer="b" data-why="¿De dónde eres? 「出身はどこ？」です。Soy de … で答えます。">
+<legend><span class="qn">3.</span> 何を聞いている？
+<button type="button" class="say" data-say="de-donde-eres-m">音を聞く</button></legend>
+<label><input type="radio" name="q3" value="a"> 名前</label>
+<label><input type="radio" name="q3" value="b"> 出身</label>
+<label><input type="radio" name="q3" value="c"> 時間</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="a" data-why="soy は「私」のときだけの形です。だから yo を言わなくても伝わります。">
+<legend><span class="qn">4.</span> 「Soy de Osaka.」 yo がないのに「私」の話だとわかるのは、なぜ？</legend>
+<label><input type="radio" name="q4" value="a"> soy の形があるから</label>
+<label><input type="radio" name="q4" value="b"> de の意味があるから</label>
+<label><input type="radio" name="q4" value="c"> Osaka の名前があるから</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="c" data-why="相手の話なので eres です。¿Soy de Chile? だと「私はチリ出身？」と自分のことを聞いてしまいます。">
+<legend><span class="qn">5.</span> 旅先の宿で、同じ部屋の人に「チリ出身？」と聞くなら？</legend>
+<label><input type="radio" name="q5" value="a"> ¿Soy de Chile?</label>
+<label><input type="radio" name="q5" value="b"> ¿Yo de Chile?</label>
+<label><input type="radio" name="q5" value="c"> ¿Eres de Chile?</label>
+<div class="fb"></div></fieldset>
+
+<fieldset data-answer="b" data-why="くらべるときは yo を出します。yo といっしょに使う形は soy だけです。">
+<legend><span class="qn">6.</span> 友だちはコロンビア出身。「<strong>私は</strong>日本だよ」と、くらべて言うなら？</legend>
+<label><input type="radio" name="q6" value="a"> Tú eres de Japón.</label>
+<label><input type="radio" name="q6" value="b"> Yo soy de Japón.</label>
+<label><input type="radio" name="q6" value="c"> Yo eres de Japón.</label>
+<div class="fb"></div></fieldset>
+</form>
+
+<h2>ならべてみよう</h2>
+<figure class="tiles" data-config="{&quot;say&quot;: &quot;「いいえ、ペルー出身です。あなたは？」&quot;, &quot;tiles&quot;: [&quot;No,&quot;, &quot;soy&quot;, &quot;de&quot;, &quot;Perú.&quot;, &quot;¿Y tú?&quot;], &quot;audio&quot;: &quot;no-soy-de-peru-y-tu&quot;, &quot;rules&quot;: [[&quot;touch&quot;, 2, 3, &quot;「ペルーの」は de Perú。de は国の名前の前に置きます。&quot;], [&quot;touch&quot;, 1, 2, &quot;soy のすぐあとに de Perú が続きます。&quot;], [&quot;first&quot;, 0, &quot;「いいえ」から始めましょう。&quot;], [&quot;last&quot;, 4, &quot;¿Y tú? は、自分のことを言ってから聞き返すことばです。&quot;]], &quot;why&quot;: &quot;自分の国や町に変えて、もう一度言ってみましょう。&quot;}"></figure>
+
+<h2>声に出してみよう</h2>
+<p>お手本のあとに、言うための間があきます。まねして言ってみましょう。録音も採点もしません。</p>
+<figure class="dialogue repeat">
+<ol>
+<li><b>Mina</b><button type="button" class="say" data-say="pregunta-eres-de-mexico">¿Eres de México?</button><span class="tr">メキシコ出身？</span></li>
+<li><b>Raúl</b><button type="button" class="say" data-say="no-soy-de-peru-y-tu-de-donde-eres">No, soy de Perú. ¿Y tú? ¿De dónde eres?</button><span class="tr">ううん、ペルー出身。きみは？ どこの出身？</span></li>
+<li><b>Mina</b><button type="button" class="say" data-say="yo-soy-de-japon-de-osaka">Yo soy de Japón, de Osaka.</button><span class="tr">私は日本の、大阪出身。</span></li>
+</ol>
+</figure>
+
+<p class="score"></p>
+<p><strong>次のレッスンは準備中です。</strong> <a href="../index.html">コースのページ</a>の「おさらい」に、まちがえた問題がたまっているかもしれません。</p>
+
+<h2>もっと知りたい人へ</h2>
+<p><a href="https://www.coelang.tufs.ac.jp/mt/es/gmod/contents/explanation/002.html">東京外国語大学 文法モジュール：動詞 ser</a>。soy と eres の説明と、例文があります。スペインで使う sois という形も出てきますが、メキシコでは使わないので、気にしなくて大丈夫です。</p>
+<p class="callout">「これ、どういう意味？」「なんでこうなるの？」と思ったら、スペイン語を話す友だちや <span lang="en">Claude</span> に聞いてみましょう。「長すぎた」「簡単だった」という感想も、次のレッスンづくりに役立ちます。</p>
+</main>
+<script src="../../assets/courses.js"></script>
+<script src="../assets/audio.js"></script>
+<script src="../assets/quiz.js"></script>
+<script src="../assets/lab.js"></script>
+<script src="../assets/tiles.js"></script>
+<script src="../assets/fx.js"></script>
+<script src="../assets/es.js"></script>
+</body>
+</html>
