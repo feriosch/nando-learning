@@ -34,4 +34,4 @@ This course has its own learner, a Japanese speaker. "The learner" in the repo's
 - `quiz.js`, `lab.js`, `tiles.js` and `fx.js` come from `japanese-basic-grammar`, in Japanese, with progress instead of a score. `lab.js` and `tiles.js` can also play a file.
 - `audio.js`: every sound button, and the dialogues.
 - `es.js`: marks Spanish as `lang="es"`, so write it in the HTML with no markup. Other Latin text, such as English, goes inside `lang="en"`. Load it last.
-- `papel-picado.svg` is the banner, `icon.png` the Home Screen icon, `manifest.json` the Home Screen name.
+- `papel-picado.svg` is the banner, `icon.png` the Home Screen icon (the same one as Nando's web app, asked for on 28 December 2026), `manifest.json` the Home Screen name.
