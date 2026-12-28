@@ -65,8 +65,22 @@
   --title: #bf1f14;
 }
 
+/* Spanish: Mexican paper banners (papel picado). Warm paper, rosa mexicano, and turquoise for titles and Spanish words. */
+.theme-spanish {
+  --bg: #fdf4e7;
+  --surface: #fffdf9;
+  --ink: #2a1b22;
+  --sub: #6f5a60;
+  --line: #f0dfcb;
+  --fill: #fbe6d3;
+  --accent: #b8005f;
+  --accent-ink: #ffffff;
+  --code: #faeadb;
+  --title: #00686f;
+}
+
 /* What every theme shares in light: answers, warnings and code colouring. */
-.theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic {
+.theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic, .theme-spanish {
   --good: #256d2c;
   --bad: #b3261e;
   --warn: #8a5a12;
@@ -128,7 +142,20 @@
     --title: #ff8f7c;
   }
 
-  .theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic {
+  .theme-spanish {
+    --bg: #17101a;
+    --surface: #231928;
+    --ink: #f6e9ef;
+    --sub: #b9a3b2;
+    --line: #3d2e43;
+    --fill: #33253a;
+    --accent: #ff86bd;
+    --accent-ink: #33001a;
+    --code: #2c2033;
+    --title: #5fd0cf;
+  }
+
+  .theme-paper, .theme-code, .theme-ledger, .theme-japanese-basic, .theme-spanish {
     --good: #7cc98a;
     --bad: #f28b80;
     --warn: #e3b35a;

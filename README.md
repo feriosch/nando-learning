@@ -11,6 +11,7 @@ Every topic is a small, self-contained course built with Claude Code's `/mattpoc
 | [`go-samber-mo/`](go-samber-mo/) | [samber/mo](https://github.com/samber/mo) for Go: Option, Result, Either, Do and Fold | [`index.html`](go-samber-mo/index.html) |
 | [`nisa-investing/`](nisa-investing/) | Investing from zero with NISA at Rakuten Securities (楽天証券) in Japan | [`index.html`](nisa-investing/index.html) |
 | [`japanese-basic-grammar/`](japanese-basic-grammar/) | Basic Japanese grammar from zero, following *A Dictionary of Basic Japanese Grammar* (Makino and Tsutsui) | [`index.html`](japanese-basic-grammar/index.html) |
+| [`spanish-conversation/`](spanish-conversation/) | Conversation in Mexican Spanish for Japanese speakers, with audio, explained in Japanese | [`index.html`](spanish-conversation/index.html) |
 
 ## Inside a topic
 

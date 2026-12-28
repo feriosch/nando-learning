@@ -1,0 +1,17 @@
+{
+  "name": "スペイン語で話そう",
+  "short_name": "スペイン語",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf4e7",
+  "theme_color": "#fdf4e7",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

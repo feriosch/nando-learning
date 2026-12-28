@@ -3,11 +3,13 @@
 // The home page marks a course as completed while every lesson that its page lists is.
 // The home page, every course page and every lesson load this file, before quiz.js. There is nothing to configure.
 // The browser keeps each change until Nando has it, so it also works signed out, offline and from disk.
+// On a page in Japanese, the texts are in Japanese and there is no sign-in link: its learner has no Nando.
 // Why, and what Nando keeps: nando-server's ADR 0024.
 (() => {
   const [, here, lesson] = location.pathname.match(/([a-z0-9-]+)\/(?:lessons\/([a-z0-9-]+)\.html|(?:index\.html)?)$/) || [];
   // Only learning.<domain> has a Nando to talk to.
   const nando = name => location.hostname.startsWith('learning.') && location.origin.replace('//learning.', `//${name}.`);
+  const japanese = document.documentElement.lang === 'ja';
   const signIn = document.createElement('span');
   // Opening the page, coming back to it (also from the sign-in page), and being online again.
   const onReturn = refresh => {
@@ -90,7 +92,7 @@
     const circles = links.map((a, i) => {
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'done'; b.textContent = i + 1;
-      b.setAttribute('aria-label', 'Completed: ' + a.textContent);
+      b.setAttribute('aria-label', (japanese ? '完了：' : 'Completed: ') + a.textContent);
       b.name = nameOf(a);
       b.setAttribute('aria-pressed', course.isDone(b.name));
       b.onclick = () => course.set(b.name, !course.isDone(b.name));
@@ -99,10 +101,11 @@
     });
     const note = document.createElement('p');
     note.className = 'done-note';
-    note.textContent = 'A circle fills when you have answered every question in its lesson, or when you tap it. ';
+    note.textContent = japanese ? '問題にぜんぶ答えると、丸に印がつきます。丸をタップしてつけたり消したりもできます。'
+      : 'A circle fills when you have answered every question in its lesson, or when you tap it. ';
     signIn.hidden = true;
     if (nando('web')) signIn.innerHTML = `The circles stay in this browser only: <a href="${nando('web')}/sign-in">sign in</a> to see them on every device.`;
-    note.append(signIn);
+    if (!japanese) note.append(signIn);
     circles[0].closest('ol').after(note);
   }
 
