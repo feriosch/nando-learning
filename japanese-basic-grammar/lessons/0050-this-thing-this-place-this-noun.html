@@ -40,14 +40,14 @@
 <tr><td>a place</td><td data-label="こ">ここ</td><td data-label="そ">そこ</td><td data-label="あ">あそこ</td><td data-label="ど">どこ</td></tr>
 </table>
 <p>One small bump: it’s あ<strong>そ</strong>こ, not あこ.</p>
-<p>The one that goes wrong is この. It’s a modifier: <strong>it can’t stand alone, it always wants a noun behind it</strong>. And これ is the opposite: it’s a noun itself, so it can’t sit on another one.</p>
-<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Pointing&quot;, &quot;options&quot;: [&quot;この&quot;, &quot;これ&quot;, &quot;ここ&quot;]}, {&quot;label&quot;: &quot;Then&quot;, &quot;options&quot;: [&quot;棚は安い。&quot;, &quot;は安い。&quot;]}], &quot;code&quot;: &quot;{0}{1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;This shelf is cheap.&quot;, &quot;0|1&quot;: &quot;Not a sentence.&quot;, &quot;1|0&quot;: &quot;Not a sentence.&quot;, &quot;1|1&quot;: &quot;This one is cheap.&quot;, &quot;2|0&quot;: &quot;Not a sentence.&quot;, &quot;2|1&quot;: &quot;It’s cheap here.&quot;}, &quot;warn&quot;: {&quot;0|1&quot;: &quot;この what? It needs a noun: この棚は.&quot;, &quot;1|0&quot;: &quot;これ is already “this one”. In front of a noun it’s この.&quot;, &quot;2|0&quot;: &quot;“Here shelf”? In front of a noun it’s この, or ここの棚, “the shelves here”.&quot;}}"></figure>
+<p>The one that goes wrong is この. It’s a modifier: <strong>it can’t stand alone, it always wants a noun after it</strong>. And これ is the opposite: it’s a noun itself, so it can’t sit on another one.</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Pointing&quot;, &quot;options&quot;: [&quot;この&quot;, &quot;これ&quot;, &quot;ここ&quot;]}, {&quot;label&quot;: &quot;Then&quot;, &quot;options&quot;: [&quot;棚は安い。&quot;, &quot;は安い。&quot;]}], &quot;code&quot;: &quot;{0}{1}&quot;, &quot;out&quot;: {&quot;0|0&quot;: &quot;This shelf is cheap.&quot;, &quot;0|1&quot;: &quot;Not a sentence.&quot;, &quot;1|0&quot;: &quot;Not a sentence.&quot;, &quot;1|1&quot;: &quot;This one is cheap.&quot;, &quot;2|0&quot;: &quot;Not a sentence.&quot;, &quot;2|1&quot;: &quot;It’s cheap here.&quot;}, &quot;warn&quot;: {&quot;0|1&quot;: &quot;この what? It needs a noun: この棚は.&quot;, &quot;1|0&quot;: &quot;これ is already “this one”. Before a noun it’s この.&quot;, &quot;2|0&quot;: &quot;“Here shelf”? Before a noun it’s この, or ここの棚, “the shelves here”.&quot;}}"></figure>
 <p>In Spanish, <em>este</em> can be both: <em>este reloj</em>, and <em>este</em> alone. Japanese keeps the two apart.</p>
 <p>And people? これ about a person sounds like a thing, or like a proud parent’s joke. Say この人, or この方 to be polite.</p>
 
 <h2>Practice</h2>
 <form class="quiz">
-<fieldset data-answer="a" data-why="With the noun behind it, it has to be この.">
+<fieldset data-answer="a" data-why="With the noun after it, it has to be この.">
 <legend><span class="qn">3.</span> At the second-hand shop: “How much is this chair?”</legend>
 <label><input type="radio" name="q3" value="a"> この椅子はいくらですか</label>
 <label><input type="radio" name="q3" value="b"> これ椅子はいくらですか</label>
