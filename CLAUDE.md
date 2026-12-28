@@ -13,6 +13,7 @@ What the learner prefers in every course is under "The learner" below. A course'
 - **Explain before use:** every new function, term or syntax is explained (with a quick check) before a lesson, lab or builder uses it. Something used before it was explained confused the learner.
 - **Scaffolding:** when stuck, numbered steps and a worked example of the same shape before the exercise; fade them in later lessons.
 - **Short lessons:** one idea and one small win each, about five minutes. Split a longer one, even if the course ends up with over 100.
+- **"Before" and "after" for word order:** in a sentence, what stands to the left is *before* and what stands to the right is *after*. Never "in front of" or "behind": the learner pictures a sentence running from back (left) to front (right), so those words read as the opposite. Keep them for real places and figures of speech (the shop behind the station, the story behind it).
 - **Varied settings** for questions, not one running example (see the Lesson standard).
 - **Revisit misses:** use the course's review list to pick what to revisit before each new lesson.
 

@@ -23,7 +23,7 @@
 <label><input type="radio" name="q1" value="c"> What</label>
 <div class="fb"></div></fieldset>
 
-<fieldset data-answer="c" data-why="母に書いた describes the letter, so it goes in front, and 手紙 ends the phrase.">
+<fieldset data-answer="c" data-why="母に書いた describes the letter, so it goes first, and 手紙 ends the phrase.">
 <legend><span class="qn">2.</span> On an envelope: <em>the letter I wrote to my mother</em>. Which one?</legend>
 <label><input type="radio" name="q2" value="a"> 母に手紙を書いた</label>
 <label><input type="radio" name="q2" value="b"> 手紙を母に書いた</label>
@@ -31,9 +31,9 @@
 <div class="fb"></div></fieldset>
 </form>
 
-<h2>Right in front of what it describes</h2>
-<p><strong>Adverbs</strong> (副詞) say how, or how much: もっと, ゆっくり, かなり. Most have no particle to say what they belong to, so their place says it. The normal one is right in front of what they describe (p. 19). Move one, and it can describe something else:</p>
-<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Order&quot;, &quot;options&quot;: [&quot;もっと 安い店を 探した&quot;, &quot;安い店を もっと 探した&quot;, &quot;安い もっと 店を 探した&quot;]}], &quot;code&quot;: &quot;{0}。&quot;, &quot;out&quot;: {&quot;0&quot;: &quot;I looked for a cheaper shop.&quot;, &quot;1&quot;: &quot;I looked some more for cheap shops.&quot;, &quot;2&quot;: &quot;It falls apart.&quot;}, &quot;warn&quot;: {&quot;2&quot;: &quot;もっと can go in front of 安い or 探した, but it can’t describe 店, and it cuts 安い off from 店.&quot;}}"></figure>
+<h2>Right before what it describes</h2>
+<p><strong>Adverbs</strong> (副詞) say how, or how much: もっと, ゆっくり, かなり. Most have no particle to say what they belong to, so their place says it. The normal one is right before what they describe (p. 19). Move one, and it can describe something else:</p>
+<figure class="lab" data-config="{&quot;pickers&quot;: [{&quot;label&quot;: &quot;Order&quot;, &quot;options&quot;: [&quot;もっと 安い店を 探した&quot;, &quot;安い店を もっと 探した&quot;, &quot;安い もっと 店を 探した&quot;]}], &quot;code&quot;: &quot;{0}。&quot;, &quot;out&quot;: {&quot;0&quot;: &quot;I looked for a cheaper shop.&quot;, &quot;1&quot;: &quot;I looked some more for cheap shops.&quot;, &quot;2&quot;: &quot;It falls apart.&quot;}, &quot;warn&quot;: {&quot;2&quot;: &quot;もっと can go before 安い or 探した, but it can’t describe 店, and it cuts 安い off from 店.&quot;}}"></figure>
 <p>The same with ゆっくり:</p>
 <ul class="ex">
 <li><b>ゆっくり走るバスを見た。</b>I saw a bus going slowly.</li>
@@ -50,7 +50,7 @@
 <label><input type="radio" name="q3" value="c"> 明るい部屋をもっと探している</label>
 <div class="fb"></div></fieldset>
 
-<fieldset data-answer="c" data-then data-why="It’s right in front of 明るい, so it’s more of that: brighter. In 明るい部屋をもっと探している it’s more looking, for rooms that are just bright.">
+<fieldset data-answer="c" data-then data-why="It’s right before 明るい, so it’s more of that: brighter. In 明るい部屋をもっと探している it’s more looking, for rooms that are just bright.">
 <legend><span class="qn">4.</span> In もっと明るい部屋を探している, what does もっと describe?</legend>
 <label><input type="radio" name="q4" value="a"> The room itself</label>
 <label><input type="radio" name="q4" value="b"> The looking around</label>
@@ -64,7 +64,7 @@
 <label><input type="radio" name="q5" value="c"> Before the word 歩いた</label>
 <div class="fb"></div></fieldset>
 
-<fieldset data-answer="a" data-why="ゆっくり sits right in front of 走る, and 走る describes the bus.">
+<fieldset data-answer="a" data-why="ゆっくり sits right before 走る, and 走る describes the bus.">
 <legend><span class="qn">6.</span> 「ゆっくり走るバスを見た。」 What was slow?</legend>
 <label><input type="radio" name="q6" value="a"> How the bus ran</label>
 <label><input type="radio" name="q6" value="b"> How I looked there</label>
@@ -73,7 +73,7 @@
 </form>
 
 <h2>Build it</h2>
-<figure class="tiles" data-config="{&quot;say&quot;: &quot;I slowly read the long letter my grandmother wrote.&quot;, &quot;tiles&quot;: [&quot;祖母が書いた&quot;, &quot;長い&quot;, &quot;手紙を&quot;, &quot;ゆっくり&quot;, &quot;読んだ&quot;], &quot;rules&quot;: [[&quot;last&quot;, 4, &quot;読んだ is what happened, so it closes the sentence.&quot;], [&quot;touch&quot;, 1, 2, &quot;長い goes right in front of 手紙を, or it lands on another word: 長い祖母 would be a long grandmother.&quot;], [&quot;touch&quot;, 0, 1, &quot;祖母が書いた describes the letter too. Put it in front of 長い手紙を, with nothing in between.&quot;], [&quot;before&quot;, 2, 3, &quot;There, ゆっくり reads as part of the writing: your grandmother wrote it slowly. After 手紙を there’s no doubt.&quot;]], &quot;why&quot;: &quot;ゆっくり is right in front of 読んだ, so it’s the reading that was slow.&quot;}"></figure>
+<figure class="tiles" data-config="{&quot;say&quot;: &quot;I slowly read the long letter my grandmother wrote.&quot;, &quot;tiles&quot;: [&quot;祖母が書いた&quot;, &quot;長い&quot;, &quot;手紙を&quot;, &quot;ゆっくり&quot;, &quot;読んだ&quot;], &quot;rules&quot;: [[&quot;last&quot;, 4, &quot;読んだ is what happened, so it closes the sentence.&quot;], [&quot;touch&quot;, 1, 2, &quot;長い goes right before 手紙を, or it lands on another word: 長い祖母 would be a long grandmother.&quot;], [&quot;touch&quot;, 0, 1, &quot;祖母が書いた describes the letter too. Put it before 長い手紙を, with nothing in between.&quot;], [&quot;before&quot;, 2, 3, &quot;There, ゆっくり reads as part of the writing: your grandmother wrote it slowly. After 手紙を there’s no doubt.&quot;]], &quot;why&quot;: &quot;ゆっくり is right before 読んだ, so it’s the reading that was slow.&quot;}"></figure>
 <p class="score"></p>
 
 <p><strong>Next:</strong> <a href="0009-what-x-is-or-is-like.html">What X is, and what X is like</a></p>
