@@ -14,7 +14,7 @@ What the learner prefers in every course is under "The learner" below, except in
 - **Scaffolding:** when stuck, numbered steps and a worked example of the same shape before the exercise; fade them in later lessons.
 - **Short lessons:** one idea and one small win each, about five minutes. Split a longer one, even if the course ends up with over 100.
 - **"Before" and "after" for word order:** in a sentence, what stands to the left is *before* and what stands to the right is *after*. Never "in front of" or "behind": the learner pictures a sentence running from back (left) to front (right), so those words read as the opposite. Keep them for real places and figures of speech (the shop behind the station, the story behind it).
-- **CANNOT, in capitals:** a question about what can't be done or said writes CANNOT, because "can't" is easy to misread. "Why can't you say X?" becomes "You CANNOT say X. Why?".
+- **Negatives in capitals:** a question that turns on a negative writes it in full and in capitals (CANNOT, DOES NOT, IS NOT, NEVER, NOBODY), because "can't" and "doesn't" are easy to misread. `quiz.js` turns them red. "Why can't you say X?" becomes "You CANNOT say X. Why?". Stories, quotes, answers and "Why A, and not B?" stay normal.
 - **Varied settings** for questions, not one running example (see the Lesson standard).
 - **Revisit misses:** use the course's review list to pick what to revisit before each new lesson.
 
