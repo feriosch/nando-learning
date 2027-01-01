@@ -2,6 +2,7 @@
 // <form class="quiz"><fieldset data-answer="b" data-why="explanation"><legend>Q</legend>
 //   <label><input type="radio" name="q1" value="a"> ...</label> ... <div class="fb"></div></fieldset></form>
 // A label may hold a <pre> code snippet. Feedback is immediate; the explanation shows either way.
+// A negative in capitals in the legend (CANNOT, DOES NOT, NEVER, NOBODY, NONE) turns red, so that it isn't missed.
 // Optional <p class="score"></p> anywhere: counts first attempts only, so changing an answer doesn't inflate it.
 // Review queue: a question missed on the first try is saved in localStorage (with its page and HTML) and
 // shows up on the course home page (index.html); answering it right on the first try removes it.
@@ -68,6 +69,8 @@ const keep = (fs, question, value, guessed) => {
 };
 document.querySelectorAll('.quiz [data-then]').forEach(fs => { fs.hidden = true; });
 document.querySelectorAll('.quiz fieldset').forEach(fs => {
+  const legend = fs.querySelector('legend'); // one from the review list may be marked already
+  if (!legend.querySelector('.no')) legend.innerHTML = legend.innerHTML.replace(/\b(CANNOT|NOT|NEVER|NOBODY|NONE)\b/g, '<b class="no">$&</b>');
   const question = fs.textContent; // before there is feedback in it, and before code.js
   const offerGuess = value => {
     if (fs.dataset.tried !== 'right' || value !== fs.dataset.answer) return;

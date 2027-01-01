@@ -185,7 +185,7 @@ return fmt.Sprintf(&quot;%d cents&quot;, p.MustRight())</pre></label>
 <p><code>t</code> is still a <code>mo.Either[string, int]</code>, and <code>format</code> is still <code>func(p int) string</code>.</p>
 <form class="quiz">
 <fieldset data-answer="a" data-why="The method MapRight is a FlatMap in disguise: its function must return a whole Either. The package function either.MapRight is a real map.">
-<legend><span class="qn">15.</span> A library hold is a reason (string) or a queue position (int). You want to move the position by 1. Which one does <strong>not</strong> compile?</legend>
+<legend><span class="qn">15.</span> A library hold is a reason (string) or a queue position (int). You want to move the position by 1. Which one DOES NOT compile?</legend>
 <label><input type="radio" name="q15" value="a"> <pre>hold.MapRight(func(pos int) int { return pos + 1 })</pre></label>
 <label><input type="radio" name="q15" value="b"> <pre>hold.MapRight(func(pos int) mo.Either[string, int] {
     return mo.Right[string](pos + 1)

@@ -42,6 +42,7 @@ button { font-family:inherit; }
 .quiz legend { float:left; width:100%; padding:0; margin-bottom:.5rem; font-weight:600; }
 .quiz legend + * { clear:both; }
 .quiz .qn { color:var(--accent); }
+.quiz .no { color:var(--bad); }
 .quiz label { display:block; cursor:pointer; padding:.35rem .5rem; margin:0 -.5rem; border-radius:8px; }
 .quiz label:hover { background:var(--fill); }
 .quiz input { accent-color:var(--accent); }
