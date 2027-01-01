@@ -68,9 +68,25 @@ const keep = (fs, question, value, guessed) => {
   answers.save({ ...mine, [question]: [guessed ? 'guessed' : (mine[question] || [value])[0], value] });
 };
 document.querySelectorAll('.quiz [data-then]').forEach(fs => { fs.hidden = true; });
-document.querySelectorAll('.quiz fieldset').forEach(fs => {
-  const legend = fs.querySelector('legend'); // one from the review list may be marked already
+const redden = legend => { // one from the review list may be red already
   if (!legend.querySelector('.no')) legend.innerHTML = legend.innerHTML.replace(/\b(CANNOT|NOT|NEVER|NOBODY|NONE)\b/g, '<b class="no">$&</b>');
+};
+// The review list holds a copy from the day of the miss. Show the question as its lesson words it now, unless another
+// one (with other options) stands in its place.
+const reword = async fs => {
+  const [page, name] = fs.dataset.reviewId.split('#');
+  const lesson = new DOMParser().parseFromString(await (await fetch('lessons/' + page)).text(), 'text/html');
+  const now = lesson.querySelector(`.quiz input[name="${name}"]`)?.closest('fieldset');
+  const options = f => [...f.querySelectorAll('label')].map(l => l.textContent.replace(/\s/g, '')).join('\n'); // code.js drops line breaks
+  if (!now || options(now) !== options(fs)) return;
+  const legend = now.querySelector('legend');
+  redden(legend);
+  legend.append(' ', fs.querySelector('.review-from'));
+  fs.querySelector('legend').replaceWith(legend);
+};
+document.querySelectorAll('.quiz fieldset').forEach(fs => {
+  redden(fs.querySelector('legend'));
+  if (fs.dataset.reviewId && location.protocol !== 'file:') reword(fs).catch(() => { /* offline: the saved wording stays */ });
   const question = fs.textContent; // before there is feedback in it, and before code.js
   const offerGuess = value => {
     if (fs.dataset.tried !== 'right' || value !== fs.dataset.answer) return;
